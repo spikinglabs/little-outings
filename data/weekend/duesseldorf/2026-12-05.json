@@ -1,0 +1,199 @@
+{
+  "town": "Düsseldorf",
+  "slug": "duesseldorf",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.106Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 45,
+      "max": 3.7,
+      "rain": 2
+    },
+    {
+      "day": "2026-12-06",
+      "code": 45,
+      "max": 2.6,
+      "rain": 10
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-7e3ea348fa1f9d24b0c7",
+      "type": "event",
+      "title": "Eltern-Kind-Workshop: Weihnachtsbäckerei Für Eltern und Kinder von 3 bis 6 Jahren",
+      "venue": "Familienzentrum St. Joseph, Itterstraße 20",
+      "days": [
+        "2026-12-04"
+      ],
+      "time": "14:00",
+      "book": true,
+      "indoor": true,
+      "tags": [
+        "diy",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Workshop: Weihnachtsbäckerei",
+        "en": "Workshop: Christmas Baking",
+        "zh": "Weihnachtsbäckerei 亲子工作坊"
+      },
+      "why": {
+        "de": "Freitag um 14 Uhr backen Sie gemeinsam Weihnachtsplätzchen – Anmeldung nötig.",
+        "en": "Friday at 2 pm, bake Christmas treats together – registration needed.",
+        "zh": "周五14点，和孩子一起烘焙圣诞饼干，需提前报名。"
+      }
+    },
+    {
+      "id": "ck-evt-056235ee2568fee77329",
+      "type": "event",
+      "title": "Eltern-Kind-Workshop: Pony Advent Für Eltern und Kinder von 3 bis 6 Jahren",
+      "venue": "Grafenberger Wald, Rennbahnstraße",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "10:00",
+      "price": "10,00 €",
+      "book": true,
+      "indoor": false,
+      "tags": [
+        "diy",
+        "animals",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Workshop: Pony Advent",
+        "en": "Workshop: Pony Advent",
+        "zh": "Pony Advent 亲子工作坊"
+      },
+      "why": {
+        "de": "Samstag um 10 Uhr draußen im Grafenberger Wald, 10 € – Anmeldung nötig.",
+        "en": "Saturday at 10 am outdoors in Grafenberger Wald, €10 – registration needed.",
+        "zh": "周六10点在户外的Grafenberger Wald森林举行，10欧元，需报名。"
+      }
+    },
+    {
+      "id": "ck-evt-4d5159c8565a0b2295b3",
+      "type": "event",
+      "title": "Eltern-Kind-Workshop: Engelwerkstatt Für Eltern und Kinder ab 4 Jahre",
+      "venue": "Kath. Familienzentrum St. Franziskus-Xaverius, Mörsenbroicher Weg 8",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "10:00",
+      "price": "10,00 €",
+      "book": true,
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Workshop: Engelwerkstatt",
+        "en": "Workshop: Engel Workshop",
+        "zh": "Engelwerkstatt 亲子工作坊"
+      },
+      "why": {
+        "de": "Samstag um 10 Uhr drinnen für Eltern und Kinder ab 4 Jahren, 10 € – Anmeldung nötig.",
+        "en": "Saturday at 10 am indoors for parents and children aged 4+, €10 – registration needed.",
+        "zh": "周六10点在室内举行，适合4岁以上亲子，10欧元，需报名。"
+      }
+    },
+    {
+      "id": "ck-evt-799fe11d1c163ea5ed47",
+      "type": "event",
+      "title": "Eltern-Kind-Workshop: Kleine Tänzer, große Freude – Kreativer Kindertanz mit Eltern Für Eltern und Kinder von 4 bis 6 Jahren",
+      "venue": "Familienzentrum St. Cäcilia, Am Mönchgraben 47",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "11:45",
+      "price": "5,00 €",
+      "book": true,
+      "indoor": true,
+      "tags": [
+        "diy",
+        "sport"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kleine Tänzer, große Freude",
+        "en": "Little Dancers, Big Joy",
+        "zh": "Kleine Tänzer, große Freude 亲子舞蹈"
+      },
+      "why": {
+        "de": "Samstag um 11:45 Uhr tanzen Eltern und Kinder von 4 bis 6 Jahren zusammen, 5 €.",
+        "en": "Saturday at 11:45, parents and kids aged 4 to 6 dance together, indoors, €5.",
+        "zh": "周六11:45，4至6岁孩子与家长一起室内跳舞，5欧元，需报名。"
+      }
+    },
+    {
+      "id": "ck-evt-1a2df1ae1d428d1f884d",
+      "type": "event",
+      "title": "Zweiklang! Wort und Musik - Martina Gedeck, Rezitation & Sebastian Knauer, Klavier",
+      "venue": "Robert-Schumann-Saal",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "17:00:00",
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Zweiklang! Wort und Musik",
+        "en": "Zweiklang! Words and Music",
+        "zh": "Zweiklang! 朗诵音乐会（Robert-Schumann-Saal 音乐厅）"
+      },
+      "why": {
+        "de": "Sonntag: Wort und Musik mit Martina Gedeck und Sebastian Knauer am Klavier, Deutsch nicht nötig.",
+        "en": "Sunday: words and music with Martina Gedeck and Sebastian Knauer on piano, no German needed.",
+        "zh": "周日欣赏Martina Gedeck朗诵与Sebastian Knauer钢琴演奏，无需懂德语。"
+      }
+    },
+    {
+      "id": "osm-relation-1320617",
+      "type": "place",
+      "title": "Schlosspark Benrath",
+      "kind": "park",
+      "district": "Benrath",
+      "venue": "Schlangenweg",
+      "days": [],
+      "label": {
+        "de": "Schlosspark Benrath",
+        "en": "Schlosspark Benrath Park",
+        "zh": "Schlosspark Benrath 公园"
+      },
+      "why": {
+        "de": "Ein schöner Park für einen entspannten Ausflug am Wochenende am Schlangenweg.",
+        "en": "A lovely park for a relaxed weekend outing on Schlangenweg in Benrath.",
+        "zh": "位于Benrath的Schlangenweg，是适合周末带孩子悠闲散步的好去处。"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-3157d2e0ec93aeccc761",
+      "title": "Farbenzauber und Klangreise für Eltern und Kinder ab 2 Jahren",
+      "venue": "Stadtmitte, Hohenzollernstr. 24, efa, Hohenzollernstr. 24",
+      "end": "2026-12-16"
+    },
+    {
+      "id": "ck-evt-6d24c5dbc157d2edc7f5",
+      "title": "Kreativer Kindertanz für Kinder von 3-4 Jahren",
+      "venue": "FZ Pusteblume Bewegungs- und Spielraum, Liststr. 2",
+      "end": "2026-12-09"
+    },
+    {
+      "id": "ck-evt-443a17caaf9f2228cfdb",
+      "title": "Kreativer Kindertanz für Kinder von 5-6 Jahren",
+      "venue": "FZ Pusteblume Bewegungs- und Spielraum, Liststr. 2",
+      "end": "2026-12-09"
+    }
+  ]
+}

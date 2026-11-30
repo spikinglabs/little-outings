@@ -1,0 +1,117 @@
+{
+  "town": "Köln",
+  "slug": "koeln",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.014Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 45,
+      "max": 4.4,
+      "rain": 2
+    },
+    {
+      "day": "2026-12-06",
+      "code": 45,
+      "max": 2.1,
+      "rain": 8
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-b16538093e593aa88f9f",
+      "type": "event",
+      "title": "Planschemalöörs Kinderweihnachtsplansch",
+      "venue": "Kulturkirche Köln, Siebachstraße 85",
+      "days": [
+        "2026-12-04"
+      ],
+      "time": "15:00",
+      "price": "21.42€",
+      "indoor": true,
+      "tags": [
+        "season"
+      ]
+    },
+    {
+      "id": "ck-evt-2afdaabbac09470253fe",
+      "type": "event",
+      "title": "Weihnachtsmärchen: E Leech zom Chressfess",
+      "venue": "Hänneschen-Theater, Eisenmarkt 2-4",
+      "days": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "15:00",
+      "price": "17.50€",
+      "indoor": false,
+      "tags": [
+        "reading",
+        "stage",
+        "season"
+      ],
+      "language": "de"
+    },
+    {
+      "id": "ck-evt-d4fec4ebfd80352cb259",
+      "type": "event",
+      "title": "Mädchenflohmarkt in Ehrenfeld",
+      "venue": "Pattenhalle Ehrenfeld, Christianstraße 82",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "11:00",
+      "price": "5€",
+      "indoor": false,
+      "tags": [
+        "market"
+      ],
+      "language": "none"
+    },
+    {
+      "id": "ck-evt-e4ca4302b2d16dee456a",
+      "type": "event",
+      "title": "Druck mich mal! – Offene Druckwerkstatt für alle",
+      "venue": "Kollwitz Museum Köln",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none"
+    },
+    {
+      "id": "ck-evt-03d17f25efbc2cb43218",
+      "type": "event",
+      "title": "Antik- und Designmarkt",
+      "venue": "Flora Köln",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "Beginn: 11:00 Uhr",
+      "indoor": false,
+      "tags": [
+        "market"
+      ],
+      "language": "none"
+    },
+    {
+      "id": "osm-way-155328270",
+      "type": "place",
+      "title": "Skulpturenpark",
+      "kind": "park",
+      "hours": "Apr-Sep: 10:30-19:00; Oct-Dec, Jan-Mar: 10:30-17:00",
+      "free": true,
+      "district": "Neustadt/Nord",
+      "venue": "Konrad-Adenauer-Ufer",
+      "days": []
+    }
+  ]
+}

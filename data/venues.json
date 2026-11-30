@@ -20,9 +20,6 @@
  "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-4/": {
   "venue": "Centre Charlemagne"
  },
- "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-6/2026-11-29/": {
-  "venue": "Centre Charlemagne"
- },
  "https://centre-charlemagne.eu/termin/aachens-vergangenheit-gegenwart-zukunft-3/": {
   "venue": "Centre Charlemagne"
  },
@@ -374,10 +371,6 @@
   "venue": "Kunstwerkstatt des Ludwig Forum",
   "street": "Jülicher Straße 97–109"
  },
- "https://ludwigforum.de/event/play-with-clay-2/": {
-  "venue": "Ludwig Forum Aachen",
-  "street": "Jülicher Straße 97–109"
- },
  "https://ludwigforum.de/event/sonntagsmalerei-2026-12-13/": {
   "venue": "Ludwig Forum Aachen",
   "street": "Jülicher Straße 97–109"
@@ -422,27 +415,11 @@
   "venue": "Ludwig Forum Aachen",
   "street": "Jülicher Straße 97–109"
  },
- "https://suermondt-ludwig-museum.de/event/ars-longa-vita-brevis/": {
-  "venue": null,
-  "guess": {
-   "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event page is hosted on the Suermondt-Ludwig-Museum website and mentions meeting at the museum ticket desk."
-  },
-  "read": 3
- },
  "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst/2026-12-03/": {
   "venue": "SLM"
  },
  "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst/2027-01-14/": {
   "venue": "SLM"
- },
- "https://suermondt-ludwig-museum.de/event/finderlohn-schmuck-skulptur-raum-2/": {
-  "venue": null,
-  "guess": {
-   "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event is hosted on the Suermondt-Ludwig-Museum website and features works from its museum collection."
-  },
-  "read": 3
  },
  "https://suermondt-ludwig-museum.de/event/interkultureller-kunstworkshop-3-2-2/": {
   "venue": "Suermondt Ludwig Museum"
@@ -498,14 +475,6 @@
   },
   "read": 3
  },
- "https://suermondt-ludwig-museum.de/event/vorweihnachtszeit-fuer-familien-2/": {
-  "venue": null,
-  "guess": {
-   "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event is hosted on the Suermondt-Ludwig-Museum website and requires only museum admission."
-  },
-  "read": 3
- },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/arirang-echo-koeln-2026-winteredition-korea-und-tuerkiye-im-dialog-der-kulturen": {
   "venue": "Aula 2 und im Foyer Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
@@ -545,10 +514,6 @@
   "venue": "KOMM – Kulturzentrum Pleußmühle",
   "street": "August-Klotz Straße 21"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/andantino-musikalische-entdeckerreisen-andantino-im-norden-von-lichtern-und-fjorden": {
-  "venue": "Schloss Burgau",
-  "street": "Von-Aue-Straße 1"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/andantino-musikalische-entdeckerreisen-andantino-im-norden-von-lichtern-und-fjorden-30-11-2026": {
   "venue": "Schloss Burgau",
   "street": "Von-Aue-Straße 1"
@@ -580,10 +545,6 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/bad-sign": {
   "venue": "KOMM – Kulturzentrum Pleußmühle",
   "street": "August-Klotz Straße 21"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/barockmusik-im-kerzenschein": {
-  "venue": "Kirche St. Mariä Heimsuchung",
-  "street": "Brigidastraße"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/beats-on-pointe": {
   "venue": "Theater Düren im Haus der Stadt",
@@ -706,10 +667,6 @@
   "street": "Arnoldsweilerstraße 38"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/ffentliche-fuehrung-im-stadtmuseum_copy_copy": {
-  "venue": "Stadtmuseum Düren",
-  "street": "Arnoldsweilerstraße 38"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/ffentliche-fuehrung-im-stadtmuseum_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
   "venue": "Stadtmuseum Düren",
   "street": "Arnoldsweilerstraße 38"
  },
