@@ -8,68 +8,64 @@
 # Sale days are not on that page, so they are left out. No brand names.
 # History (find a post by its code: grep -l "code: SV9F" posts/):
 # - 2026-12-02 weekly topic post (Kunla AL-8): safety explainer before New Year's Eve.
+# - 2026-12-02 L: "我感觉你的作品的 ai 感太强了，可以做的口语一点么？" "更像人在讲话那种". Caption and cards rewritten in a spoken, chatty voice.
 code: SV9F
 title: 带娃过跨年，德国烟花这几点要知道
 until: 2027-01-01
 caption: |
-  德国跨年（Silvester）家家放烟花🎆 带娃的家长，这几条官方安全提示值得看一下（来自德国联邦材料研究与测试研究院 BAM）👇
+  快跨年了，德国这边一到 Silvester 就到处放烟花🎆 家里有娃的，有几件事真的值得提前知道，都是德国官方检测机构 BAM 说的。
 
-  ✅ 合规烟花上有 CE 标志和注册号，BAM 检测的是 0589 开头，还要有德语说明书
-  ✅ BAM 建议在德国买，不要在国外买了带回来
-  🔞 火箭、组合烟花、鞭炮这类（F2 类）只有18岁以上才能用
-  ⛪ 教堂、医院、儿童之家、养老院、木框架房和茅草屋顶房附近不能放
-  💥 哑炮千万不要再点，凉了以后送到回收站（Wertstoffhof）
-  🕕 有的城市只允许晚上6点到早上6点放，有的地方完全禁止，出门前查一下自己城市
+  买烟花的时候看一眼包装：要有 CE 标志和注册号，BAM 测过的是 0589 开头，还得有德语说明书。BAM 也建议就在德国买，别从国外带回来。
 
-  🗳 今年跨年你家怎么过？评论区留字母：
-  A 自己放烟花 B 出门看别人放 C 在家看窗外 D 早早睡觉
+  火箭、组合烟花、鞭炮这些（F2 类）只有18岁以上才能放。有的城市只让晚上6点到早上6点放，有的地方干脆不让放，出门前最好查一下。
 
-  你们城市哪里看烟花方便又安全？欢迎分享～
+  最重要的一条：没响的哑炮千万别再点！等凉了送到回收站（Wertstoffhof）。也跟娃说一声，地上的烟花别去捡。
+
+  今年跨年你家怎么过？自己放、出门看，还是早早睡了？你们城市哪里看烟花又方便又安全？评论区聊聊～
 tags: [德国跨年, Silvester, 德国烟花, 带娃过年, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
 cards:
   - tone: red
     tag: 12-31 · Silvester
-    title: "带娃过跨年\n烟花安全须知"
+    title: "带娃过跨年\n烟花这几点\n要知道"
     big: true
     lines:
-      - 来自德国官方检测机构 BAM 的提示。
-      - 最后一张投票，评论区见！
+      - 德国官方检测机构 BAM 说的，带娃的看一眼。
     foot: 德国带娃 · 跨年
   - tone: paper
-    tag: 怎么认合规烟花
-    title: 看这两个标
+    tag: 买的时候
+    title: 看一眼包装
     rows:
-      - { when: "CE 标志", name: 加检测机构编号，BAM 是 0589 }
+      - { when: "CE 标志", name: 旁边有检测机构编号，BAM 是 0589 }
       - { when: "注册号", name: 比如 0589 – F2 – 1234 }
-      - { when: "说明书", name: 要有德语说明书 }
-    note: BAM 建议在德国买，不要在国外买了带回来。
+      - { when: "说明书", name: 得有德语的 }
+    note: BAM 建议就在德国买，别从国外带回来。
   - tone: gold
     tag: 年龄 · 时间
     title: 先查清楚
     big: false
     lines:
-      - 火箭、组合烟花、鞭炮这类（F2 类），只有18岁以上才能用。
-      - 有的城市只允许晚上6点到早上6点放，有的地方完全禁止。
+      - 火箭、组合烟花、鞭炮这些（F2 类），18岁以上才能放。
+      - 有的城市只让晚上6点到早上6点放，有的干脆不让放。
     note: 出门前查一下自己城市的规定。
   - tone: sky
     tag: 不能放的地方
-    title: 这些地方附近不行
+    title: 这些地方附近别放
     lines:
       - 教堂、医院
       - 儿童之家（Kinderheim）、养老院
-      - 木框架房（Fachwerk）、茅草屋顶房这类容易着火的房子
+      - 木框架房（Fachwerk）、茅草屋顶这种容易着火的房子
   - tone: rose
     tag: 最重要的一条
-    title: 哑炮别再点
+    title: 哑炮千万别再点
     lines:
-      - 没响或没放完的烟花，千万不要再点。
-      - 等它凉了，送到回收站（Wertstoffhof）。
-      - 往年剩下的烟花也别再点。
-    note: 告诉孩子：地上的烟花不要捡。
+      - 没响的、没放完的，千万别再点。
+      - 等凉了，送到回收站（Wertstoffhof）。
+      - 往年剩下的也别点了。
+    note: 跟娃说一声：地上的烟花别去捡。
   - tone: ink
     title: 今年跨年你家怎么过？
     lines:
-      - 评论区留字母，也欢迎分享看烟花的好地方。
+      - 评论区聊聊～
     rows:
       - { when: "A", name: 自己放烟花 }
       - { when: "B", name: 出门看别人放 }
@@ -80,10 +76,10 @@ video:
   scenes:
     - tone: red
       tag: 12-31 · Silvester
-      title: "带娃过跨年\n烟花安全须知"
+      title: "带娃过跨年\n烟花这几点要知道"
       hook: true
       chips: [🎆 合规烟花, 🔞 年龄, 💥 哑炮]
-      sub: 德国官方检测机构 BAM 的提示
+      sub: 德国官方检测机构 BAM 说的
       seconds: 3.4
     - tone: ink
       tag: 怎么认合规烟花
