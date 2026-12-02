@@ -1,0 +1,174 @@
+{
+  "town": "Berlin",
+  "slug": "berlin",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.153Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 48,
+      "max": 0.1,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 61,
+      "max": 7.1,
+      "rain": 19
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-6a4369f196c65f984568",
+      "type": "event",
+      "title": "Advents- & Weihnachtstour",
+      "venue": "Zoo Berlin, Hardenbergplatz 8",
+      "district": "Charlottenburg-Wilmersdorf",
+      "days": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "11:00–12:30",
+      "indoor": false,
+      "tags": [
+        "animals",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Advents-Tour im Zoo",
+        "en": "Advent tour at Zoo Berlin",
+        "zh": "Zoo Berlin 动物园的圣诞探索游"
+      },
+      "why": {
+        "de": "Draußen bei trockenem Samstag, ganz ohne Deutschkenntnisse.",
+        "en": "Outdoors on a dry Saturday, with no German needed.",
+        "zh": "周六天气干燥，适合户外游览，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-efa885795e45c264afac",
+      "type": "event",
+      "title": "Advents- und Weihnachtstour",
+      "venue": "Tierpark Berlin, Am Tierpark 125",
+      "district": "Lichtenberg",
+      "days": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "11:00–12:30",
+      "indoor": false,
+      "tags": [
+        "animals",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Advents-Tour im Tierpark",
+        "en": "Advent tour at Tierpark Berlin",
+        "zh": "Tierpark Berlin 动物公园的圣诞游"
+      },
+      "why": {
+        "de": "Weihnachtliche Tierwelt im Freien, ebenfalls ohne Deutsch nötig.",
+        "en": "A festive walk among animals outdoors, also no German needed.",
+        "zh": "户外的节日动物漫步，同样无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-708c99a830d344787cf4",
+      "type": "event",
+      "title": "Auf der Suche nach der Weihnachtswerkstatt",
+      "venue": "Zeiss-Großplanetarium",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "11:30",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Weihnachtswerkstatt im Planetarium",
+        "en": "Christmas workshop show, planetarium",
+        "zh": "Zeiss-Großplanetarium 天象馆的圣诞工坊秀"
+      },
+      "why": {
+        "de": "Eine Lichtshow ohne viele Worte, schön für kleine Sternengucker.",
+        "en": "A show with little German needed, lovely for little stargazers.",
+        "zh": "几乎不需要德语的星空秀，适合小小的星空爱好者。"
+      }
+    },
+    {
+      "id": "ck-evt-e78ab2478bd5882d7133",
+      "type": "event",
+      "title": "Der Regenbogenfisch und seine Freunde",
+      "venue": "Archenhold-Sternwarte",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "12:30",
+      "tags": [],
+      "label": {
+        "de": "Der Regenbogenfisch",
+        "en": "Rainbow Fish, Archenhold-Sternwarte",
+        "zh": "Archenhold-Sternwarte 天文台的彩虹鱼"
+      },
+      "why": {
+        "de": "Eine beliebte Geschichte für die Kleinsten, am Samstagmittag.",
+        "en": "A beloved picture-book tale for the youngest, Saturday lunchtime.",
+        "zh": "深受喜爱的绘本故事，适合最小的孩子，周六中午。"
+      }
+    },
+    {
+      "id": "ck-evt-c6e78f83d1c6e40bbc15",
+      "type": "event",
+      "title": "Kleine Bahn ganz groß!",
+      "venue": "Deutsches Technikmuseum, Trebbiner Straße 9",
+      "district": "Friedrichshain-Kreuzberg",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "11:00–15:30",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Kleine Bahn ganz groß!",
+        "en": "Little trains, big fun",
+        "zh": "Deutsches Technikmuseum 科技博物馆的模型火车"
+      },
+      "why": {
+        "de": "Modelleisenbahnen zum Staunen, drinnen und ideal für den kühlen Sonntag.",
+        "en": "Model trains to marvel at, indoors and ideal for a chilly Sunday.",
+        "zh": "可以驻足观看的模型火车，室内游玩，适合寒冷的周日。"
+      }
+    },
+    {
+      "id": "osm-node-11373437496",
+      "type": "place",
+      "title": "ANOHA – Die Kinderwelt des Jüdischen Museums Berlin",
+      "kind": "museum",
+      "hours": "Tu-Fr 09:00-16:00; PH,Sa,Su 10:00-17:00; Dec 24 off",
+      "free": true,
+      "indoor": true,
+      "district": "Kreuzberg",
+      "venue": "Fromet-und-Moses-Mendelssohnplatz 1",
+      "days": [],
+      "label": {
+        "de": "ANOHA – Kinderwelt im Jüdischen Museum",
+        "en": "ANOHA – Kids' World at the Jewish Museum",
+        "zh": "ANOHA 儿童世界（Jüdisches Museum Berlin）"
+      },
+      "why": {
+        "de": "Kostenloser Indoor-Spaß für Kinder im Jüdischen Museum Berlin in Kreuzberg, samstags und sonntags ab 10 Uhr.",
+        "en": "Free indoor fun for kids in Kreuzberg, open Saturdays and Sundays from 10:00 to 17:00.",
+        "zh": "免费的室内活动，适合孩子在 Kreuzberg 的 Jüdisches Museum Berlin 玩耍，周末10:00至17:00开放。"
+      }
+    }
+  ]
+}

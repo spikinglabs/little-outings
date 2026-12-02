@@ -1,0 +1,175 @@
+{
+  "town": "Hamburg",
+  "slug": "hamburg",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.292Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 48,
+      "max": 2.5,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 61,
+      "max": 8.3,
+      "rain": 15
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-b0bdb0860096700bc008",
+      "type": "event",
+      "title": "Kreativ im Advent",
+      "venue": "Bücherhalle Volksdorf",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "11:00–13:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kreativ im Advent",
+        "en": "Creative Advent",
+        "zh": "圣诞创意手工（Bücherhalle Volksdorf 图书馆）"
+      },
+      "why": {
+        "de": "Zwei Stunden Basteln in der Adventszeit, ohne Sprachkenntnisse nötig.",
+        "en": "Two hours of festive crafting in Advent, with no German needed.",
+        "zh": "圣诞期间两小时的手工时间，无需德语，适合动手的孩子。"
+      }
+    },
+    {
+      "id": "ck-evt-1771fd15d254de084b59",
+      "type": "event",
+      "title": "Zu Gast: Der singende Weihnachtsmann",
+      "venue": "Bücherhalle Steilshoop",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "12:00–13:00",
+      "indoor": true,
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Der singende Weihnachtsmann",
+        "en": "The singing Santa Claus",
+        "zh": "唱歌的圣诞老人（Bücherhalle Steilshoop 图书馆）"
+      },
+      "why": {
+        "de": "Ein singender Weihnachtsmann am Samstagmittag, ganz ohne Deutschkenntnisse nötig.",
+        "en": "A singing Santa on Saturday lunchtime, and no German is needed to enjoy it.",
+        "zh": "周六中午有唱歌的圣诞老人，不需要懂德语也能享受，很适合孩子。"
+      }
+    },
+    {
+      "id": "ck-evt-0d48facd4f1d40572937",
+      "type": "event",
+      "title": "Coole Roboter",
+      "venue": "Zentralbibliothek",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "14:30–16:00",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Coole Roboter",
+        "en": "Cool robots",
+        "zh": "酷炫机器人（Zentralbibliothek 中央图书馆）"
+      },
+      "why": {
+        "de": "Roboter zum Anschauen und Ausprobieren, drinnen und ohne Deutsch.",
+        "en": "Robots to watch and try out indoors, with no German needed.",
+        "zh": "室内可以观看和体验机器人，不需要德语，技术迷的孩子会很喜欢。"
+      }
+    },
+    {
+      "id": "ck-evt-9dad5cf9f54a5de1b195",
+      "type": "event",
+      "title": "3D-Druck für Mini-Maker",
+      "venue": "Museum der Arbeit",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "3D-Druck für Mini-Maker",
+        "en": "3D printing for mini makers",
+        "zh": "小小创客3D打印（Museum der Arbeit 劳动博物馆）"
+      },
+      "why": {
+        "de": "Kinder sehen live, wie 3D-Drucker arbeiten, und das Museum ist drinnen.",
+        "en": "Kids can watch 3D printers at work indoors, and no German is needed.",
+        "zh": "孩子可以在室内观看3D打印机工作，不需要德语，很有趣。"
+      }
+    },
+    {
+      "id": "ck-evt-d5ab13ce2e63af899274",
+      "type": "event",
+      "title": "Sonntagsmärchen",
+      "venue": "Altonaer Museum",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "15:00–16:00",
+      "indoor": true,
+      "tags": [
+        "reading",
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Sonntagsmärchen",
+        "en": "Sunday fairy tales",
+        "zh": "周日童话时间（Altonaer Museum 博物馆）"
+      },
+      "why": {
+        "de": "Märchen am Sonntagnachmittag im Museum, drinnen und bei möglichem Regen ideal.",
+        "en": "Fairy tales on Sunday afternoon indoors, ideal if the 15% rain chance comes true.",
+        "zh": "周日下午在博物馆里听童话，室内进行，即使下雨也很合适。"
+      }
+    },
+    {
+      "id": "osm-node-11197512646",
+      "type": "place",
+      "title": "Kinderbuchhaus",
+      "kind": "museum",
+      "hours": "Mo,We-Fr 10:00-17:00; Sa-Su 10:00-18:00",
+      "free": true,
+      "indoor": true,
+      "district": "Altona",
+      "venue": "Museumstraße 23",
+      "days": [],
+      "label": {
+        "de": "Kinderbuchhaus, Museum",
+        "en": "Kinderbuchhaus, museum",
+        "zh": "Kinderbuchhaus 博物馆"
+      },
+      "why": {
+        "de": "Kostenlos und drinnen: Am Wochenende könnt ihr in Altona bis 18 Uhr durch das Museum stöbern.",
+        "en": "Free and indoors, and open until 6 pm on weekends, so you can browse in Altona.",
+        "zh": "免费且在室内，周末可在Altona逛到18点。"
+      }
+    }
+  ]
+}

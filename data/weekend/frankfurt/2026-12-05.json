@@ -1,0 +1,173 @@
+{
+  "town": "Frankfurt am Main",
+  "slug": "frankfurt",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.246Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 3,
+      "max": 5.7,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 61,
+      "max": 5.5,
+      "rain": 3
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-1f4a563537e86ab51122",
+      "type": "event",
+      "title": "Der Froschkönig",
+      "venue": "Galli Theater Frankfurt",
+      "days": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Der Froschkönig im Galli Theater",
+        "en": "Frog Prince show at Galli Theater",
+        "zh": "Galli Theater Frankfurt 的《青蛙王子》演出"
+      },
+      "why": {
+        "de": "Märchenvorstellung für Kinder am Samstag und Sonntag – zum Mitfiebern.",
+        "en": "A fairy-tale show for children on Saturday and Sunday – great for little theatre fans.",
+        "zh": "周六和周日都有的儿童童话剧，适合小观众一起入戏。"
+      }
+    },
+    {
+      "id": "ck-evt-3e7ac46e229eefb5bbdd",
+      "type": "event",
+      "title": "Offene Werkstatt Samstag Kaufladen",
+      "venue": "Junges Museum Frankfurt",
+      "days": [
+        "2026-12-05"
+      ],
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Offene Werkstatt im Kaufladen",
+        "en": "Open workshop: play shop",
+        "zh": "Junges Museum Frankfurt 开放工坊：玩具小商店"
+      },
+      "why": {
+        "de": "Spielen im Kaufladen im warmen Museum – ganz ohne Deutschkenntnisse.",
+        "en": "Playing in a play shop indoors – warm, and no German needed.",
+        "zh": "在室内玩角色扮演小商店，暖和又不需要懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-d5648f4011ccb5f9f166",
+      "type": "event",
+      "title": "Adventsbasteln",
+      "venue": "Zoo Frankfurt, Bernhard-Grzimek-Allee 1",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "10:00",
+      "indoor": false,
+      "tags": [
+        "diy",
+        "animals",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Adventsbasteln im Zoo",
+        "en": "Advent crafts at the zoo",
+        "zh": "Zoo Frankfurt 动物园的圣诞手工"
+      },
+      "why": {
+        "de": "Basteln draußen an der frischen Luft – bei trockenem Wetter ideal, kein Deutsch nötig.",
+        "en": "Crafting outdoors in fresh air – perfect for this dry weather, no German needed.",
+        "zh": "在户外动手做手工，天气干燥很合适，不需要懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-5a58fc044d999620c68f",
+      "type": "event",
+      "title": "OUT OF THE BOX: Kreativnachmittag mit Cyanotypie",
+      "venue": "Life Deli",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "14:00",
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kreativnachmittag mit Cyanotypie",
+        "en": "Creative afternoon: cyanotype",
+        "zh": "Life Deli 的 Cyanotypie 创意下午"
+      },
+      "why": {
+        "de": "Eigene blaue Drucke gestalten – ein kreativer Nachmittag ohne Deutsch.",
+        "en": "Make your own blue prints with cyanotype – hands-on fun, no German needed.",
+        "zh": "动手做蓝色的 Cyanotypie 印花，不需要懂德语，适合一起创作。"
+      }
+    },
+    {
+      "id": "ck-evt-e4930f30ef5476a74f85",
+      "type": "event",
+      "title": "Backworkshop: Aufgepasst – lecker und fettig! Wir backen Sufganiot",
+      "venue": "Jüdisches Museum Frankfurt",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Sufganiot selbst backen",
+        "en": "Baking Sufganiot together",
+        "zh": "Jüdisches Museum Frankfurt 的 Sufganiot 烘焙工坊"
+      },
+      "why": {
+        "de": "Gemeinsam backen und probieren – ein süßer Nachmittag ohne Deutsch.",
+        "en": "Bake and taste sweet doughnuts together – no German needed.",
+        "zh": "一起烘焙并品尝甜甜圈，甜蜜的下午，不需要懂德语。"
+      }
+    },
+    {
+      "id": "osm-node-13090651552",
+      "type": "place",
+      "title": "Superfly Air Sports Frankfurt",
+      "kind": "indoor",
+      "hours": "Mo-Fr 14:00-20:00, Sa 10:00-21:00, Su 10:00-20:00, PH 10:00-20:00",
+      "indoor": true,
+      "district": "Preungesheim",
+      "venue": "August-Schanz-Straße 33-35",
+      "days": [],
+      "label": {
+        "de": "Superfly Air Sports Frankfurt",
+        "en": "Superfly Air Sports Frankfurt",
+        "zh": "Superfly Air Sports Frankfurt 室内场所"
+      },
+      "why": {
+        "de": "Am Wochenende geöffnet: Sa 10–21 Uhr, So 10–20 Uhr, ideal für einen Ausflug drinnen.",
+        "en": "Open on weekends, Sat 10am–9pm and Sun 10am–8pm, good for an indoor outing with the kids.",
+        "zh": "周末营业：周六10:00–21:00，周日10:00–20:00，适合全家室内外出活动。"
+      }
+    }
+  ]
+}

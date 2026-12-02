@@ -23,6 +23,7 @@ test("codes are town letter, Saturday's day and pick number", () => {
   assert.equal(codeOf("bonn", "2026-11-07", 2), "BN07-3");
   assert.equal(codeOf("essen", "2026-11-07", 0), "E07-1");
   assert.equal(codeOf("aachen", "2026-11-07", 4), "A07-5");
+  assert.equal(codeOf("stuttgart", "2026-11-28", 0), "S28-1");
 });
 
 test("typed codes are read loosely", () => {
@@ -90,12 +91,12 @@ test("every card draws as an SVG", () => {
   for (const sheet of s.sheets) assert.match(sheetSvg(sheet, "1/4"), /^<svg [^>]+width="1080" height="1440"/);
 });
 
-// Topic posts (posts/, drawn for the admin by scripts/posts.mts; the posting job cuts its own font).
-const posts = readPosts();
+// Topic posts live on the rednote-posts branch (scripts/posts.mts); main keeps two of them as fixtures.
+const posts = readPosts("tests/fixtures/posts");
 
 test("topic posts are complete, carry no links and each has its own code", () => {
   assert.ok(posts.length > 0);
-  assert.deepEqual(checkPosts(posts), []);
+  assert.deepEqual(checkPosts(posts, "tests/fixtures/posts"), []);
   for (const p of posts) assert.match(fileSet(p.id, p).caption, /#/);
 });
 
@@ -115,6 +116,15 @@ test("post.json names the pictures in order, with the hashtags in the caption", 
   assert.equal(j.pictures.length, p.cards.length);
   assert.equal(j.pictures[0], "weihnachten-spielzeug-1.png");
   assert.match(j.caption, /\n#小鹿出游 #/);
+});
+
+test("a post's label goes into post.json for the admin, apart from the Rednote title", () => {
+  const base = { id: "a", code: "AB2C", title: "娃崩溃的理由", caption: "c", cards: [{ tone: "paper" as const, title: "x" }] };
+  const j = postJson({ ...base, label: " 搞笑 带娃 · 崩溃理由 " }, "2026-11-21T20:00:00.000Z");
+  assert.equal(j.label, "搞笑 带娃 · 崩溃理由");
+  assert.equal(j.title, "娃崩溃的理由");
+  assert.equal("label" in postJson(base, "2026-11-21T20:00:00.000Z"), false);
+  assert.match(checkPosts([{ ...base, label: "" }]).join(), /label must be text/);
 });
 
 test("a pick that dropped out leaves the other codes as posted", () => {

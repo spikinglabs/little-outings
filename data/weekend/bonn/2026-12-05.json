@@ -1,0 +1,173 @@
+{
+  "town": "Bonn",
+  "slug": "bonn",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.060Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 45,
+      "max": 5.1,
+      "rain": 2
+    },
+    {
+      "day": "2026-12-06",
+      "code": 45,
+      "max": 1.7,
+      "rain": 7
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-94f04d6df045d8dd0d3f",
+      "type": "event",
+      "title": "Lichtermarkt 2026",
+      "venue": "Evangelischer Kirchenpavillon Bonn, Kaiserplatz 1a",
+      "days": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "time": "16:00",
+      "indoor": false,
+      "tags": [
+        "market"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Lichtermarkt 2026",
+        "en": "Lichtermarkt 2026",
+        "zh": "Lichtermarkt 2026 灯光市集"
+      },
+      "why": {
+        "de": "Fr und Sa ab 16 Uhr, draußen am Evangelischen Kirchenpavillon Bonn. Kein Deutsch nötig.",
+        "en": "Fri & Sat from 4 pm, outdoors at the Evangelischer Kirchenpavillon Bonn. No German needed.",
+        "zh": "周五和周六16点起，在Evangelischer Kirchenpavillon Bonn户外举行，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-fa7c7aabba91f596b66f",
+      "type": "event",
+      "title": "Adventsprogramm im Kinder und Jugendtreff ADEK",
+      "venue": "ADEK Kinder und Jugendtreff, An der evangelischen Kirche 6",
+      "days": [
+        "2026-12-04"
+      ],
+      "time": "17:00",
+      "indoor": true,
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Adventsprogramm im ADEK",
+        "en": "Advent program at ADEK",
+        "zh": "ADEK 降临节活动"
+      },
+      "why": {
+        "de": "Fr um 17 Uhr, drinnen im ADEK Kinder und Jugendtreff: ein Adventsprogramm für Kinder.",
+        "en": "Fri at 5 pm, indoors at the ADEK Kinder und Jugendtreff: an Advent program for kids.",
+        "zh": "周五17点，在ADEK Kinder und Jugendtreff室内举行，是适合孩子的降临节活动。"
+      }
+    },
+    {
+      "id": "ck-evt-48d49f4f738bd4031162",
+      "type": "event",
+      "title": "Ausstellung \"Fotografie, Fotophantasie & Lichtmalerei\"",
+      "venue": "Gesellschaft für Internationale Zusammenarbeit (GIZ), Mäanderbau, Friedrich-Ebert-Allee 36 36",
+      "days": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "09:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "animals",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Ausstellung Fotophantasie",
+        "en": "Exhibition: Fotophantasie",
+        "zh": "Ausstellung Fotophantasie 摄影展"
+      },
+      "why": {
+        "de": "Sa & So ab 9 Uhr, drinnen im GIZ Mäanderbau: Fotografie und Lichtmalerei. Kein Deutsch nötig.",
+        "en": "Sat & Sun from 9 am, indoors at GIZ Mäanderbau: photography and light painting. No German needed.",
+        "zh": "周六和周日9点起，在GIZ Mäanderbau室内展出摄影与光绘作品，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-3fc9501b73110db8ab4d",
+      "type": "event",
+      "title": "Adventsmarkt rund um die Friedenskirche",
+      "venue": "Evangelische Friedenskirche Bonn, Franz-Bücheler-Str. 10",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "12:00",
+      "indoor": false,
+      "tags": [
+        "market",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Adventsmarkt Friedenskirche",
+        "en": "Advent market at Friedenskirche",
+        "zh": "Friedenskirche 降临节市集"
+      },
+      "why": {
+        "de": "Sa ab 12 Uhr, draußen rund um die Evangelische Friedenskirche Bonn. Kein Deutsch nötig.",
+        "en": "Sat from noon, outdoors around the Evangelische Friedenskirche Bonn. No German needed.",
+        "zh": "周六12点起，在Evangelische Friedenskirche Bonn周边户外举行，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-bb1bf908521ec8903c52",
+      "type": "event",
+      "title": "Adventsmarkt",
+      "venue": "Burg Lede, An der Burg Lede 1",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "12:00",
+      "indoor": false,
+      "tags": [
+        "market",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Adventsmarkt auf Burg Lede",
+        "en": "Advent market at Burg Lede",
+        "zh": "Burg Lede 降临节市集"
+      },
+      "why": {
+        "de": "So ab 12 Uhr, draußen auf der Burg Lede: ein Adventsmarkt für die ganze Familie.",
+        "en": "Sun from noon, outdoors at Burg Lede: an Advent market for the whole family.",
+        "zh": "周日12点起，在Burg Lede户外举行的降临节市集，适合全家。"
+      }
+    },
+    {
+      "id": "osm-way-25906756",
+      "type": "place",
+      "title": "Botanischer Garten Melbgarten",
+      "kind": "park",
+      "district": "Stadtbezirk Bonn",
+      "venue": "Nachtigallenweg 66",
+      "days": [],
+      "label": {
+        "de": "Botanischer Garten Melbgarten",
+        "en": "Botanischer Garten Melbgarten",
+        "zh": "Botanischer Garten Melbgarten 植物园公园"
+      },
+      "why": {
+        "de": "Park mit botanischem Garten im Stadtbezirk Bonn, Nachtigallenweg 66. Ideal für einen Spaziergang.",
+        "en": "A park with a botanical garden in Bonn's district, Nachtigallenweg 66. Ideal for a stroll.",
+        "zh": "位于波恩市区Nachtigallenweg 66的植物园公园，适合全家散步探索。"
+      }
+    }
+  ]
+}

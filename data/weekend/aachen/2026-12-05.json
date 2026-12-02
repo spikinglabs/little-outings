@@ -1,0 +1,169 @@
+{
+  "town": "Aachen",
+  "slug": "aachen",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.384Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 45,
+      "max": 4.7,
+      "rain": 2
+    },
+    {
+      "day": "2026-12-06",
+      "code": 45,
+      "max": 5,
+      "rain": 10
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-a87dd99a38e8642e4fde",
+      "type": "event",
+      "title": "Bio- und Regionalmarkt",
+      "venue": "Münsterplatz",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "09:00–14:00",
+      "indoor": false,
+      "tags": [
+        "market"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Bio- und Regionalmarkt",
+        "en": "Organic and regional market",
+        "zh": "有机与本地市集"
+      },
+      "why": {
+        "de": "Samstagvormittag draußen auf dem Münsterplatz – Markt zum Schauen, Staunen und Probieren.",
+        "en": "A Saturday morning market outdoors on Münsterplatz, great for browsing and tasting.",
+        "zh": "周六上午在 Münsterplatz 广场户外逛市集，可以边看边尝，天气干燥。"
+      }
+    },
+    {
+      "id": "ck-evt-4f929ac7c05781b3d97a",
+      "type": "event",
+      "title": "W3 – Wildes Würfel-Wagnis",
+      "venue": "Haus der Ev. Kirche, Frère-Roger-Str. 8-10",
+      "days": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "W3 – Wildes Würfel-Wagnis",
+        "en": "W3 – Wild Dice Adventure",
+        "zh": "W3 – 狂野骰子冒险"
+      },
+      "why": {
+        "de": "Drinnen, Samstag und Sonntag um 10 Uhr – ein Programm, das bei jedem Wetter klappt.",
+        "en": "Indoors at 10:00 on both Saturday and Sunday, so it works in any weather.",
+        "zh": "室内活动，周六和周日上午10点都有，无论天气如何都能参加。"
+      }
+    },
+    {
+      "id": "ck-evt-baa4bb013b890c1fcd3c",
+      "type": "event",
+      "title": "Stabpuppen-Werkstatt – Rahmenprogramm Weihnachtsmarkt",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "15:00–17:00",
+      "indoor": false,
+      "tags": [
+        "diy",
+        "stage",
+        "market",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Stabpuppen-Werkstatt",
+        "en": "Stick puppet workshop",
+        "zh": "Stabpuppen-Werkstatt 手偶工坊"
+      },
+      "why": {
+        "de": "Basteln mit Stabpuppen, draußen am Weihnachtsmarkt – Samstag, dank trockenem Wetter gut machbar.",
+        "en": "Make your own stick puppet outdoors at the Christmas market on dry Saturday afternoon.",
+        "zh": "周六下午在户外圣诞市场亲手制作木棍手偶，天气干燥很适合。"
+      }
+    },
+    {
+      "id": "ck-evt-da8c110a14cc5dbcfaeb",
+      "type": "event",
+      "title": "Vorweihnachtszeit für Familie: Baumschmuck",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "14:00–16:00",
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Vorweihnachtszeit: Baumschmuck",
+        "en": "Pre-Christmas: tree decorating",
+        "zh": "圣诞前夕：装饰圣诞树"
+      },
+      "why": {
+        "de": "Gemeinsam Baumschmuck gestalten – eine gemütliche Familienaktion am Sonntagnachmittag.",
+        "en": "Create tree decorations together in a cosy family session on Sunday afternoon.",
+        "zh": "周日下午全家一起制作圣诞树装饰，温馨又适合亲子。"
+      }
+    },
+    {
+      "id": "ck-evt-f98801cdf997adb86fd9",
+      "type": "event",
+      "title": "Lichterglanz und Kinderstimmen",
+      "venue": "Katschhof",
+      "days": [
+        "2026-12-06"
+      ],
+      "time": "16:00–16:30",
+      "indoor": false,
+      "tags": [],
+      "label": {
+        "de": "Lichterglanz und Kinderstimmen",
+        "en": "Lights and children's voices",
+        "zh": "灯光与童声"
+      },
+      "why": {
+        "de": "Kurze, festliche Stunde draußen am Katschhof mit Lichtern und Kinderstimmen.",
+        "en": "A short festive outdoor hour on Katschhof with lights and children's voices.",
+        "zh": "周日16点在 Katschhof 广场户外的节庆时光，有灯光和孩子们的歌声。"
+      }
+    },
+    {
+      "id": "osm-relation-12868198",
+      "type": "place",
+      "title": "Stadtgarten",
+      "kind": "park",
+      "district": "Frankenberger Viertel",
+      "venue": "Pippinstraße",
+      "days": [],
+      "label": {
+        "de": "Stadtgarten",
+        "en": "Stadtgarten",
+        "zh": "Stadtgarten 公园"
+      },
+      "why": {
+        "de": "Park an der Pippinstraße: ein gemütlicher Ort für einen Familienausflug am Wochenende.",
+        "en": "A park on Pippinstraße: a cozy spot for a family outing this weekend.",
+        "zh": "Pippinstraße 旁的公园，是周末全家散步的惬意好去处。"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-2c4ff94b78c4d713a95e",
+      "title": "Lufonauten - Museumsclub für Kinder",
+      "end": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "town": "Essen",
+  "slug": "essen",
+  "weekend": "2026-12-05",
+  "week": 49,
+  "published_at": "2026-11-30T10:46:15.338Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 45,
+      "max": 4,
+      "rain": 2
+    },
+    {
+      "day": "2026-12-06",
+      "code": 51,
+      "max": 3.1,
+      "rain": 10
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-84d749ee263c385bde4c",
+      "type": "event",
+      "title": "Nikolausmarkt auf Hugenpoet 2026",
+      "venue": "Schloss Hugenpoet, August-Thyssen-Straße 51",
+      "days": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "16:00–22:00",
+      "indoor": false,
+      "tags": [
+        "market",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Nikolausmarkt auf Hugenpoet 2026",
+        "en": "Nikolausmarkt auf Hugenpoet 2026",
+        "zh": "Nikolausmarkt auf Hugenpoet 2026 市集"
+      },
+      "why": {
+        "de": "Fr–So 16–22 Uhr draußen am Schloss Hugenpoet – keine Deutschkenntnisse nötig.",
+        "en": "Fri–Sun 16–22h outdoors at Schloss Hugenpoet – no German needed.",
+        "zh": "周五至周日16–22点，在Schloss Hugenpoet户外举办，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-3d1196c3ce3a1889e209",
+      "type": "event",
+      "title": "Folkwang Adventskalender",
+      "venue": "SANAA-Gebäude, UNESCO-Welterbe Zollverein",
+      "days": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "17:00–21:00",
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Folkwang Adventskalender",
+        "en": "Folkwang Adventskalender",
+        "zh": "Folkwang Adventskalender 活动"
+      },
+      "why": {
+        "de": "Fr–So 17–21 Uhr im SANAA-Gebäude auf dem UNESCO-Welterbe Zollverein.",
+        "en": "Fri–Sun 17–21h at the SANAA building on UNESCO World Heritage Zollverein.",
+        "zh": "周五至周日17–21点，在UNESCO世界遗产Zollverein的SANAA-Gebäude举行。"
+      }
+    },
+    {
+      "id": "ck-evt-4af61d26c87cd714396c",
+      "type": "event",
+      "title": "Zollverein-Eisbahn",
+      "venue": "Zollverein-Eisbahn, Gelsenkirchener Straße 181",
+      "district": "Stoppenberg",
+      "days": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Zollverein-Eisbahn",
+        "en": "Zollverein-Eisbahn",
+        "zh": "Zollverein-Eisbahn 溜冰场"
+      },
+      "why": {
+        "de": "Sa und So ab 10 Uhr, drinnen an der Gelsenkirchener Straße 181 in Stoppenberg.",
+        "en": "Sat & Sun from 10:00, indoors at Gelsenkirchener Straße 181 in Stoppenberg.",
+        "zh": "周六和周日10点起，室内，位于Gelsenkirchener Straße 181（Stoppenberg）。"
+      }
+    },
+    {
+      "id": "ck-evt-3a2f742fbbf522bb72cf",
+      "type": "event",
+      "title": "Ritter Rost feiert Weihnachten",
+      "venue": "Halle 12, Gelsenkirchener Straße 181",
+      "district": "Stoppenberg",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "fest",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Ritter Rost feiert Weihnachten",
+        "en": "Ritter Rost feiert Weihnachten",
+        "zh": "Ritter Rost feiert Weihnachten 活动"
+      },
+      "why": {
+        "de": "Sa 15 Uhr in Halle 12 an der Gelsenkirchener Straße – keine Deutschkenntnisse nötig.",
+        "en": "Sat 15:00 in Halle 12 on Gelsenkirchener Straße – no German needed.",
+        "zh": "周六15点，在Halle 12（Gelsenkirchener Straße 181，Stoppenberg）室内举行，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-5c8a3fe5f5eb08c5d0cc",
+      "type": "event",
+      "title": "Indientag 2026 – Eine Reise durch Kultur, Musik und Tanz",
+      "venue": "Volkshochschule Essen, Burgplatz 1",
+      "days": [
+        "2026-12-05"
+      ],
+      "time": "17:00–19:30",
+      "indoor": true,
+      "tags": [
+        "music",
+        "sport"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Indientag 2026 – Kultur, Musik, Tanz",
+        "en": "Indientag 2026 – Culture, Music, Dance",
+        "zh": "Indientag 2026 – 文化、音乐与舞蹈"
+      },
+      "why": {
+        "de": "Sa 17–19:30 Uhr drinnen in der Volkshochschule Essen, Burgplatz 1 – ohne Deutsch.",
+        "en": "Sat 17–19:30h indoors at Volkshochschule Essen, Burgplatz 1 – no German needed.",
+        "zh": "周六17–19:30点，在Volkshochschule Essen（Burgplatz 1）室内举行，无需德语。"
+      }
+    }
+  ]
+}
