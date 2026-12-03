@@ -1,0 +1,12 @@
+# Suggested by a parent (inbox #38), approved in the admin.
+# Edit here to fix it. If the sender edits it, approving again replaces this file.
+title: "Achtsame Bewegung zur Musik mit Körperwahrnehmung"
+venue: "Rellinghauser Str. 10–14"
+town: "Essen"
+start: "2026-12-12"
+time: "15:30–17:00"
+price: { free: false, text: "39,90 €" }
+note: "Die Veranstaltung richtet sich an Erwachsene und ist auf Bewegung und Entspannung ausgelegt. Ein Programm für Kinder wird auf dem Plakat nicht erwähnt."
+by: "Allo.Land"
+by_id: "d5cb00e5"
+trust: { level: community }
