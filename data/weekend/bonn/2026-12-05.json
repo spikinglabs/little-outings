@@ -5,20 +5,6 @@
   "week": 49,
   "published_at": "2026-11-30T10:46:15.060Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-05",
-      "code": 45,
-      "max": 5.1,
-      "rain": 2
-    },
-    {
-      "day": "2026-12-06",
-      "code": 45,
-      "max": 1.7,
-      "rain": 7
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-94f04d6df045d8dd0d3f",
@@ -168,6 +154,21 @@
         "en": "A park with a botanical garden in Bonn's district, Nachtigallenweg 66. Ideal for a stroll.",
         "zh": "位于波恩市区Nachtigallenweg 66的植物园公园，适合全家散步探索。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-04T02:36:41.550Z",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 3,
+      "max": 6.9,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 45,
+      "max": 1.1,
+      "rain": 0
     }
   ]
 }

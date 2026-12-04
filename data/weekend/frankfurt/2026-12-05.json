@@ -5,20 +5,6 @@
   "week": 49,
   "published_at": "2026-11-30T10:46:15.246Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-05",
-      "code": 3,
-      "max": 5.7,
-      "rain": 0
-    },
-    {
-      "day": "2026-12-06",
-      "code": 61,
-      "max": 5.5,
-      "rain": 3
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-1f4a563537e86ab51122",
@@ -168,6 +154,21 @@
         "en": "Open on weekends, Sat 10am–9pm and Sun 10am–8pm, good for an indoor outing with the kids.",
         "zh": "周末营业：周六10:00–21:00，周日10:00–20:00，适合全家室内外出活动。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-04T02:36:41.780Z",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 3,
+      "max": 5.8,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 48,
+      "max": 0.2,
+      "rain": 0
     }
   ]
 }

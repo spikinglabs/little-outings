@@ -5,20 +5,6 @@
   "week": 49,
   "published_at": "2026-11-30T10:46:15.338Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-05",
-      "code": 45,
-      "max": 4,
-      "rain": 2
-    },
-    {
-      "day": "2026-12-06",
-      "code": 51,
-      "max": 3.1,
-      "rain": 10
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-84d749ee263c385bde4c",
@@ -149,6 +135,21 @@
         "en": "Sat 17–19:30h indoors at Volkshochschule Essen, Burgplatz 1 – no German needed.",
         "zh": "周六17–19:30点，在Volkshochschule Essen（Burgplatz 1）室内举行，无需德语。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-04T02:36:41.883Z",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 3,
+      "max": 7.5,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 3,
+      "max": 2.9,
+      "rain": 0
     }
   ]
 }

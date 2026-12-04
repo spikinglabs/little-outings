@@ -5,20 +5,6 @@
   "week": 49,
   "published_at": "2026-11-30T10:46:15.153Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-05",
-      "code": 48,
-      "max": 0.1,
-      "rain": 0
-    },
-    {
-      "day": "2026-12-06",
-      "code": 61,
-      "max": 7.1,
-      "rain": 19
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-6a4369f196c65f984568",
@@ -169,6 +155,21 @@
         "en": "Free indoor fun for kids in Kreuzberg, open Saturdays and Sundays from 10:00 to 17:00.",
         "zh": "免费的室内活动，适合孩子在 Kreuzberg 的 Jüdisches Museum Berlin 玩耍，周末10:00至17:00开放。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-04T02:36:41.675Z",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 51,
+      "max": 3.7,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 45,
+      "max": 0.9,
+      "rain": 0
     }
   ]
 }

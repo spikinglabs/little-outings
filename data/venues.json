@@ -46,9 +46,6 @@
  "https://centre-charlemagne.eu/termin/karl-der-grosse-4/": {
   "venue": "Centre Charlemagne"
  },
- "https://centre-charlemagne.eu/termin/monarchen-macht-moneten-kroenungen-in-aachen-10/": {
-  "venue": "Centre Charlemagne"
- },
  "https://centre-charlemagne.eu/termin/rom-in-bronze-kaiserportraets-von-wil-van-der-laan-2/": {
   "venue": "Centre Charlemagne",
   "street": "Katschhof"
@@ -407,9 +404,6 @@
   "venue": "Ludwig Forum Aachen",
   "street": "Jülicher Straße 97–109"
  },
- "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst/2026-12-03/": {
-  "venue": "SLM"
- },
  "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst/2027-01-14/": {
   "venue": "SLM"
  },
@@ -482,6 +476,10 @@
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-machet-die-tore-weit-musik-zur-advents-und-weihnachtszeit-1": {
   "venue": "Historisches Rathaus zu Köln (Piazzetta)",
   "street": "Rathausplatz 1"
+ },
+ "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-the-swingcredibles-feat-joo-kraus": {
+  "venue": "Aula, Hauptgebäude",
+  "street": "Albertus-Magnus-Platz"
  },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/weihnachtsmarkt-fuer-nachhaltigkeit-1": {
   "venue": "Mensa (Mittelgeschoss)",
@@ -586,14 +584,6 @@
   "venue": "Stadtmuseum Düren, Veranstaltungsraum EG",
   "street": "Arnoldsweilerstraße 38"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/eintrittsfreier-donnerstag-im-lhm-03-12-2026": {
-  "venue": "Leopold-Hoesch-Museum",
-  "street": "Hoeschplatz 1"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/eintrittsfreier-donnerstag-im-papiermuseum-03-12-2026": {
-  "venue": "Papiermuseum Düren",
-  "street": "Wallstraße 2-8"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/eiskaltes-herz-kuehler-kopf": {
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
@@ -685,6 +675,50 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/herr-dre-diebe": {
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtmuseum",
+  "street": "Arnoldsweilerstraße 38"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
   "venue": "Stadtmuseum",
@@ -788,10 +822,6 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/udo-unsterblich-12-12-2026": {
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/undo-die-erste-geschichte-aus-dem-unland": {
-  "venue": "Nelly-Pütz Berufskolleg",
-  "street": "Zülpicher Straße 50"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/vintage-wonderland": {
   "venue": "Theater Düren im Haus der Stadt",

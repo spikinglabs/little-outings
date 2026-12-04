@@ -5,20 +5,6 @@
   "week": 49,
   "published_at": "2026-11-30T10:46:15.014Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-05",
-      "code": 45,
-      "max": 4.4,
-      "rain": 2
-    },
-    {
-      "day": "2026-12-06",
-      "code": 45,
-      "max": 2.1,
-      "rain": 8
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-b16538093e593aa88f9f",
@@ -112,6 +98,21 @@
       "district": "Neustadt/Nord",
       "venue": "Konrad-Adenauer-Ufer",
       "days": []
+    }
+  ],
+  "refreshed_at": "2026-12-04T02:36:41.472Z",
+  "weather": [
+    {
+      "day": "2026-12-05",
+      "code": 3,
+      "max": 7,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-06",
+      "code": 45,
+      "max": 3.4,
+      "rain": 0
     }
   ]
 }
