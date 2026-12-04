@@ -95,11 +95,11 @@ function pickSheet(p: Pick, code: string, kindName: (k: string) => string): Shee
     lines: [
       name !== p.title ? `德语原名：${p.title}` : "",
       where ? `地点：${where}` : "",
-      p.indoor === true ? "室内，下雨也能去" : p.indoor === false ? "户外" : "",
+      p.indoor === true ? "在室内，下雨也不怕" : p.indoor === false ? "在户外，记得看看天气" : "",
     ].filter(Boolean),
     note: textIn(p.why, "zh") || undefined,
     code,
-    foot: "信息以主办方为准，出发前请再确认",
+    foot: "以主办方为准，出发前再确认一下",
   };
 }
 
@@ -123,38 +123,40 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
   const events = ed.picks.filter((p) => p.type === "event").length;
   const places = ed.picks.length - events;
   const weather = weatherLine(ed.weather, "zh");
-  const holiday = ed.holiday ? (ed.holiday.last ? "学校假期最后一天" : "学校假期中") : "";
+  const holiday = ed.holiday ? (ed.holiday.last ? "学校假期最后一天啦" : "学校还在放假") : "";
   const cover: Sheet = {
     tone: "gold",
-    tag: `本周末 · ${o.townZh}`,
+    tag: `这周末 · ${o.townZh}`,
     // A long name gets a line of its own rather than being split mid-name.
-    title: [...o.townZh].length >= 5 ? `${o.townZh}\n带娃周末去哪` : `${o.townZh}带娃\n周末去哪`,
+    title: [...o.townZh].length >= 5 ? `${o.townZh}\n这周末带娃去哪玩` : `${o.townZh}这周末\n带娃去哪玩`,
     lines: [
       dayIso(sat) + " –",
       dayIso(addDays(sat, 1)),
       weather ? `天气：${weather}` : "",
       holiday,
-      [events ? `${events} 个活动` : "", places ? `${places} 个好去处` : ""].filter(Boolean).join("，"),
+      `挑了${[events ? ` ${events} 个活动` : "", places ? ` ${places} 个好去处` : ""].filter(Boolean).join("，")}`,
     ].filter(Boolean),
     foot: "每周一、五更新",
   };
   const end: Sheet = {
     tone: "ink",
-    title: `还有 ${o.more.events} 个活动\n和 ${o.more.places} 个好去处`,
-    lines: ["游乐场、室内乐园、农场、亲子咖啡馆，都有中文介绍"],
+    title: `没挑中的话\n还有 ${o.more.events} 个活动`,
+    lines: [`和 ${o.more.places} 个带娃好去处`, "游乐场、室内乐园、农场、亲子咖啡馆，都有中文介绍"],
     search: "小鹿出游 Allo Outings",
-    note: "在浏览器里搜索「小鹿出游 Allo Outings」，再在网站的搜索框输入卡片右下角的编号，就能直接打开那个活动。",
+    note: "浏览器搜「小鹿出游 Allo Outings」，把卡片右下角的编号输进网站的搜索框，就能直接看到那个活动。",
     foot: "地点数据部分来自 © OpenStreetMap 贡献者",
   };
   const caption = [
-    `${o.townZh}本周末带娃去哪儿，挑了 ${ed.picks.length} 个👇`,
+    `${o.townZh}这周末带娃去哪？帮大家挑了 ${ed.picks.length} 个👇`,
     [weekendIso(sat), weather ? `天气：${weather}` : ""].filter(Boolean).join(" · "),
     holiday,
     "",
     ...ed.picks.map((p, i) => pickLine(p, i, codes[i], o.kindName)),
     "",
-    "活动信息以主办方为准，出发前请再确认～",
-    `还有 ${o.more.events} 个活动和 ${o.more.places} 个带娃好去处：浏览器搜索「小鹿出游 Allo Outings」，在网站搜索框输入编号就能找到对应活动。`,
+    "时间地点以主办方为准，出发前记得再确认一下～",
+    `没挑中的话，这周末还有 ${o.more.events} 个活动、${o.more.places} 个遛娃的地方。浏览器搜「小鹿出游 Allo Outings」，在搜索框输编号就能找到～`,
+    "",
+    "你们这周末打算带娃去哪？评论区聊聊～",
     "",
     hashtags(TAGS(o.townZh)),
   ];
