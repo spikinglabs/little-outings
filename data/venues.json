@@ -70,6 +70,9 @@
   },
   "read": 3
  },
+ "https://couven-museum.de/event/couven-museum-trifft-caros-laedchen-winterliche-deko-tannenzapfen/": {
+  "venue": "Couven Museum"
+ },
  "https://couven-museum.de/event/fernoestliche-motive-in-der-wohnkultur-des-18-und-19-jahrhunderts-6/": {
   "venue": null,
   "guess": {
@@ -112,11 +115,6 @@
    "venue": "KJW Pasinger Fabrik @ 1 August-Exter-Straße, München, Bayern, 81245, Deutschland",
    "why": "Kultur & Spielraum e.V. runs the Kinder- und Jugendkulturwerkstatt (KJW) in the Pasinger Fabrik, which hosts their annual 'Bäng! Fasching' event."
   },
-  "read": 3
- },
- "https://events.timely.fun/ewx8j2kb/event/78461369/20261204150000": {
-  "venue": null,
-  "guess": null,
   "read": 3
  },
  "https://events.timely.fun/ewx8j2kb/event/78461385/20270130150000": {
@@ -540,10 +538,6 @@
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/de-knippschaft-weihnachtskonzert": {
-  "venue": "Theater Düren im Haus der Stadt",
-  "street": "Stefan-Schwer-Straße 4-6"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/die-schneekoenigin": {
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
@@ -826,6 +820,10 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/vintage-wonderland": {
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/weihnachtliches-konzert-der-musikschule-dueren-in-der-marienkirche-16-12-2026": {
+  "venue": "Kath. Kirche St. Marien",
+  "street": "Franziskanerstraße"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/weihnachtshaus-der-stadt": {
   "venue": "Theater Düren im Haus der Stadt",
