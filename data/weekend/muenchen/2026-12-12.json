@@ -1,0 +1,168 @@
+{
+  "town": "München",
+  "slug": "muenchen",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:15.330Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 3,
+      "max": 1.8,
+      "rain": 48
+    },
+    {
+      "day": "2026-12-13",
+      "code": 71,
+      "max": 1.2,
+      "rain": 37
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-c195c7efbdfc59186fad",
+      "type": "event",
+      "title": "Backen zu Weihnachten Eltern-Kind-Backkurs mit Kindern von 4 bis 8 Jahren",
+      "venue": "Fürstenried-Ost",
+      "days": [
+        "2026-12-11"
+      ],
+      "time": "14:00",
+      "tags": [
+        "diy",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Backen zu Weihnachten (4–8 Jahre)",
+        "en": "Baking for Christmas (ages 4–8)",
+        "zh": "Backen zu Weihnachten 亲子烘焙课（4–8岁）"
+      },
+      "why": {
+        "de": "Fr 14:00 in Fürstenried-Ost: Eltern und Kinder backen gemeinsam zu Weihnachten, überwiegend auf Deutsch.",
+        "en": "Friday 14:00 in Fürstenried-Ost: parents and kids bake together for Christmas, mostly in German.",
+        "zh": "周五14:00，在Fürstenried-Ost街区，亲子一起为圣诞节烘焙，课程主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-2a667813f3a01cd8fa3b",
+      "type": "event",
+      "title": "Bienenwachs",
+      "venue": "Stadtbibliothek Isarvorstadt",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [
+        "animals"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Bienenwachs",
+        "en": "Bienenwachs",
+        "zh": "Bienenwachs 活动"
+      },
+      "why": {
+        "de": "Sa 10:00 in der Stadtbibliothek Isarvorstadt, drinnen und ohne Deutschkenntnisse möglich.",
+        "en": "Saturday 10:00 at Stadtbibliothek Isarvorstadt, indoors, and no German needed.",
+        "zh": "周六10:00，在Stadtbibliothek Isarvorstadt图书馆室内举行，无需德语能力。"
+      }
+    },
+    {
+      "id": "ck-evt-c7b92015d28bf32dcb7a",
+      "type": "event",
+      "title": "Backen zu Weihnachten Eltern-Kind-Backkurs mit Kindern von 8 bis 12 Jahren",
+      "venue": "Hasenbergl",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "10:00",
+      "tags": [
+        "diy",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Backen zu Weihnachten (8–12 Jahre)",
+        "en": "Baking for Christmas (ages 8–12)",
+        "zh": "Backen zu Weihnachten 亲子烘焙课（8–12岁）"
+      },
+      "why": {
+        "de": "So 10:00 in Hasenbergl: Eltern-Kind-Backkurs für Kinder von 8 bis 12 Jahren, überwiegend auf Deutsch.",
+        "en": "Sunday 10:00 in Hasenbergl: a parent-child baking course for kids aged 8 to 12, mostly in German.",
+        "zh": "周日10:00，在Hasenbergl街区，为8至12岁儿童开设的亲子烘焙课，课程主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-40689e836f09c5129962",
+      "type": "event",
+      "title": "Familienworkshops mit der Münchner Volkshochschule (MVHS)",
+      "venue": "Archäologische Staatssammlung, Lerchenfeldstraße 2",
+      "district": "Altstadt-Lehel",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "10:30",
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Familienworkshops mit der MVHS",
+        "en": "Family workshops with the MVHS",
+        "zh": "Münchner Volkshochschule (MVHS) 家庭工作坊"
+      },
+      "why": {
+        "de": "So 10:30 in der Archäologischen Staatssammlung, Lerchenfeldstraße 2; ohne Deutschkenntnisse möglich.",
+        "en": "Sunday 10:30 at the Archäologische Staatssammlung, Lerchenfeldstraße 2; no German needed.",
+        "zh": "周日10:30，在Lerchenfeldstraße 2号的Archäologische Staatssammlung考古博物馆举行，无需德语能力。"
+      }
+    },
+    {
+      "id": "ck-evt-145fb7ffb6385a44ec21",
+      "type": "event",
+      "title": "mini.musik Kinderkonzert-Reihe: ''Ein Engel fällt aus allen Wolken''",
+      "venue": "Gasteig HP8",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "16:00–18:00",
+      "tags": [
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "mini.musik Kinderkonzert",
+        "en": "mini.musik children's concert",
+        "zh": "mini.musik 儿童音乐会系列"
+      },
+      "why": {
+        "de": "So 16:00–18:00 im Gasteig HP8: Konzert „Ein Engel fällt aus allen Wolken“, ohne Deutschkenntnisse.",
+        "en": "Sunday 16:00–18:00 at Gasteig HP8: the concert „Ein Engel fällt aus allen Wolken“, no German needed.",
+        "zh": "周日16:00–18:00，在Gasteig HP8音乐厅演出《Ein Engel fällt aus allen Wolken》，无需德语能力。"
+      }
+    },
+    {
+      "id": "osm-way-224428865",
+      "type": "place",
+      "title": "Spielplatz Bürgermeister-Prenn-Straße",
+      "kind": "playground",
+      "hours": "Mo-Su,PH 08:00-20:00",
+      "free": true,
+      "venue": "Bürgermeister-Prenn-Straße",
+      "days": [],
+      "label": {
+        "de": "Spielplatz Bürgermeister-Prenn-Straße",
+        "en": "Playground Bürgermeister-Prenn-Straße",
+        "zh": "Bürgermeister-Prenn-Straße 游乐场"
+      },
+      "why": {
+        "de": "Kostenlos und täglich 8:00–20:00 Uhr geöffnet, auch an Feiertagen – ideal für einen spontanen Ausflug.",
+        "en": "Free and open daily 8:00–20:00, including public holidays, ideal for a spontaneous outing.",
+        "zh": "免费开放，每天8:00–20:00，法定节假日也开放，适合临时外出游玩。"
+      }
+    }
+  ]
+}

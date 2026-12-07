@@ -1,0 +1,195 @@
+{
+  "town": "Düsseldorf",
+  "slug": "duesseldorf",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:15.296Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 51,
+      "max": 5.3,
+      "rain": 22
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 7,
+      "rain": 45
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-20b03f6cd5a81f06055e",
+      "type": "event",
+      "title": "DIE LEUCHTENDEN GÄRTEN",
+      "venue": "Schloss Benrath, Benrather Schlossallee 100-108",
+      "district": "Benrath",
+      "days": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "17:00",
+      "tags": [],
+      "label": {
+        "de": "Die leuchtenden Gärten Benrath",
+        "en": "Glowing gardens at Schloss Benrath",
+        "zh": "Schloss Benrath 发光花园"
+      },
+      "why": {
+        "de": "Lichterzauber im Schlossgarten, an allen Wochenendtagen ab 17 Uhr, ganz ohne Worte.",
+        "en": "Light magic in the palace gardens from 17:00 on all weekend days, no words needed.",
+        "zh": "周末每天17点起在宫殿花园观赏灯光，无需语言，适合全家夜晚散步。"
+      }
+    },
+    {
+      "id": "ck-evt-005b0ad1b80678d4fd4e",
+      "type": "event",
+      "title": "Eltern-Kind-Workshop: Waldweihnacht im Grafenberger Wald Für Eltern und Kinder ab 4 Jahren",
+      "venue": "Grafenberger Wald, Rennbahnstraße",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "10:00",
+      "price": "10,00 €",
+      "book": true,
+      "indoor": false,
+      "tags": [
+        "diy",
+        "outside",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Waldweihnacht im Grafenberger Wald",
+        "en": "Winter forest Christmas walk",
+        "zh": "Grafenberger Wald 森林圣诞活动"
+      },
+      "why": {
+        "de": "Draußen im Wald bei trockenem Samstag, ab 4 Jahren, ohne Deutschkenntnisse nötig.",
+        "en": "Outdoors in the forest on a dry Saturday, for ages 4+, no German needed.",
+        "zh": "周六天气干燥适合户外，4岁起，无需德语，在森林里一起过圣诞。"
+      }
+    },
+    {
+      "id": "ck-evt-75e7cc1232e447153e1e",
+      "type": "event",
+      "title": "Süßes aus der Pralinenwerkstatt",
+      "venue": "Städt. Familienzentrum Am Litzgraben im Verbund mit Angeraue, Angeraue 3",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "10:00",
+      "price": "Die Kursgebühr beträgt für ein Kind und eine erwachsene Begleitperson 11,00€ inklusive Lebensmittel. Eine Ermäßigung ist jederzeit möglich. Sprechen Sie uns hierfür gerne an.",
+      "book": true,
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Pralinenwerkstatt für Kinder",
+        "en": "Chocolate truffle workshop",
+        "zh": "儿童巧克力松露制作坊"
+      },
+      "why": {
+        "de": "Selbst Pralinen herstellen, Lebensmittel inklusive, drinnen und ohne Deutsch.",
+        "en": "Make your own truffles with ingredients included, indoors, no German needed.",
+        "zh": "亲手制作松露巧克力，材料已含在费用内，室内进行，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-bafc116129c359c2a8b8",
+      "type": "event",
+      "title": "Abenteuersporthalle",
+      "venue": "Vennhausen Familienzentrum Chemnitzer Str., Chemnitzer Str. 43",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "13:00",
+      "book": true,
+      "indoor": true,
+      "tags": [
+        "sport"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Abenteuersporthalle",
+        "en": "Adventure gym hall",
+        "zh": "冒险运动馆"
+      },
+      "why": {
+        "de": "Bewegungsspaß in der Halle am Nachmittag, auch bei Regen gut machbar.",
+        "en": "Active afternoon fun in an indoor hall, a good option even if it rains.",
+        "zh": "下午在室内场馆活动身体，遇到下雨也很合适。"
+      }
+    },
+    {
+      "id": "ck-evt-469c833404f1cff08206",
+      "type": "event",
+      "title": "Haste Töne",
+      "venue": "Bürgerhaus Reisholz, Kappeler Straße 231",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "price": "3,50 Euro (ermäßigt 3 Euro)",
+      "book": true,
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Haste Töne – Musik für Kinder",
+        "en": "Haste Töne music for kids",
+        "zh": "Haste Töne 儿童音乐活动"
+      },
+      "why": {
+        "de": "Sonntag drinnen bei möglichem Regen, mit günstigem Eintritt von 3,50 Euro.",
+        "en": "An indoor Sunday option for rainy weather, with a low entry of 3.50 euros.",
+        "zh": "周日天气可能下雨，室内进行，门票仅3.50欧元，经济实惠。"
+      }
+    },
+    {
+      "id": "osm-node-6284604507",
+      "type": "place",
+      "title": "Schwimm in Bilk",
+      "kind": "pool",
+      "hours": "Mo-Fr 06:30-21:00; Sa,Su 08:00-16:00",
+      "indoor": true,
+      "district": "Unterbilk",
+      "venue": "Bachstraße 145",
+      "days": [],
+      "label": {
+        "de": "Schwimm in Bilk",
+        "en": "Schwimm in Bilk",
+        "zh": "Schwimm in Bilk 游泳池"
+      },
+      "why": {
+        "de": "Ein Hallenbad in Unterbilk, am Wochenende von 8 bis 16 Uhr geöffnet, perfekt auch bei Regenwetter!",
+        "en": "An indoor pool in Unterbilk, open 8:00–16:00 on weekends, so it's great for a rainy day!",
+        "zh": "Unterbilk 的室内游泳池，周末 8:00–16:00 开放，下雨天也能尽情玩水！"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-3157d2e0ec93aeccc761",
+      "title": "Farbenzauber und Klangreise für Eltern und Kinder ab 2 Jahren",
+      "venue": "Stadtmitte, Hohenzollernstr. 24, efa, Hohenzollernstr. 24",
+      "end": "2026-12-16"
+    },
+    {
+      "id": "ck-evt-c542c7b693ed1648d7fb",
+      "title": "Kreativer Tanz Für Eltern und Kinder von 3 bis 5 Jahren",
+      "venue": "Familientreff Oberkassel, Wildenbruchstraße 27",
+      "end": "2026-12-11"
+    },
+    {
+      "id": "ck-evt-98089ecead6edf12b117",
+      "title": "Bewegungsfreude und kreatives Tunfür Eltern und Kinder im Alter von 3-5 Jahren",
+      "venue": "Pempelfort, Collenbachstr. 10, efa-Stadtteiltreff, Collenbachstr. 10",
+      "end": "2026-12-12"
+    }
+  ]
+}

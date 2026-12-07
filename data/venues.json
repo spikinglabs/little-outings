@@ -2,9 +2,6 @@
  "https://aachenerkinder.de/veranstaltung/omas-vorratsschrank-kueche-und-haushalt-im-18-und-19-jahrhundert/": {
   "venue": "Couven Museum"
  },
- "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2026-12-06/": {
-  "venue": "Centre Charlemagne"
- },
  "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2026-12-13/": {
   "venue": "Centre Charlemagne"
  },
@@ -47,9 +44,6 @@
   "venue": "Centre Charlemagne"
  },
  "https://centre-charlemagne.eu/termin/von-aquae-granni-bis-roma-secunda-6/": {
-  "venue": "Centre Charlemagne"
- },
- "https://centre-charlemagne.eu/termin/von-koenigen-pilgerinnen-und-anderen-gaesten-die-welt-zu-besuch-in-aachen-3/": {
   "venue": "Centre Charlemagne"
  },
  "https://couven-museum.de/event/alles-couven-oder-was-19/": {
@@ -120,10 +114,6 @@
   },
   "read": 3
  },
- "https://gedenkort-papestrasse.de/events/oeffentliche-fuehrung-8/": {
-  "venue": "Gedenkort SA-Gefängnis Papestraße",
-  "street": "Werner-Voß-Damm 54 a"
- },
  "https://gedenkort-papestrasse.de/events/oeffentliche-fuehrung-anschliessende-fuehrung-durch-die-sonderausstellung-durch-ein-fenster-gesehen/": {
   "venue": "Gedenkort SA-Gefängnis Papestraße",
   "street": "Werner-Voß-Damm 54 a"
@@ -179,14 +169,6 @@
   "guess": {
    "venue": "Historisches Museum Frankfurt",
    "why": "The event is a family tour through the permanent exhibition 'Frankfurt Einst?' at the Historisches Museum Frankfurt."
-  },
-  "read": 3
- },
- "https://historisches-museum-frankfurt.ticketfritz.de/Event/Kalender/26538?Typ=Vorlage": {
-  "venue": null,
-  "guess": {
-   "venue": "Historisches Museum Frankfurt",
-   "why": "The event is a guided tour of the highlights of Historisches Museum Frankfurt, organized directly by the museum."
   },
   "read": 3
  },
@@ -417,14 +399,6 @@
   },
   "read": 3
  },
- "https://suermondt-ludwig-museum.de/event/vorweihnachtszeit-fuer-familie-baumschmuck/": {
-  "venue": null,
-  "guess": {
-   "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event URL and text reference the museum admission fee, indicating it takes place at Suermondt-Ludwig-Museum."
-  },
-  "read": 3
- },
  "https://suermondt-ludwig-museum.de/event/vorweihnachtszeit-fuer-familie-weihnachtskarten-und-geschenkanhaenger-2/": {
   "venue": null,
   "guess": {
@@ -457,7 +431,7 @@
   "venue": "Basilika St. Aposteln",
   "street": "Neumarkt 30"
  },
- "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-machet-die-tore-weit-musik-zur-advents-und-weihnachtszeit-1": {
+ "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-machet-die-tore-weit-musik-zur-advents-und-weihnachtszeit": {
   "venue": "Historisches Rathaus zu Köln (Piazzetta)",
   "street": "Rathausplatz 1"
  },
@@ -540,10 +514,6 @@
   "venue": "Stadtmuseum",
   "street": "Arnoldsweilerstraße 38"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/dueren-damals-und-heute_copy_copy_copy": {
-  "venue": "Stadtmuseum",
-  "street": "Arnoldsweilerstraße 38"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/dueren-damals-und-heute_copy_copy_copy_copy": {
   "venue": "Stadtmuseum",
   "street": "Arnoldsweilerstraße 38"
@@ -575,10 +545,6 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/familienfuehrung-20-12-2026": {
   "venue": "Papiermuseum Düren",
   "street": "Wallstraße 2-8"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/ffentlich-fuehrung-06-12-2026-1": {
-  "venue": "Leopold-Hoesch-Museum",
-  "street": "Hoeschplatz 1"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/ffentliche-fuehrung-im-stadtmuseum": {
   "venue": "Stadtmuseum Düren",
@@ -629,10 +595,6 @@
   "street": "Arnoldsweilerstraße 38"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/filmvorfuehrung-ebenezer": {
-  "venue": "Das Lumen Filmtheater",
-  "street": "Fritz-Erler Straße 21"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/filmvorfuehrung-mission-maeusejagd-chaos-unterm-weihnachtsbaum": {
   "venue": "Das Lumen Filmtheater",
   "street": "Fritz-Erler Straße 21"
  },
@@ -739,10 +701,6 @@
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/lukpuppentheater-ein-olchi-unterm-graetenbaum": {
-  "venue": "KOMM – Kulturzentrum Pleußmühle",
-  "street": "August-Klotz Straße 21"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/lukpuppentheater-ein-olchi-unterm-graetenbaum-07-12-2026": {
   "venue": "KOMM – Kulturzentrum Pleußmühle",
   "street": "August-Klotz Straße 21"
@@ -750,10 +708,6 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/maya-schweizer-uedra": {
   "venue": "Leopold-Hoesch-Museum",
   "street": "Hoeschplatz 1"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/mission-maeusejagd": {
-  "venue": "Das Lumen Filmtheater",
-  "street": "Fritz-Erler Straße 21"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/musik-im-foyer": {
   "venue": "Haus der Stadt",
@@ -807,10 +761,6 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/weihnachtliches-konzert-der-musikschule-dueren-in-der-marienkirche-16-12-2026": {
   "venue": "Kath. Kirche St. Marien",
   "street": "Franziskanerstraße"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/weihnachtshaus-der-stadt": {
-  "venue": "Theater Düren im Haus der Stadt",
-  "street": "Stefan-Schwer-Straße 4-6"
  },
  "https://www.koeln.de/event/konzert-des-jugendsinfonieorchesters-der-rheinischen-musikschule-koeln/": {
   "venue": "Hochschule für Musik und Tanz Köln",

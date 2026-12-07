@@ -1,0 +1,174 @@
+{
+  "town": "Berlin",
+  "slug": "berlin",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:15.313Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 3,
+      "max": 0.7,
+      "rain": 6
+    },
+    {
+      "day": "2026-12-13",
+      "code": 3,
+      "max": -0.1,
+      "rain": 14
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-f0b73be08befdf733729",
+      "type": "event",
+      "title": "Winter Wonderland",
+      "venue": "Britzer Garten, Sangerhauser Weg 1",
+      "district": "Neukölln",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "10:00–20:00",
+      "indoor": false,
+      "tags": [],
+      "label": {
+        "de": "Winter Wonderland im Britzer Garten",
+        "en": "Winter Wonderland at Britzer Garten",
+        "zh": "Britzer Garten 冬日乐园"
+      },
+      "why": {
+        "de": "Draußen bei trockenem Wetter: Winterzauber im Britzer Garten, an beiden Tagen von 10 bis 20 Uhr.",
+        "en": "Outdoors in the dry weather: winter fun at Britzer Garten, open both days from 10 to 20.",
+        "zh": "天气干燥适合户外，周六周日10点至20点，在Britzer Garten享受冬日乐趣。"
+      }
+    },
+    {
+      "id": "ck-evt-81ebfb4fb20845f2a576",
+      "type": "event",
+      "title": "Kinder tanzen – Alice im Wunderland",
+      "venue": "Großes Haus, Bismarckstraße 35",
+      "district": "Charlottenburg-Wilmersdorf",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "sport"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kinder tanzen: Alice im Wunderland",
+        "en": "Kids dance: Alice in Wonderland",
+        "zh": "儿童舞蹈：爱丽丝梦游仙境"
+      },
+      "why": {
+        "de": "Tanzvorstellung für Kinder im Großen Haus, Samstag um 11 Uhr, drinnen und ohne Deutsch nötig.",
+        "en": "A dance show for children at Großes Haus, Saturday at 11:00, indoors and needs no German.",
+        "zh": "周六11点在Großes Haus为儿童演出舞蹈剧，室内进行，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-dad505f8eada68ecc3b8",
+      "type": "event",
+      "title": "Familienkonzert: »Der Nussknacker«",
+      "venue": "Philharmonie Berlin, Herbert-von-Karajan-Straße 1",
+      "district": "Mitte",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "tags": [
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Familienkonzert: Der Nussknacker",
+        "en": "Family concert: The Nutcracker",
+        "zh": "亲子音乐会：胡桃夹子"
+      },
+      "why": {
+        "de": "Ein Familienklassiker mit Musik, an beiden Tagen um 15 Uhr in der Philharmonie Berlin, ohne viel Deutsch.",
+        "en": "A family classic with music, both days at 15:00 at Philharmonie Berlin, needs little German.",
+        "zh": "经典亲子音乐会，周六周日15点在Philharmonie Berlin举行，几乎不需要德语。"
+      }
+    },
+    {
+      "id": "ck-evt-3a0e34187769ff4bb387",
+      "type": "event",
+      "title": "Familienkonzert: »Nussknacker«",
+      "venue": "Philharmonie Berlin, Herbert-von-Karajan-Straße 1",
+      "district": "Mitte",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "tags": [
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Taschenlampenweihnachtskonzert",
+        "en": "Flashlight Christmas concert",
+        "zh": "手电筒圣诞音乐会"
+      },
+      "why": {
+        "de": "Abendkonzert mit Taschenlampen in den Gärten der Welt, Samstag um 17 Uhr, ohne Deutsch nötig.",
+        "en": "An evening concert with flashlights at Gärten der Welt, Saturday at 17:00, needs no German.",
+        "zh": "周六17点在Gärten der Welt举行手电筒晚间音乐会，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-c8d8f895d354eac543c3",
+      "type": "event",
+      "title": "Kreativwerkstatt: Wintermotive bemalen",
+      "venue": "Deutsches Technikmuseum, Trebbiner Straße 9",
+      "district": "Friedrichshain-Kreuzberg",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "10:30–13:30",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kreativwerkstatt: Wintermotive malen",
+        "en": "Creative workshop: paint winter scenes",
+        "zh": "创意工作坊：绘制冬季图案"
+      },
+      "why": {
+        "de": "Malen im Deutschen Technikmuseum, Sonntag von 10:30 bis 13:30 Uhr, drinnen und warm.",
+        "en": "Painting at Deutsches Technikmuseum, Sunday 10:30 to 13:30, indoors and warm.",
+        "zh": "周日10:30至13:30在Deutsches Technikmuseum室内绘画，温暖舒适。"
+      }
+    },
+    {
+      "id": "osm-way-83189024",
+      "type": "place",
+      "title": "Tierpark Neukölln",
+      "kind": "zoo",
+      "hours": "Apr-Oct: 09:00-18:00; Nov-Mar: 09:00-15:30",
+      "free": true,
+      "district": "Kreuzberg",
+      "venue": "Hasenheide 82",
+      "days": [],
+      "label": {
+        "de": "Tierpark Neukölln",
+        "en": "Tierpark Neukölln",
+        "zh": "Tierpark Neukölln 动物园"
+      },
+      "why": {
+        "de": "Eintritt frei, bis 18 Uhr geöffnet (Apr–Okt) – perfekt für einen Tierausflug in Kreuzberg.",
+        "en": "Free entry, open until 18:00 (Apr–Oct) – a great animal outing in Kreuzberg.",
+        "zh": "免费入园，4至10月开放至18:00，适合在Kreuzberg带孩子看动物。"
+      }
+    }
+  ]
+}

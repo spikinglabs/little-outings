@@ -1,0 +1,182 @@
+{
+  "town": "Aachen",
+  "slug": "aachen",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:41.607Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 85,
+      "max": 4.8,
+      "rain": 35
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 6.1,
+      "rain": 50
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-83a44cce97906c0532f6",
+      "type": "event",
+      "title": "Puppenspiel „Wintermärchen“",
+      "venue": "Die Kleine Theaterfabrik, Strüverweg 116",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "reading",
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Puppenspiel „Wintermärchen“",
+        "en": "Puppet show „Wintermärchen“",
+        "zh": "木偶剧《Wintermärchen》"
+      },
+      "why": {
+        "de": "Ein Puppenspiel mit wenig Text, drinnen und warm, und es gibt Vorstellungen am Samstag und Sonntag.",
+        "en": "A puppet show with little dialogue, indoors and warm, on both Saturday and Sunday.",
+        "zh": "木偶剧台词少、在室内且温暖，周六和周日都有演出。"
+      }
+    },
+    {
+      "id": "ck-evt-70468956bd4384929244",
+      "type": "event",
+      "title": "1. Open-Hof Wintermarkt: Flohmarkt mit Viertelfest",
+      "venue": "Open-Hof Wintermarkt, Goffartstr. 28",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "15:00",
+      "indoor": false,
+      "tags": [
+        "market",
+        "fest"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Open-Hof Wintermarkt Flohmarkt",
+        "en": "Open-Hof winter market and flea market",
+        "zh": "Open-Hof 冬季集市与跳蚤市场"
+      },
+      "why": {
+        "de": "Am Samstag draußen, ohne Deutsch nötig: Stände zum Stöbern und Bummeln.",
+        "en": "Outdoors on Saturday, no German needed: stalls to browse and wander.",
+        "zh": "周六户外举行，无需德语，可以边逛摊位边玩。"
+      }
+    },
+    {
+      "id": "ck-evt-6d08dffb29ac13eb9837",
+      "type": "event",
+      "title": "Schatzkisten-Werkstatt – Rahmenprogramm Weihnachtsmarkt",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "15:00–17:00",
+      "indoor": false,
+      "tags": [
+        "diy",
+        "market",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Schatzkisten-Werkstatt",
+        "en": "Treasure chest workshop",
+        "zh": "Schatzkisten 手工工坊"
+      },
+      "why": {
+        "de": "Basteln am Weihnachtsmarkt im Freien, ohne Deutschkenntnisse – toll für kleine Hände.",
+        "en": "Crafting at the Christmas market outdoors, no German needed, great for little hands.",
+        "zh": "在圣诞市场户外动手做手工，无需德语，小朋友也能参与。"
+      }
+    },
+    {
+      "id": "ck-evt-cc20ad2b61c61f69289d",
+      "type": "event",
+      "title": "Vorweihnachtszeit für Familie: Weihnachtskarten und Geschenkanhänger",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "14:00–16:00",
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Weihnachtskarten und Geschenkanhänger",
+        "en": "Make Christmas cards and gift tags",
+        "zh": "制作圣诞卡和礼物吊牌"
+      },
+      "why": {
+        "de": "Gemeinsam basteln für die ganze Familie: Karten und Anhänger zum Verschenken.",
+        "en": "A craft session for the whole family: cards and gift tags to give away.",
+        "zh": "全家一起动手，制作圣诞卡和礼物吊牌送给亲友。"
+      }
+    },
+    {
+      "id": "ck-evt-7bdd0678a133820f9755",
+      "type": "event",
+      "title": "Sonntagsmalerei",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "14:00–16:00",
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Sonntagsmalerei",
+        "en": "Sunday painting",
+        "zh": "周日绘画"
+      },
+      "why": {
+        "de": "Malen am Sonntag ohne viele Worte: kreativ und entspannt für Kinder.",
+        "en": "Sunday painting with few words needed: creative and relaxed for kids.",
+        "zh": "周日一起绘画，无需太多德语，轻松又有创意。"
+      }
+    },
+    {
+      "id": "osm-way-105572591",
+      "type": "place",
+      "title": "Schwimmhalle Brand",
+      "kind": "pool",
+      "hours": "Mo 06:30-17:00; Tu 12:00-18:00; We 06:30-22:00; Th 09:00-17:00; Fr 06:30-18:00; Sa 09:00-16:00; Su 08:00-13:30; PH off",
+      "indoor": true,
+      "district": "Brand",
+      "venue": "Wolferskaul 19a",
+      "days": [],
+      "label": {
+        "de": "Schwimmhalle Brand",
+        "en": "Schwimmhalle Brand",
+        "zh": "Schwimmhalle Brand"
+      },
+      "why": {
+        "de": "Überdachtes Schwimmbad: Sa 9–16 Uhr und So 8–13:30 Uhr geöffnet, ideal für einen Badetag.",
+        "en": "Indoor pool open Saturday 9–16 and Sunday 8–13:30, a great rain-proof swim day for the family.",
+        "zh": "室内游泳池，周六9–16点、周日8–13:30开放，不怕天气，适合全家一起游泳。"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-a1a5e0492dcc301c2869",
+      "title": "Aachen im Winterzauber – Deine Weihnachtsschatzsuche",
+      "venue": "Friedrich-Wilhelm-Platz Aachen, Friedrich-Wilhelm-Platz",
+      "end": "2027-01-12"
+    },
+    {
+      "id": "ck-evt-2c4ff94b78c4d713a95e",
+      "title": "Lufonauten - Museumsclub für Kinder",
+      "end": "2026-12-16"
+    }
+  ]
+}

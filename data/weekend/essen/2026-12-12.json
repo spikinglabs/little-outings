@@ -1,0 +1,148 @@
+{
+  "town": "Essen",
+  "slug": "essen",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:41.591Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 51,
+      "max": 4.7,
+      "rain": 24
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 6.3,
+      "rain": 47
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-8359ed32c337d8bf702d",
+      "type": "event",
+      "title": "Reise unter die Erde",
+      "venue": "Halle 10, Gelsenkirchener Straße 181",
+      "district": "Stoppenberg",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "10:30",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Reise unter die Erde",
+        "en": "Journey Under the Earth",
+        "zh": "Reise unter die Erde 活动"
+      },
+      "why": {
+        "de": "Samstag um 10:30 Uhr drinnen in der Halle 10 in Stoppenberg, eine Reise unter die Erde.",
+        "en": "Saturday at 10:30, indoors at Halle 10 in Stoppenberg: a trip under the earth.",
+        "zh": "周六 10:30，在 Stoppenberg 的 Halle 10 室内场馆，一场深入地下的旅程。"
+      }
+    },
+    {
+      "id": "ck-evt-fd6eb3e9bf87db5450ed",
+      "type": "event",
+      "title": "\"Weißt du, was Weihnachten ist?\" Ein Familien- Theater und Konzert",
+      "venue": "Stadt Essen - Bürgerhaus Oststadt, Schultenweg 37-41",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "16:00–17:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "music",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "\"Weißt du, was Weihnachten ist?\"",
+        "en": "\"Do You Know What Christmas Is?\"",
+        "zh": "\"Weißt du, was Weihnachten ist?\" 家庭剧场与音乐会"
+      },
+      "why": {
+        "de": "Familien-Theater und Konzert am Samstag von 16 bis 17 Uhr im Bürgerhaus Oststadt, überwiegend auf Deutsch.",
+        "en": "A family theater and concert on Saturday, 4 to 5 p.m., at Bürgerhaus Oststadt, mostly in German.",
+        "zh": "周六 16 至 17 点，在 Bürgerhaus Oststadt 市民中心举办家庭剧场与音乐会，主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-5f1b657d8f722a063ba3",
+      "type": "event",
+      "title": "Carl für Kinder: Theater Don Kidschote",
+      "venue": "Zeche Carl, Wilhelm-Nieswandt-Allee 100",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "11:00–13:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Carl für Kinder: Theater Don Kidschote",
+        "en": "Carl for Kids: Don Kidschote Theater",
+        "zh": "Carl für Kinder: Theater Don Kidschote Zeche Carl 场馆儿童剧"
+      },
+      "why": {
+        "de": "Kindertheater am Sonntag von 11 bis 13 Uhr drinnen in der Zeche Carl, überwiegend auf Deutsch.",
+        "en": "Children's theater on Sunday, 11 a.m. to 1 p.m., indoors at Zeche Carl, mostly in German.",
+        "zh": "周日 11 至 13 点，在 Zeche Carl 室内演出儿童剧，主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-e9ce76a13bc4500d9765",
+      "type": "event",
+      "title": "Black Dads Germany Kinderweihnachtsfeier",
+      "venue": "PACT Zollverein, Bullmannaue 20A",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "13:00",
+      "indoor": false,
+      "tags": [
+        "fest",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Black Dads Germany Kinderweihnachtsfeier",
+        "en": "Black Dads Germany Kids' Christmas Party",
+        "zh": "Black Dads Germany 儿童圣诞派对 PACT Zollverein 场馆"
+      },
+      "why": {
+        "de": "Weihnachtsfeier für Kinder am Sonntag um 13 Uhr draußen bei PACT Zollverein, kein Deutsch nötig.",
+        "en": "A children's Christmas party on Sunday at 1 p.m., outdoors at PACT Zollverein, no German needed.",
+        "zh": "周日 13 点，在 PACT Zollverein 户外举办儿童圣诞派对，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-e01eed929d077a1bb714",
+      "type": "event",
+      "title": "Es weihnachtet sehr – Essen vor 500 Jahren?",
+      "venue": "Domschatz Essen, Burgplatz 2",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "15:00–16:00",
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Essen vor 500 Jahren?",
+        "en": "Dinner 500 Years Ago?",
+        "zh": "Es weihnachtet sehr – Essen vor 500 Jahren? Domschatz Essen "
+      },
+      "why": {
+        "de": "Am Sonntag von 15 bis 16 Uhr im Domschatz: Weihnachten und Essen vor 500 Jahren.",
+        "en": "Sunday, 3 to 4 p.m., at the Domschatz: Christmas and food 500 years ago.",
+        "zh": "周日 15 至 16 点，在 Domschatz Essen 宝物馆，了解 500 年前的圣诞与饮食。"
+      }
+    }
+  ]
+}

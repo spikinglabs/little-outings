@@ -1,0 +1,167 @@
+{
+  "town": "Bonn",
+  "slug": "bonn",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:15.280Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 53,
+      "max": 5.2,
+      "rain": 28
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 6.5,
+      "rain": 43
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-eb4816fbd797d0112026",
+      "type": "event",
+      "title": "Adventliches Familiencafé",
+      "venue": "Evangelische Friedenskirche Bonn, Franz-Bücheler-Str. 10",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "09:00",
+      "indoor": true,
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Adventliches Familiencafé",
+        "en": "Advent family café",
+        "zh": "圣诞期亲子咖啡角（Evangelische Friedenskirche 教堂）"
+      },
+      "why": {
+        "de": "Früh am Samstag gemütlich in den Advent starten – drinnen und familienfreundlich.",
+        "en": "Start Advent cosily on Saturday morning – indoors and family-friendly.",
+        "zh": "周六一早在室内温馨地迎接圣诞降临期，非常适合亲子同行。"
+      }
+    },
+    {
+      "id": "ck-evt-62d1f67d8365bd10b6fe",
+      "type": "event",
+      "title": "Keramikwerkstatt | Familienworkshop",
+      "venue": "Selbstwerk Bonn gUG, In den Wiesen 17A",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "14:00",
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Keramikwerkstatt für Familien",
+        "en": "Family pottery workshop",
+        "zh": "家庭陶艺工坊（Selbstwerk Bonn 工坊）"
+      },
+      "why": {
+        "de": "Gemeinsam mit Ton gestalten, ganz ohne Deutschkenntnisse – ein schöner Samstagnachmittag.",
+        "en": "Make something together with clay, no German needed – a lovely Saturday afternoon.",
+        "zh": "全家一起捏制陶土作品，无需德语基础，是很棒的周六下午活动。"
+      }
+    },
+    {
+      "id": "ck-evt-2b7bb7fee5586d624579",
+      "type": "event",
+      "title": "Kunst und Design Weihnachtsmarkt",
+      "venue": "atelier_zweiundzwanzig, Hunsrückstraße 22",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "14:00",
+      "indoor": false,
+      "tags": [
+        "market",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kunst- und Designmarkt im Advent",
+        "en": "Art and design Christmas market",
+        "zh": "艺术与设计圣诞市集（atelier_zweiundzwanzig 工作室）"
+      },
+      "why": {
+        "de": "Draußen über den Markt bummeln und Kunsthandwerk entdecken – ohne Deutsch nötig.",
+        "en": "Stroll an outdoor market of handmade art and design, no German needed.",
+        "zh": "户外逛逛手工艺与设计市集，无需德语即可参与。"
+      }
+    },
+    {
+      "id": "ck-evt-a4e5938e083eb166deb5",
+      "type": "event",
+      "title": "Kreativwerkstatt: Farbenfrohe Flieger – Schmetterlinge",
+      "venue": "Bundeskunsthalle, Helmut-Kohl-Allee 4",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Schmetterlings-Kreativwerkstatt",
+        "en": "Butterfly craft workshop",
+        "zh": "蝴蝶创意工坊（Bundeskunsthalle 艺术展览馆）"
+      },
+      "why": {
+        "de": "Bunte Schmetterlinge basteln im Warmen – ohne Deutsch nötig, ideal bei Regen am Sonntag.",
+        "en": "Craft colourful butterflies indoors, no German needed – ideal for a rainy Sunday.",
+        "zh": "在室内制作彩色蝴蝶，无需德语，周日遇到下雨也很合适。"
+      }
+    },
+    {
+      "id": "ck-evt-ddb705527ec074f9b1ac",
+      "type": "event",
+      "title": "Conni",
+      "venue": "Brückenforum Bonn, Friedrich-Breuer-Straße 17",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "tags": [],
+      "label": {
+        "de": "Conni-Vorstellung für kleine Fans",
+        "en": "Conni show for little fans",
+        "zh": "Conni 儿童演出（Brückenforum 文化中心）"
+      },
+      "why": {
+        "de": "Die Kinderbuchfigur Conni live erleben – ein drinnen gelegener Sonntagnachmittag.",
+        "en": "See the children's book character Conni live – an indoor Sunday afternoon.",
+        "zh": "现场观看儿童绘本人物 Conni 的演出，周日下午在室内度过。"
+      }
+    },
+    {
+      "id": "osm-relation-3377463",
+      "type": "place",
+      "title": "Frankenbad",
+      "kind": "pool",
+      "hours": "Mo 06:30-10:00,11:00-13:30, Tu 06:30-11:30,13:30-14:45, Fr 06:30-19:00, Sa 09:00-15:00, Su,PH 09:00-16:00; We 06:30-21:00; Th 06:30-09:30;May 30-Sep 15 off",
+      "free": false,
+      "indoor": true,
+      "district": "Stadtbezirk Bonn",
+      "venue": "Adolfstraße 45",
+      "days": [],
+      "label": {
+        "de": "Frankenbad Schwimmbad",
+        "en": "Frankenbad pool",
+        "zh": "Frankenbad 游泳池"
+      },
+      "why": {
+        "de": "Drinnen planschen: Sa 9–15 Uhr und So 9–16 Uhr geöffnet, perfekt fürs Wochenende.",
+        "en": "Indoor swimming: open Sat 9am–3pm and Sun 9am–4pm, perfect for the weekend.",
+        "zh": "室内游泳：周六 9–15 点、周日 9–16 点开放，适合周末带孩子去。"
+      }
+    }
+  ]
+}

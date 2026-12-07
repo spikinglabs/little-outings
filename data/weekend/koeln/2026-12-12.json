@@ -1,0 +1,176 @@
+{
+  "town": "Köln",
+  "slug": "koeln",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:15.263Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 51,
+      "max": 5.5,
+      "rain": 24
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 6.7,
+      "rain": 46
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-065a20626f47fd239f64",
+      "type": "event",
+      "title": "11. Kölner Weihnachtscircus",
+      "venue": "Palastzelt Schanzenviertel, Peter-Huppertz-Straße 11",
+      "days": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "time": "15:30",
+      "price": "24.90€",
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Kölner Weihnachtscircus",
+        "en": "Kölner Weihnachtscircus",
+        "zh": "Kölner Weihnachtscircus 圣诞马戏"
+      },
+      "why": {
+        "de": "Festliche Manege für die ganze Familie: Fr und Sa um 15:30 Uhr, 24,90 €.",
+        "en": "Festive circus for the whole family, Fri and Sat at 15:30, €24.90.",
+        "zh": "周五和周六15:30，全家同乐的节日马戏，票价24.90欧元。"
+      }
+    },
+    {
+      "id": "ck-evt-5656b636498c09cf6529",
+      "type": "event",
+      "title": "MINT-Vorlesen",
+      "venue": "Stadtteilbibliothek Haus Balchem, Severinstraße 15",
+      "district": "Altstadt/Süd",
+      "days": [
+        "2026-12-11"
+      ],
+      "time": "16 bis 17 Uhr",
+      "free": true,
+      "price": "Die Teilnahme ist kostenlos.",
+      "indoor": true,
+      "tags": [
+        "reading"
+      ],
+      "language": "de",
+      "label": {
+        "de": "MINT-Vorlesen in Haus Balchem",
+        "en": "MINT-Vorlesen at Haus Balchem",
+        "zh": "Haus Balchem 图书馆 MINT-Vorlesen 活动"
+      },
+      "why": {
+        "de": "Freitag 16–17 Uhr: kostenloses MINT-Vorlesen drinnen, meist auf Deutsch.",
+        "en": "Free indoor MINT reading session, Friday 4–5 pm, mostly in German.",
+        "zh": "周五16–17点，免费室内MINT阅读活动，主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-2761f706581a79cfe1d0",
+      "type": "event",
+      "title": "Grammophon, Radio, Musikbox - Zeitreise durchs \"Audiodesign\"",
+      "venue": "MAKK – Museum für Angewandte Kunst Köln",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "music",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Grammophon, Radio, Musikbox",
+        "en": "Grammophon, Radio, Musikbox",
+        "zh": "Grammophon, Radio, Musikbox 展览"
+      },
+      "why": {
+        "de": "Sonntag um 11 Uhr: Zeitreise durchs Audiodesign, ganz ohne Deutschkenntnisse.",
+        "en": "Sunday 11 am: a time trip through audio design, no German needed.",
+        "zh": "周日11点，穿越音频设计的时光之旅，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-10d81b709a4badb1335c",
+      "type": "event",
+      "title": "MINT-Workshop am Sonntag",
+      "venue": "Interim Zentralbibliothek, Hohe Straße 68-82",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "14 bis 17 Uhr",
+      "free": true,
+      "price": "Die Veranstaltung ist kostenlos.",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "MINT-Workshop am Sonntag",
+        "en": "MINT-Workshop am Sonntag",
+        "zh": "Interim Zentralbibliothek 图书馆 MINT-Workshop"
+      },
+      "why": {
+        "de": "Sonntag 14–17 Uhr, kostenlos und drinnen; keine Deutschkenntnisse nötig.",
+        "en": "Free indoor workshop, Sunday 2–5 pm; no German needed.",
+        "zh": "周日14–17点，免费室内工作坊，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-599dd1a7f14bc119a5e4",
+      "type": "event",
+      "title": "Familienführungen voller Staunen (Familien mit Kindern ab 8 Jahren, Teilnahme kostenlos)",
+      "venue": "Museum Ludwig",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Familienführungen voller Staunen",
+        "en": "Familienführungen voller Staunen",
+        "zh": "Museum Ludwig 博物馆家庭导览"
+      },
+      "why": {
+        "de": "Sonntag um 15 Uhr, kostenlos für Familien mit Kindern ab 8 Jahren; meist auf Deutsch.",
+        "en": "Sunday 3 pm, free for families with kids 8+; mostly in German.",
+        "zh": "周日15点，8岁以上儿童家庭免费参加，主要使用德语。"
+      }
+    },
+    {
+      "id": "osm-way-4936527",
+      "type": "place",
+      "title": "Kölner Zoo",
+      "kind": "zoo",
+      "hours": "Mar-Oct: 09:00-18:00; Nov,Dec,Jan,Feb: 09:00-17:00",
+      "free": false,
+      "district": "Riehl",
+      "venue": "Riehler Straße 173",
+      "days": [],
+      "label": {
+        "de": "Kölner Zoo",
+        "en": "Kölner Zoo",
+        "zh": "Kölner Zoo 动物园"
+      },
+      "why": {
+        "de": "Geöffnet März–Oktober 9–18 Uhr, November–Februar 9–17 Uhr.",
+        "en": "Open March–October 9 am–6 pm, November–February 9 am–5 pm.",
+        "zh": "开放时间：3–10月9–18点，11月–次年2月9–17点。"
+      }
+    }
+  ]
+}

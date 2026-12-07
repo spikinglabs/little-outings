@@ -1,0 +1,171 @@
+{
+  "town": "Frankfurt am Main",
+  "slug": "frankfurt",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:15.347Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 61,
+      "max": 4.8,
+      "rain": 17
+    },
+    {
+      "day": "2026-12-13",
+      "code": 61,
+      "max": 4.6,
+      "rain": 30
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-a240c0adb24b71a55dc1",
+      "type": "event",
+      "title": "Stadtspaziergang",
+      "venue": "Städel Museum",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "14:00",
+      "indoor": false,
+      "tags": [
+        "tour",
+        "outside"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Stadtspaziergang mit Kindern",
+        "en": "City walk for families",
+        "zh": "Städel Museum 城市漫步"
+      },
+      "why": {
+        "de": "Draußen durch die Stadt, ohne Sprachbarriere, und der Samstag ist trocken.",
+        "en": "A walk outdoors through the city, no language barrier, and Saturday looks dry.",
+        "zh": "户外城市漫步，无语言障碍，周六天气干燥。"
+      }
+    },
+    {
+      "id": "ck-evt-54c847a2a947fcb2461b",
+      "type": "event",
+      "title": "Offene Werkstatt Samstag Papierschöpfen",
+      "venue": "Junges Museum Frankfurt",
+      "days": [
+        "2026-12-12"
+      ],
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Papierschöpfen in der Offenen Werkstatt",
+        "en": "Paper-making workshop",
+        "zh": "Junges Museum 造纸工坊"
+      },
+      "why": {
+        "de": "Papier selbst schöpfen, ganz ohne Deutschkenntnisse – toll für kleine Hände am Samstag.",
+        "en": "Make your own paper, no German needed. A hands-on Saturday for little hands.",
+        "zh": "亲手造纸，无需德语，适合小朋友的周六活动。"
+      }
+    },
+    {
+      "id": "ck-evt-d731c836466f1de36044",
+      "type": "event",
+      "title": "Senckenberg-Highlights",
+      "venue": "Senckenberg Naturmuseum Frankfurt",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Senckenberg-Highlights",
+        "en": "Senckenberg highlights tour",
+        "zh": "Senckenberg Naturmuseum 精华导览"
+      },
+      "why": {
+        "de": "Dinosaurier und Tiere entdecken, im Naturmuseum – ein Sonntagsklassiker für neugierige Kinder.",
+        "en": "Discover dinosaurs and animals at the natural history museum, a Sunday favourite for curious kids.",
+        "zh": "在自然博物馆探索恐龙与动物，是好奇宝宝周日的经典去处。"
+      }
+    },
+    {
+      "id": "ck-evt-ddfb07be481ec39d3ca9",
+      "type": "event",
+      "title": "Familien-Weihnachts-Brunch",
+      "venue": "Museum für Kommunikation Frankfurt am Main Schaumainkai 53 Frankfurt am Main 60596",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "11:00–13:30",
+      "indoor": true,
+      "tags": [
+        "tour",
+        "season"
+      ],
+      "label": {
+        "de": "Familien-Weihnachts-Brunch",
+        "en": "Family Christmas brunch",
+        "zh": "家庭圣诞早午餐"
+      },
+      "why": {
+        "de": "Ein gemütlicher Familienbrunch im Warmen, ideal für die ganze Familie am Sonntagvormittag.",
+        "en": "A cosy family brunch indoors, perfect for a relaxed Sunday morning together.",
+        "zh": "室内温馨的家庭早午餐，适合周日上午全家一起享用。"
+      }
+    },
+    {
+      "id": "ck-evt-6096dbb5a340ad5d5fd5",
+      "type": "event",
+      "title": "Ox und Esel",
+      "venue": "Löwenhof",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "indoor": false,
+      "tags": [
+        "animals"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Ox und Esel",
+        "en": "Ox and Donkey (outdoors)",
+        "zh": "Löwenhof 户外活动：牛与驴"
+      },
+      "why": {
+        "de": "Ein Mitmach-Erlebnis im Freien, ohne Deutsch nötig – weihnachtlich und für die Kleinen.",
+        "en": "An outdoor experience with no German needed, festive and great for little ones.",
+        "zh": "户外活动，无需德语，节日氛围浓厚，小朋友也喜欢。"
+      }
+    },
+    {
+      "id": "osm-node-2051175240",
+      "type": "place",
+      "title": "Textorbad",
+      "kind": "pool",
+      "hours": "Mo 06:30-12:00; Tu,Th,Sa,Su 06:30-20:00; Fr 06:30-22:00; We 06:30-18:00",
+      "free": false,
+      "indoor": true,
+      "district": "Sachsenhausen",
+      "venue": "Textorstraße 42",
+      "days": [],
+      "label": {
+        "de": "Textorbad Hallenbad",
+        "en": "Textorbad Indoor Pool",
+        "zh": "Textorbad 室内游泳池"
+      },
+      "why": {
+        "de": "Im Hallenbad Textorbad in Sachsenhausen könnt ihr am Wochenende bis 20 Uhr planschen.",
+        "en": "Indoor pool in Sachsenhausen, open Saturday and Sunday until 8 pm, great for a splash.",
+        "zh": "位于Sachsenhausen的室内游泳池，周六、周日营业至20点，很适合全家周末戏水。"
+      }
+    }
+  ]
+}

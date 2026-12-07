@@ -1,0 +1,172 @@
+{
+  "town": "Hamburg",
+  "slug": "hamburg",
+  "weekend": "2026-12-12",
+  "week": 50,
+  "published_at": "2026-12-07T10:41:29.173Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 2,
+      "max": 0.2,
+      "rain": 4
+    },
+    {
+      "day": "2026-12-13",
+      "code": 71,
+      "max": 0.3,
+      "rain": 21
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-83d3059e89a7fe452d30",
+      "type": "event",
+      "title": "FleetKids-Freitag: Winterbasteln mit Pfeifenputzern",
+      "venue": "Bücherhalle Neuallermöhe",
+      "days": [
+        "2026-12-11"
+      ],
+      "time": "15:00–16:30",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "FleetKids-Freitag: Winterbasteln",
+        "en": "FleetKids Friday: Winter Crafts",
+        "zh": "FleetKids-Freitag：冬季手工（毛根条）"
+      },
+      "why": {
+        "de": "Freitag 15–16:30 Uhr: Winterbasteln mit Pfeifenputzern, ganz ohne Deutschkenntnisse.",
+        "en": "Friday 3–4:30 pm: winter crafts with pipe cleaners, no German needed.",
+        "zh": "周五15:00–16:30在Bücherhalle Neuallermöhe（图书馆）用毛根条做冬季手工，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-899f5b4e67e9244b1307",
+      "type": "event",
+      "title": "Mäxchens Kaspertheater",
+      "venue": "Bücherhalle Eidelstedt",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "10:30",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Mäxchens Kaspertheater",
+        "en": "Mäxchen's Kasper Puppet Theatre",
+        "zh": "Mäxchens Kaspertheater（木偶剧）"
+      },
+      "why": {
+        "de": "Samstag 10:30 Uhr in der Bücherhalle Eidelstedt: Kaspertheater, meist auf Deutsch.",
+        "en": "Saturday 10:30 am at Bücherhalle Eidelstedt: puppet show, mostly in German.",
+        "zh": "周六10:30在Bücherhalle Eidelstedt（图书馆）观看木偶剧，主要用德语演出。"
+      }
+    },
+    {
+      "id": "ck-evt-db49cd8c3d0917009efc",
+      "type": "event",
+      "title": "LEGO®-Baumeister*innen gesucht",
+      "venue": "Bücherhalle Volksdorf",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "10:30–13:30",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "LEGO®-Baumeister*innen gesucht",
+        "en": "LEGO® Builders Wanted",
+        "zh": "LEGO®-Baumeister*innen gesucht（乐高搭建）"
+      },
+      "why": {
+        "de": "Samstag 10:30–13:30 Uhr in der Bücherhalle Volksdorf: Bauen mit LEGO, ohne Deutsch nötig.",
+        "en": "Saturday 10:30 am–1:30 pm at Bücherhalle Volksdorf: build with LEGO, no German needed.",
+        "zh": "周六10:30–13:30在Bücherhalle Volksdorf（图书馆）用乐高搭建，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-b521edbebbf00c5a8a89",
+      "type": "event",
+      "title": "Armband-Flecht-Workshop: Upcycling-Schmuck aus Jersey",
+      "venue": "Zentralbibliothek",
+      "days": [
+        "2026-12-12"
+      ],
+      "time": "11:00–14:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Armband-Flecht-Workshop",
+        "en": "Bracelet Braiding Workshop",
+        "zh": "Armband-Flecht-Workshop（编织手环工作坊）"
+      },
+      "why": {
+        "de": "Samstag 11–14 Uhr: Upcycling-Schmuck aus Jersey flechten, ohne Deutsch nötig.",
+        "en": "Saturday 11 am–2 pm: braid upcycled jersey jewellery, no German needed.",
+        "zh": "周六11:00–14:00在Zentralbibliothek（中央图书馆）用针织面料编织再生首饰，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-1774cd25051c8cf6265b",
+      "type": "event",
+      "title": "In der Steindruck-Werkstatt",
+      "venue": "Museum der Arbeit",
+      "days": [
+        "2026-12-13"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "In der Steindruck-Werkstatt",
+        "en": "In the Lithography Workshop",
+        "zh": "In der Steindruck-Werkstatt（石版印刷工坊）"
+      },
+      "why": {
+        "de": "Sonntag 15 Uhr im Museum der Arbeit: Steindruck ausprobieren, ganz ohne Deutsch.",
+        "en": "Sunday 3 pm at Museum der Arbeit: try lithography, no German needed.",
+        "zh": "周日15:00在Museum der Arbeit（博物馆）体验石版印刷，无需德语。"
+      }
+    },
+    {
+      "id": "osm-way-148874791",
+      "type": "place",
+      "title": "Tierpark Hagenbeck",
+      "kind": "zoo",
+      "hours": "Jan-Feb: 09:00-16:30; Mar-Jun: 09:00-18:00; Jul-Aug: 09:00-19:00; Sep 1-Oct 25: 09:00-18:00; Oct 26-Dec 31: 09:00-16:30; Dec 24,Dec 31 09:00-13:00",
+      "free": false,
+      "district": "Stellingen",
+      "venue": "Lokstedter Grenzstraße 2",
+      "days": [],
+      "label": {
+        "de": "Tierpark Hagenbeck",
+        "en": "Tierpark Hagenbeck Zoo",
+        "zh": "Tierpark Hagenbeck（动物园）"
+      },
+      "why": {
+        "de": "Tiere in Stellingen entdecken; im Juli und August ist der Tierpark bis 19 Uhr geöffnet.",
+        "en": "Discover animals in Stellingen; open until 7 pm in July and August.",
+        "zh": "在Stellingen区的Tierpark Hagenbeck看动物，7月和8月开放至19:00。"
+      }
+    }
+  ]
+}
