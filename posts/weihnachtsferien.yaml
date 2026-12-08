@@ -1,0 +1,51 @@
+# A Rednote (小红书) discussion post: how do families get through the Christmas school holidays with children at home?
+# A few plain ideas to start the comments, then a public vote and open questions (never about the kids themselves).
+# No facts or dates to check; no brand names.
+# History (find a post by its code: grep -l "code: WF7H" posts/):
+# - 2026-11-25 weekly topic post (Kunla AL-8): first made as a list of holiday dates in 6 states (KMK calendar).
+# - 2026-12-02 L: "假期这个很没用，每个人肯定收到学校通知什么时候放假，不如改成讨论类型的帖子。问大家怎么熬过娃的假期或者更好的点子".
+#   Rewritten as a discussion post; the date table is gone.
+# - 2026-12-02 L: "我感觉你的作品的 ai 感太强了，可以做的口语一点么？" "更像人在讲话那种". Caption and cards rewritten in a spoken, chatty voice.
+# - 2026-12-08: moved to the rednote-posts branch; search hint removed (Rednote throttles off-platform hints).
+code: WF7H
+title: 圣诞假期娃在家两周，你们怎么熬？
+until: 2027-01-10
+caption: |
+  圣诞假期又要来了😮‍💨 娃在家一两周，大人可能还得上班，想想就有点头大。
+
+  我们攒了几个小点子：每天只安排一件事，上午出门放放电，下午在家歇着；跟熟的家庭轮流带，一家带俩，另一家就能喘口气；下雨天就去游泳馆、博物馆、室内游乐场；实在不想出门，在家烤饼干、拼拼图、做手工，也能混一天。
+
+  你们家都是怎么过的？哪里适合带娃去、下雨天在家玩啥、双职工怎么安排，都来评论区说说，大家互相抄抄作业～
+tags: [德国圣诞假期, 带娃日常, 假期带娃, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: gold
+    tag: 圣诞假期 · 来聊聊
+    title: "娃在家两周\n你们怎么熬？"
+    lines:
+      - 来评论区互相抄抄作业～
+    foot: 德国带娃 · 圣诞季
+  - tone: paper
+    tag: 先抛几个
+    title: 几个小点子
+    lines:
+      - 每天就安排一件事，上午出门放电，下午在家歇着。
+      - 跟熟的家庭轮流带，另一家就能喘口气。
+      - 下雨天去游泳馆、博物馆、室内游乐场。
+      - 实在不想出门，烤饼干、拼图、做手工。
+  - tone: sky
+    tag: 评论区说说
+    title: 你有啥好办法？
+    lines:
+      - 哪里适合假期带娃去？
+      - 下雨天在家玩啥？
+      - 双职工怎么安排？
+    note: 说不定你一个点子，就帮到别的家长了。
+  - tone: ink
+    title: 假期你家主要怎么过？
+    lines:
+      - 评论区说说～
+    rows:
+      - { when: "A", name: 回国 }
+      - { when: "B", name: 出去旅行 }
+      - { when: "C", name: 在家附近玩 }
+      - { when: "D", name: 大人轮流请假 }

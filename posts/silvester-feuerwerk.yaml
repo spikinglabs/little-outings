@@ -1,0 +1,109 @@
+# A Rednote (小红书) safety explainer: New Year's Eve fireworks with children in Germany, official facts only.
+# Source: BAM (Bundesanstalt für Materialforschung und -prüfung), "FAQs für ein sicheres Silvester",
+# bam.de/aktuelles/silvester, read 2026-12-02: tested fireworks carry a registration number and the CE mark with the
+# test body's number (0589 = BAM, e.g. "0589 – F2 – 1234"), plus German instructions; BAM advises buying in Germany;
+# F2 (rockets, batteries, Knallkörper) only for people over 18; some towns allow firing only 18:00-6:00 or ban it;
+# not near churches, hospitals, children's and old people's homes, half-timbered or thatched houses; never relight duds,
+# let them cool and take them to a Wertstoffhof; do not light leftover fireworks from past years.
+# Sale days are not on that page, so they are left out. No brand names.
+# History (find a post by its code: grep -l "code: SV9F" posts/):
+# - 2026-12-02 weekly topic post (Kunla AL-8): safety explainer before New Year's Eve.
+# - 2026-12-02 L: "我感觉你的作品的 ai 感太强了，可以做的口语一点么？" "更像人在讲话那种". Caption and cards rewritten in a spoken, chatty voice.
+# - 2026-12-08: moved to the rednote-posts branch; "编号" now "四位数字" (Rednote throttles off-platform hints).
+code: SV9F
+title: 带娃过跨年，德国烟花这几点要知道
+until: 2027-01-01
+caption: |
+  快跨年了，德国这边一到 Silvester 就到处放烟花🎆 家里有娃的，有几件事真的值得提前知道，都是德国官方检测机构 BAM 说的。
+
+  买烟花的时候看一眼包装：要有 CE 标志和注册号，BAM 测过的是 0589 开头，还得有德语说明书。BAM 也建议就在德国买，别从国外带回来。
+
+  火箭、组合烟花、鞭炮这些（F2 类）只有18岁以上才能放。有的城市只让晚上6点到早上6点放，有的地方干脆不让放，出门前最好查一下。
+
+  最重要的一条：没响的哑炮千万别再点！等凉了送到回收站（Wertstoffhof）。也跟娃说一声，地上的烟花别去捡。
+
+  今年跨年你家怎么过？自己放、出门看，还是早早睡了？你们城市哪里看烟花又方便又安全？评论区聊聊～
+tags: [德国跨年, Silvester, 德国烟花, 带娃过年, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: red
+    tag: 12-31 · Silvester
+    title: "带娃过跨年\n烟花这几点\n要知道"
+    big: true
+    lines:
+      - 德国官方检测机构 BAM 说的，带娃的看一眼。
+    foot: 德国带娃 · 跨年
+  - tone: paper
+    tag: 买的时候
+    title: 看一眼包装
+    rows:
+      - { when: "CE 标志", name: 旁边有检测机构的四位数字，BAM 是 0589 }
+      - { when: "注册号", name: 比如 0589 – F2 – 1234 }
+      - { when: "说明书", name: 得有德语的 }
+    note: BAM 建议就在德国买，别从国外带回来。
+  - tone: gold
+    tag: 年龄 · 时间
+    title: 先查清楚
+    big: false
+    lines:
+      - 火箭、组合烟花、鞭炮这些（F2 类），18岁以上才能放。
+      - 有的城市只让晚上6点到早上6点放，有的干脆不让放。
+    note: 出门前查一下自己城市的规定。
+  - tone: sky
+    tag: 不能放的地方
+    title: 这些地方附近别放
+    lines:
+      - 教堂、医院
+      - 儿童之家（Kinderheim）、养老院
+      - 木框架房（Fachwerk）、茅草屋顶这种容易着火的房子
+  - tone: rose
+    tag: 最重要的一条
+    title: 哑炮千万别再点
+    lines:
+      - 没响的、没放完的，千万别再点。
+      - 等凉了，送到回收站（Wertstoffhof）。
+      - 往年剩下的也别点了。
+    note: 跟娃说一声：地上的烟花别去捡。
+  - tone: ink
+    title: 今年跨年你家怎么过？
+    lines:
+      - 评论区聊聊～
+    rows:
+      - { when: "A", name: 自己放烟花 }
+      - { when: "B", name: 出门看别人放 }
+      - { when: "C", name: 在家看窗外 }
+      - { when: "D", name: 早早睡觉 }
+video:
+  snow: false
+  scenes:
+    - tone: red
+      tag: 12-31 · Silvester
+      title: "带娃过跨年\n烟花这几点要知道"
+      hook: true
+      chips: [🎆 合规烟花, 🔞 年龄, 💥 哑炮]
+      sub: 德国官方检测机构 BAM 说的
+      seconds: 3.4
+    - tone: ink
+      tag: 怎么认合规烟花
+      title: 看这两个标
+      items:
+        - { icon: ✅, v: CE 标志 + 0589, s: 0589 就是 BAM }
+        - { icon: 🔢, v: 注册号, s: 比如 0589 – F2 – 1234 }
+        - { icon: 📄, v: 德语说明书 }
+    - tone: blue
+      tag: 先查清楚
+      title: 年龄和时间
+      items:
+        - { icon: 🔞, v: F2 类只有18岁以上能用, s: 火箭、组合烟花、鞭炮 }
+        - { icon: 🕕, v: 有的城市只许晚6点到早6点, s: 有的地方完全禁止 }
+    - tone: red
+      tag: 最重要的一条
+      big: 哑炮
+      lines: [千万不要再点, 💥 凉了送到回收站]
+    - tone: ink
+      title: 今年跨年你家怎么过？
+      vote:
+        - { letter: A, name: 自己放 }
+        - { letter: B, name: 出门看 }
+        - { letter: C, name: 在家看 }
+        - { letter: D, name: 早睡 }
+      cta: 评论区留字母 👇

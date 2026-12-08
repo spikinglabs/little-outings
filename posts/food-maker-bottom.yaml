@@ -1,0 +1,60 @@
+# A Rednote (小红书) post from L's own kitchen (2026-11-18): the 4-in-1 steamer-blender's jar, if it goes into the
+# dishwasher without a rinse first, ends up with food bits washed into its sealed bottom, which is hard to open.
+# The cover is L's photo (cropped, residue ringed in our yellow) drawn into our card style once, kept as posts/pictures/food-maker-bottom-cover.png.
+# The fix is the brand's own support page ("Food is stuck on the inside of my ... baby food maker",
+# philips.co.uk/c-t/XC000004699, read 2026-11-18): rinse every part under the tap before the dishwasher; to flush the
+# jar, line up the hole in its bottom with the tap, rinse with warm water, shake 15 s, pour out, repeat.
+# Brand named on purpose: L asked for this product by name (2026-11-18), unlike the no-brands rule for other posts.
+# Ends on a public question about how people wash it (never about their kids).
+# History (find a post by its code: grep -l "code: AV4B" posts/):
+# - 2026-11-18 L: "做一个新的 post，就说 Philips avent 4 in 1 的一个潜在问题……可以用这个配图，但是做成我们的风格".
+# - 2026-11-19 L: "做的更吸引人一点，比如你家有这个辅食机么？开头". Cover, title and caption now open with that question.
+# - 2026-12-02 L: "我感觉你的作品的 ai 感太强了，可以做的口语一点么？" "更像人在讲话那种". Caption and cards rewritten in a spoken, chatty voice.
+# - 2026-12-08: moved to the rednote-posts branch; cover drawn once as posts/pictures/food-maker-bottom-cover.png (no photo cards on main) (Rednote throttles off-platform hints).
+code: AV4B
+title: 你家有这个辅食机吗？杯底可能藏残渣
+until: 2027-06-30
+caption: |
+  你家有这个辅食机吗？
+
+  我家这台，有一次图省事，用完没冲就直接扔洗碗机了。拿出来一看，杯底那层夹层里全是渣（看第一张图）😭 关键这个底还拆不开，只能干看着。
+
+  后来去翻了官方客服页，人家其实写了：进洗碗机之前要先用水冲一遍。杯底有个小孔，把盖子和刀片拿掉，小孔对着水龙头冲温水，摇个十几秒倒掉，多来几次就干净了。
+
+  所以真心建议，用完顺手冲一下，省得后面抓狂。
+
+  你们家辅食机平时怎么洗？手洗、先冲再进洗碗机，还是直接扔进去？评论区说说，有好办法也教教我～
+tags: [辅食机, 辅食, 宝宝辅食, 新手妈妈, 育儿经验, 德国带娃, 德国生活, 德国妈妈, 德国爸爸]
+cards:
+  - tone: gold
+    tag: 用过才知道
+    title: "你家有这个\n辅食机吗？"
+    big: false
+    picture: food-maker-bottom-cover.png
+    foot: 洗完一看，黄圈里全是冲进杯底的渣
+  - tone: paper
+    tag: 怎么回事
+    title: 底拆不开，渣出不来
+    lines:
+      - 飞利浦新安怡这台 4合1，杯子底下有一层夹层。
+      - 用完没冲就进洗碗机，渣会被冲进去。
+      - 偏偏这个底又拆不开……
+    note: 所以：进洗碗机前，先冲一下！
+  - tone: mint
+    tag: 官方说的办法
+    title: 先冲，再洗
+    lines:
+      - 盖子和刀片先拿下来。
+      - 杯底有个小孔，对着水龙头冲温水。
+      - 摇个15秒，连水带渣倒掉，多冲几次。
+      - 冲干净了再放洗碗机，晾干再装回去。
+    foot: 来源：品牌官方客服页
+  - tone: ink
+    title: 你家怎么洗？
+    lines:
+      - 评论区说说，有好办法也教教我～
+    rows:
+      - { when: "A", name: 手洗 }
+      - { when: "B", name: 先冲再进洗碗机 }
+      - { when: "C", name: 直接扔进洗碗机 }
+      - { when: "D", name: 没用过辅食机 }
