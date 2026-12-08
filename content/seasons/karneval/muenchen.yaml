@@ -1,57 +1,98 @@
-# Fasching in München 2027, from muenchen.de (checked 2026-10-26).
-town: München
-source: muenchen.de
-checked: 2026-10-26
+# karneval in München, drafted by AI from https://www.muenchen.de/veranstaltungen/fasching
+# and approved in the admin on 2026-12-08.
+town: "München"
+source: "muenchen.de"
+checked: 2026-12-08
 items:
-  - id: inthronisation
-    name: Inthronisation des Prinzenpaares
+  - id: inthronisation-des-faschingsprinzenpaares
+    name: "Inthronisation des Faschingsprinzenpaares"
     from: 2027-01-05
     to: 2027-01-05
-    hours: "11–16 Uhr, Warm-up ab 10 Uhr"
-    street: Marienplatz
-    geo: { lat: 48.13714, lon: 11.57540 }
-    district: Altstadt
+    hours: "5.1. 10–16 Uhr; Inthronisation um 11 Uhr"
+    street: "Marienplatz"
+    geo: { lat: 48.13714, lon: 11.5754 }
+    kids: [stage]
     free: true
-    website: "https://www.muenchen.de/veranstaltungen/fasching"
+    website: "https://www.muenchen.de/veranstaltungen/party/inthronisation-des-faschingsprinzenpaares"
     note:
-      de: "Auch das Kinder- und Jugendprinzenpaar wird gekrönt."
-      en: "The children's and youth prince and princess are crowned too."
-      zh: "儿童和青少年王子公主也会加冕。"
-  - id: damische-ritter
-    name: Faschingsumzug der Damischen Ritter
+      de: "Auf der Bühne am Marienplatz zeigen die Garden der Narrhalla, darunter die Kinder- und Jugendgarde, Ausschnitte ihrer Shows, und Nachtstark sorgt für Musik. Die Inthronisation des Faschingsprinzenpaares beginnt um 11 Uhr; der Eintritt ist frei."
+      en: "On the stage at Marienplatz, the Narrhalla groups, including the children's and youth guard, show excerpts from their shows, and the band Nachtstark provides music. The inauguration of the carnival prince couple starts at 11 a.m.; entry is free."
+      zh: "在 Marienplatz 广场的舞台上，Narrhalla 各表演团体（包括儿童和青少年卫队）将展示节目片段，乐队 Nachtstark 负责音乐。狂欢节王子夫妇的加冕仪式从上午 11 点开始；入场免费。"
+  - id: schunkelmesse-faschingsgottesdienst-mit-pfarrer
+    name: "Schunkelmesse: Faschingsgottesdienst mit Pfarrer Schießler"
+    from: 2027-01-10
+    to: 2027-01-10
+    website: "https://www.muenchen.de/veranstaltungen/schunkelmesse-narrhalla"
+    note:
+      de: "Faschingsgottesdienst (8. Schunkelmesse) mit Musik, Schunkeln und Tanz, mit Kostümen willkommen. Ort und Uhrzeit sind noch nicht bekanntgegeben; die Seite nennt keine Angebote speziell für Kinder."
+      en: "Carnival church service (8th Schunkelmesse) with music, swaying and dancing; costumes are welcome. Venue and time have not been announced yet, and the page names no activities specifically for children."
+      zh: "狂欢节主题礼拜（第8届Schunkelmesse），有音乐、摇摆歌舞和跳舞，欢迎穿戏服参加。地点和时间尚未公布，页面也没有专门针对儿童的活动。"
+  - id: pumuckl-und-der-faschingsprinz-familienfaschings
+    name: "Pumuckl und der Faschingsprinz: Familienfaschingsball der Narrhalla"
+    from: 2027-01-17
+    to: 2027-01-17
+    street: "Promenadeplatz, Hotel Bayerischer Hof"
+    note:
+      de: "Der Familienfaschingsball im Festsaal des Hotels Bayerischer Hof steht unter dem Motto Pumuckl und der Faschingsprinz."
+      en: "This family carnival ball in the banquet hall of the Hotel Bayerischer Hof has the theme Pumuckl und der Faschingsprinz."
+      zh: "这场家庭狂欢节舞会在 Hotel Bayerischer Hof 酒店的大厅举行，主题为 Pumuckl und der Faschingsprinz。"
+  - id: faschingszug-der-damischen-ritter
+    name: "Faschingszug der Damischen Ritter"
     from: 2027-01-31
     to: 2027-01-31
-    hours: "13:13 Uhr"
-    street: Isartor
-    geo: { lat: 48.13511, lon: 11.58204 }
-    district: Altstadt
+    hours: "So 13:13–16 Uhr"
+    street: "Route vom Isartor über das Rosental bis in die Kaufinger Straße"
+    kids: [stage]
     free: true
+    website: "https://www.muenchen.de/veranstaltungen/faschingsumzug-der-damischen-ritter-2027"
     note:
-      de: "Vom Isartor über das Rosental in die Kaufingerstraße, danach Bühnenprogramm am Marienplatz."
-      en: "From Isartor via Rosental into Kaufingerstraße, then a stage show on Marienplatz."
-      zh: "从 Isartor 经 Rosental 到 Kaufingerstraße，之后在 Marienplatz 有舞台表演。"
+      de: "Der Faschingszug der Damischen Ritter startet um 13:13 Uhr am Isartor und zieht über das Rosental in die Kaufinger Straße. Danach gibt es am Marienplatz ein Bühnenprogramm. Kinder sehen bunte Wagen, Musikkapellen und Tanzgruppen."
+      en: "The Damische Ritter carnival parade starts at 1:13 p.m. at the Isartor and goes via the Rosental into the Kaufinger Straße. A stage programme follows on Marienplatz. Children can see colourful floats, marching bands and dance groups."
+      zh: "Damischen Ritter 狂欢节游行于 13:13 从 Isartor 出发，经 Rosental 行至 Kaufinger Straße。之后 Marienplatz 有舞台节目。孩子们可以看到彩车、乐队和舞蹈团体。"
+  - id: unsinniger-donnerstag-start-des-wirtshausfaschin
+    name: "Unsinniger Donnerstag: Start des Wirtshausfaschings"
+    from: 2027-02-04
+    to: 2027-02-04
+    note:
+      de: "Der Wirtshausfasching beginnt an diesem Tag; ob das traditionelle Treiben auf dem Viktualienmarkt 2027 stattfindet, steht noch nicht fest."
+      en: "The pub carnival starts on this day; whether the traditional event on the Viktualienmarkt takes place in 2027 is not yet decided."
+      zh: "狂欢节的小酒馆活动从这一天开始；传统的 Viktualienmarkt 市场活动2027年是否举办尚未确定。"
   - id: muenchen-narrisch
-    name: München narrisch
+    name: "München narrisch"
     from: 2027-02-07
     to: 2027-02-09
-    street: Marienplatz
-    geo: { lat: 48.13714, lon: 11.57540 }
-    district: Altstadt
+    street: "Neuhauser Straße/Kaufingerstraße"
+    district: "Altstadt"
+    kids: [stage]
     free: true
+    website: "https://www.muenchen.de/veranstaltungen/muenchen-narrisch-2027"
     note:
-      de: "Straßenfasching in der Fußgängerzone mit Bühnen am Marienplatz und Stachus; Kostüme willkommen."
-      en: "Street carnival in the pedestrian zone with stages at Marienplatz and Stachus; costumes welcome."
-      zh: "步行街上的街头狂欢，Marienplatz 和 Stachus 设有舞台，欢迎穿服装。"
+      de: "Auf zwei Bühnen (Marienplatz und Stachus) gibt es Live-Musik, DJs, Tanzschulen und Mitmachtänze, auch Kindertanz, dazu Einzüge der Faschingsgesellschaften. Das Bühnenprogramm 2027 ist noch nicht bekannt; laut Stand 2026 beginnt es täglich ab 12 Uhr."
+      en: "Two stages (Marienplatz and Stachus) offer live music, DJs, dance schools and dance-along sessions, including children's dance, plus parades by the carnival societies. The 2027 stage programme is not yet announced; the 2026 programme started daily at 12:00."
+      zh: "Marienplatz 广场和 Stachus 广场上的两个舞台提供现场音乐、DJ、舞蹈学校表演以及互动舞蹈，包括儿童舞蹈，还有狂欢协会的游行。2027 年的舞台节目尚未公布；据 2026 年的安排，每天 12 点开始。"
   - id: tanz-der-marktweiber
-    name: Tanz der Marktweiber
+    name: "Tanz der Marktweiber"
     from: 2027-02-09
     to: 2027-02-09
-    hours: "11 Uhr"
-    street: Viktualienmarkt
-    geo: { lat: 48.13575, lon: 11.57695 }
-    district: Altstadt
+    hours: "Di 10–19 Uhr"
+    street: "Viktualienmarkt"
+    geo: { lat: 48.13533, lon: 11.57622 }
+    kids: [stage]
     free: true
+    website: "https://www.muenchen.de/veranstaltungen/party/faschingsparty/tanz-der-marktweiber-2027"
     note:
-      de: "Die Marktfrauen tanzen am Faschingsdienstag auf dem Viktualienmarkt."
-      en: "The market women dance on the Viktualienmarkt on Shrove Tuesday."
-      zh: "狂欢节星期二，市场女摊主们在 Viktualienmarkt 跳舞。"
+      de: "Der Tanz der Marktweiber ist für Faschingsdienstag, 9. Februar 2027, um 11 Uhr auf dem Viktualienmarkt geplant, mit Vorprogramm der Narrhalla-Garden und des Faschingsprinzenpaares ab dem Vormittag. Die Seite nennt kein eigenes Kinderprogramm; der Eintritt ist frei."
+      en: "The Tanz der Marktweiber is planned for Shrove Tuesday, 9 February 2027, at 11 a.m. on the Viktualienmarkt, with a warm-up program from the morning by the Narrhalla guards and the Carnival prince couple. The page lists no children's program; entry is free."
+      zh: "Tanz der Marktweiber 计划于2027年2月9日狂欢节星期二上午11点在Viktualienmarkt市场举行，上午有Narrhalla 卫队和狂欢节王子夫妇的前奏表演。页面没有列出专门的儿童活动，入场免费。"
+  - id: geldbeutelwaschen-am-fischbrunnen
+    name: "Geldbeutelwaschen am Fischbrunnen"
+    from: 2027-02-10
+    to: 2027-02-10
+    street: "Marienplatz"
+    geo: { lat: 48.13714, lon: 11.5754 }
+    free: true
+    website: "https://www.muenchen.de/veranstaltungen/brauchtum/geldbeutelwaschen-2027"
+    note:
+      de: "Beim traditionellen Geldbeutelwaschen am Aschermittwoch wäscht der Oberbürgermeister am Fischbrunnen symbolisch das Stadtsäckel; Zuschauer bekommen Freibier. Die Seite nennt kein Kinderprogramm, es ist eher eine kurze Zeremonie zum Zusehen."
+      en: "At the traditional Geldbeutelwaschen on Ash Wednesday, the mayor symbolically washes the city purse at the Fischbrunnen; spectators get free beer. The page lists no children's programme, so it is more a short ceremony to watch."
+      zh: "在灰星期三的传统仪式 Geldbeutelwaschen 上，市长在 Marienplatz 广场的 Fischbrunnen 喷泉（喷泉）旁象征性地清洗市政钱袋 Stadtsäckel，观众可免费领取啤酒。页面未列出专为儿童准备的活动，更像是一个供观看的简短仪式。"
