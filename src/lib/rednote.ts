@@ -1,7 +1,9 @@
 // Rednote (小红书) picture sets, for the Chinese-speaking parents in Germany who plan outings there.
 // Rednote punishes links and QR codes (in notes, comments and the profile), so every card carries the
-// whole story: name, day, time, place, price. The bridge to the site is the name 小鹿出游 and a short code
-// per pick (src/lib/rednote-code.ts) that the site's search box opens.
+// whole story: name, day, time, place, price. It also throttles notes that send readers anywhere else
+// ("笔记存在推广其他平台的内容": both weekend notes of 2026-12-08, which said to search the site in a browser
+// and type in pick codes): a set never names the site, tells people to search a browser or carries a code to type in.
+// OFF_PLATFORM below is the check; tests run every set through it.
 //
 // Nothing is posted from here: Rednote has no posting API, and bots that post anyway get accounts
 // banned. The build draws the cards (src/pages/xhs/), the admin's Rednote box shows them with the
@@ -85,7 +87,7 @@ function pickTag(p: Pick, kindName: (k: string) => string): string {
   return tagFits(tag(true)) ? tag(true) : tag(false);
 }
 
-function pickSheet(p: Pick, code: string, kindName: (k: string) => string): Sheet {
+function pickSheet(p: Pick, kindName: (k: string) => string): Sheet {
   const name = nameOf(p);
   const where = p.type === "place" ? p.district : venueOf(p);
   return {
@@ -98,28 +100,22 @@ function pickSheet(p: Pick, code: string, kindName: (k: string) => string): Shee
       p.indoor === true ? "室内，下雨也能去" : p.indoor === false ? "户外" : "",
     ].filter(Boolean),
     note: textIn(p.why, "zh") || undefined,
-    code,
     foot: "信息以主办方为准，出发前请再确认",
   };
 }
 
-/** One line per pick in the caption: "①【周六 10:00–15:00】MINTköln 科学日，Zentralbibliothek（免费）K31-2". */
-function pickLine(p: Pick, i: number, code: string, kindName: (k: string) => string): string {
+/** One line per pick in the caption: "①【周六 10:00–15:00】MINTköln 科学日，Zentralbibliothek（免费）". */
+function pickLine(p: Pick, i: number, kindName: (k: string) => string): string {
   const num = "①②③④⑤⑥⑦⑧⑨"[i] ?? `${i + 1}.`;
   const when = p.type === "place" ? "随时可去" : whenShort(p, "zh");
   const where = (p.type === "place" ? p.district : venueOf(p).split(",")[0])?.trim();
   const extra = [p.type === "place" && p.kind ? kindName(p.kind) : "", p.free ? "免费" : "", p.book ? "需预约" : ""].filter(Boolean).join("，");
-  return `${num}【${when}】${nameOf(p)}${where ? `，${where}` : ""}${extra ? `（${extra}）` : ""} 编号${code}`;
+  return `${num}【${when}】${nameOf(p)}${where ? `，${where}` : ""}${extra ? `（${extra}）` : ""}`;
 }
 
-/**
- * A town's weekly set from its weekend edition. `more`: the weekend's other family events and the town's
- * places, for the closing card. `codes`: each pick's code, when picks dropped out since it was published
- * (a code, once posted, must keep opening the same pick).
- */
-export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string) => string; more: { events: number; places: number }; codes?: string[] }): XhsSet {
+/** A town's weekly set from its weekend edition: cover, one card per pick, a closing card that stays on Rednote. */
+export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string) => string }): XhsSet {
   const sat = ed.weekend;
-  const codes = o.codes ?? ed.picks.map((_, i) => codeOf(ed.slug, sat, i));
   const events = ed.picks.filter((p) => p.type === "event").length;
   const places = ed.picks.length - events;
   const weather = weatherLine(ed.weather, "zh");
@@ -138,23 +134,23 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     ].filter(Boolean),
     foot: "每周一、五更新",
   };
+  // The closing card asks for what Rednote itself counts (save, follow, comment), never for a visit elsewhere.
   const end: Sheet = {
     tone: "ink",
-    title: `还有 ${o.more.events} 个活动\n和 ${o.more.places} 个好去处`,
-    lines: ["游乐场、室内乐园、农场、亲子咖啡馆，都有中文介绍"],
-    search: "小鹿出游 Allo Outings",
-    note: "在浏览器里搜索「小鹿出游 Allo Outings」，再在网站的搜索框输入卡片右下角的编号，就能直接打开那个活动。",
-    foot: "地点数据部分来自 © OpenStreetMap 贡献者",
+    title: "出发前\n再看一眼",
+    lines: ["时间、票价以主办方当天为准", "每周一、五更新本周末带娃去处", "先收藏，周末不用再翻"],
+    note: "你们这周末打算去哪儿？评论区聊聊～",
+    foot: places ? "地点数据部分来自 © OpenStreetMap 贡献者" : undefined,
   };
   const caption = [
     `${o.townZh}本周末带娃去哪儿，挑了 ${ed.picks.length} 个👇`,
     [weekendIso(sat), weather ? `天气：${weather}` : ""].filter(Boolean).join(" · "),
     holiday,
     "",
-    ...ed.picks.map((p, i) => pickLine(p, i, codes[i], o.kindName)),
+    ...ed.picks.map((p, i) => pickLine(p, i, o.kindName)),
     "",
     "活动信息以主办方为准，出发前请再确认～",
-    `还有 ${o.more.events} 个活动和 ${o.more.places} 个带娃好去处：浏览器搜索「小鹿出游 Allo Outings」，在网站搜索框输入编号就能找到对应活动。`,
+    "每周一、五更新，先收藏一下。你们周末去哪儿，评论区聊聊～",
     "",
     hashtags(TAGS(o.townZh)),
   ];
@@ -162,13 +158,38 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     id: `${ed.slug}-${sat}`,
     title: weeklyTitle(o.townZh, sat),
     caption: caption.filter((l, i) => l !== "" || caption[i - 1] !== "").join("\n").replace(/\n{3,}/g, "\n\n"),
-    sheets: [cover, ...ed.picks.map((p, i) => pickSheet(p, codes[i], o.kindName)), end],
+    sheets: [cover, ...ed.picks.map((p) => pickSheet(p, o.kindName)), end],
   };
 }
 
-/** Pick codes of an edition and the page each opens, without the language: "termine/<id>/". */
+/**
+ * Pick codes of an edition and the page each opens, without the language: "termine/<id>/". New sets no longer
+ * print them, but notes posted before 2026-12-08 did, so the site's search keeps opening them.
+ */
 export const codesOf = (ed: Edition, codes = ed.picks.map((_, i) => codeOf(ed.slug, ed.weekend, i))) =>
   Object.fromEntries(ed.picks.map((p, i) => [codes[i], `${p.type === "place" ? "orte" : "termine"}/${p.id}/`]));
+
+// ---------- what Rednote throttles ----------
+
+/**
+ * Text that sends readers off Rednote: a link or domain, the site's English name, "search in the browser / on
+ * the website", a code to type in, other apps' names, QR codes. Rednote throttles such notes as
+ * 推广其他平台 (L's two weekend notes, 2026-12-08). Our own hashtag #小鹿出游 and the account's name are fine.
+ */
+export const OFF_PLATFORM = /https?:|www\.|\b[\w-]+\.(de|com|org|net|eu|info|land)\b|allo\s*outings|浏览器|网站|官网|网页|网址|链接|搜索框|输入编号|编号|二维码|扫码|小程序|公众号|微信|抖音|淘宝|私信我|主页链接|可以搜|搜索后|搜一下/i;
+
+/** Every off-platform phrase in a set's title, caption and cards (search boxes and codes included). */
+export function offPlatform(s: { title?: string; caption: string; sheets?: Sheet[]; cards?: Sheet[] }): string[] {
+  const texts = [s.title ?? "", s.caption, ...(s.sheets ?? s.cards ?? []).flatMap((c) => [
+    c.tag, c.title, ...(c.lines ?? []), ...(c.rows ?? []).flatMap((r) => [r.when, r.name]), c.note, c.search, c.code ? `编号${c.code}` : "", c.foot, c.brand,
+  ])].filter((t): t is string => !!t);
+  const found = new Set<string>();
+  for (const t of texts) {
+    const g = new RegExp(OFF_PLATFORM.source, "gi");
+    for (const m of t.matchAll(g)) found.add(m[0]);
+  }
+  return [...found];
+}
 
 // ---------- hand-written sets ----------
 
@@ -193,7 +214,8 @@ export function checkSetFile(f: SetFile): string[] {
   if (f.label !== undefined && (typeof f.label !== "string" || !f.label.trim())) out.push("label must be text");
   if ([...(f.title ?? "")].length > 20) out.push(`title has ${[...f.title].length} characters; Rednote allows 20`);
   if (!f.caption?.trim()) out.push("caption is empty");
-  if (/https?:|www\.|\.de\b|\.com\b|allo\.land/i.test(`${f.caption} ${JSON.stringify(f.cards)}`)) out.push("contains a link; Rednote punishes those");
+  const off = offPlatform(f);
+  if (off.length) out.push(`points off Rednote (${off.join(", ")}); Rednote throttles that`);
   if (!f.cards?.length || f.cards.length > 18) out.push("needs 1 to 18 cards");
   for (const [i, c] of (f.cards ?? []).entries()) {
     if (!TONES.includes(c.tone)) out.push(`card ${i + 1}: tone must be one of ${TONES.join(", ")}`);
