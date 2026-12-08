@@ -131,5 +131,3 @@ cards:
       - { when: "D", name: 7–9 个月 }
       - { when: "E", name: 10–12 个月 }
       - { when: "F", name: 1 岁以后 }
-    search: 小鹿出游 Allo Outings
-    foot: 带娃出行，搜索后看你的城市

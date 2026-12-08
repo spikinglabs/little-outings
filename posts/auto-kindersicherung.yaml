@@ -127,5 +127,3 @@ cards:
       - { when: "C", name: 我家是驾驶座按键 }
       - { when: "D", name: 我家在车机菜单里 }
       - { when: "E", name: 还没找到在哪 }
-    search: 小鹿出游 Allo Outings
-    foot: 带娃出行，搜索后看你的城市

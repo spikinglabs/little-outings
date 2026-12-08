@@ -15,7 +15,6 @@ caption: |
   Kita 老师说：很有个性👍
 
   你家娃早上穿衣服要多久？评论区聊聊～
-  周末想带娃出门：浏览器搜索「小鹿出游 Allo Outings」，选你的城市。
 tags: [带娃日常, 搞笑, 萌娃, 早上日常, 育儿, 德国带娃, 亲子, 留德]
 cards:
   - tone: gold
@@ -65,8 +64,6 @@ cards:
     title: "你家娃早上穿衣服要多久？"
     lines:
       - "写在评论区，看看谁家最快。"
-      - "周末想带娃出门，可以搜："
-    search: "小鹿出游 Allo Outings"
 video:
   scenes:
     - tone: gold
@@ -109,4 +106,3 @@ video:
       tag: "评论区聊聊"
       title: "你家娃早上穿衣服要多久？"
       lines: ["写在评论区"]
-      search: "小鹿出游 Allo Outings"

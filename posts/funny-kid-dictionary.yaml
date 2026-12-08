@@ -73,8 +73,6 @@ cards:
     title: 你家娃还有哪些神翻译？
     lines:
       - 写在评论区，我们一起把词典补全。
-      - 周末想带娃出门，可以搜：
-    search: 小鹿出游 Allo Outings
 video:
   scenes:
     - tone: gold
@@ -118,4 +116,3 @@ video:
       tag: 评论区补充
       title: 你家娃还有哪些神翻译？
       lines: [写在评论区]
-      search: 小鹿出游 Allo Outings

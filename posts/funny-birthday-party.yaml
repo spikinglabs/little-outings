@@ -15,7 +15,6 @@ caption: |
   寿星说：“这是最好的生日！”所有的累都消失了🎂
 
   你给娃办过什么样的派对？评论区聊聊～
-  周末想带娃出门：浏览器搜索「小鹿出游 Allo Outings」，选你的城市。
 tags: [带娃日常, 搞笑, 萌娃, 儿童生日, 德国带娃, 亲子, 留德]
 cards:
   - tone: gold
@@ -65,8 +64,6 @@ cards:
     title: "你给娃办过什么样的派对？"
     lines:
       - "写在评论区，分享你的经验或教训。"
-      - "周末想带娃出门，可以搜："
-    search: "小鹿出游 Allo Outings"
 video:
   scenes:
     - tone: gold
@@ -109,4 +106,3 @@ video:
       tag: "评论区聊聊"
       title: "你给娃办过什么样的派对？"
       lines: ["写在评论区"]
-      search: "小鹿出游 Allo Outings"

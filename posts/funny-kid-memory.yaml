@@ -15,7 +15,6 @@ caption: |
   说话前请三思，你随口答应的每一件事，他都记住了😅
 
   你家娃记得最清楚的是什么？评论区聊聊～
-  周末想带娃出门：浏览器搜索「小鹿出游 Allo Outings」，选你的城市。
 tags: [带娃日常, 搞笑, 萌娃, 育儿, 亲子阅读, 德国带娃, 亲子, 留德]
 cards:
   - tone: gold
@@ -65,8 +64,6 @@ cards:
     title: "你家娃记得最清楚的是什么？"
     lines:
       - "写在评论区，大家一起小心说话。"
-      - "周末想带娃出门，可以搜："
-    search: "小鹿出游 Allo Outings"
 video:
   scenes:
     - tone: gold
@@ -109,4 +106,3 @@ video:
       tag: "评论区聊聊"
       title: "你家娃记得最清楚的是什么？"
       lines: ["写在评论区"]
-      search: "小鹿出游 Allo Outings"
