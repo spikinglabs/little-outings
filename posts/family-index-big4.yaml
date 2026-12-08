@@ -30,7 +30,7 @@ caption: |
 
   你住在哪个城市？觉得准不准？评论区聊聊～
 
-  数据来源：BBSR INKAR 2025、OpenStreetMap，2026 年 11 月
+  数据来源：BBSR INKAR 2025、开源地图数据，2026 年 11 月
 tags: [德国生活, 德国育儿, 德国带娃, 柏林, 慕尼黑, 汉堡, 科隆, 法兰克福, 德国妈妈, 德国爸爸, 留德]
 cards:
   - tone: gold
@@ -114,7 +114,7 @@ cards:
     lines:
       - 觉得这个排名准不准？
       - 你最看重托育、房租、学校，还是遛娃去处？
-    foot: 数据：BBSR INKAR 2025 · OpenStreetMap · 2026-11
+    foot: 数据：BBSR INKAR 2025 · 开源地图数据 · 2026-11
 # The video keeps to the summary (the check allows 10 to 60 s).
 video:
   scenes:
