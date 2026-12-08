@@ -1,143 +1,160 @@
-# Karneval parades in Köln for 2027, from koeln.de (checked 2026-10-26). Only parades koeln.de already lists
-# for 2027; the Saturday and Tuesday Veedelszöch follow with the AI pull in December and January.
-# "(Stand 2026)" means koeln.de still shows last year's time or place.
-town: Köln
-source: koeln.de
-checked: 2026-10-26
+# karneval in Köln, drafted by AI from https://www.koeln.de/karneval/umzuege/ll/karnevalszuege-veedelszuege/
+# and approved in the admin on 2026-12-08.
+town: "Köln"
+source: "koeln.de"
+checked: 2026-12-08
 items:
-  - id: schull-un-veedelszoech
-    name: Schull- un Veedelszöch
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 11:11 Uhr"
-    street: Severinstorburg
-    geo: { lat: 50.92196, lon: 6.95932 }
-    district: Innenstadt
-    free: true
-    website: "https://www.koeln.de/karneval/umzuege/schull-und-veedelszoech-koeln/"
-    note:
-      de: "Schulen, Kitas und Vereine aus den Veedeln ziehen zu Fuß über den Weg des Rosenmontagszugs, mit selbst gebauten Kostümen. Der Kinderzug schlechthin, und ruhiger als Rosenmontag."
-      en: "Schools, Kitas and clubs from the neighbourhoods walk the Rosenmontag route in home-made costumes. The parade for children, and calmer than Rosenmontag."
-      zh: "各街区的学校、幼儿园和社团穿着自制服装，沿玫瑰星期一游行路线步行。最适合孩子的游行，比玫瑰星期一安静。"
-  - id: rosenmontagszug
-    name: Kölner Rosenmontagszug
-    from: 2027-02-08
-    to: 2027-02-08
-    hours: "ab 10 Uhr (Stand 2026)"
-    street: Chlodwigplatz
-    geo: { lat: 50.92156, lon: 6.95948 }
-    district: Innenstadt
-    free: true
-    website: "https://www.koeln.de/karneval/rosenmontagszug-koeln/"
-    note:
-      de: "Sehr voll in der Innenstadt. Mit kleinen Kindern lieber an den Anfang des Zugwegs in der Südstadt oder an breite Stellen der Ringe, früh da sein."
-      en: "Very crowded in the city centre. With small children pick the start of the route in the Südstadt or a wide spot on the Ringe, and come early."
-      zh: "市中心非常拥挤。带小孩最好去 Südstadt 的游行起点或 Ringe 较宽的路段，早点到。"
-  - id: poll
-    name: Veedelszug Poll
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 10 Uhr"
-    street: Am Grauen Stein
-    geo: { lat: 50.92519, lon: 6.99191 }
-    district: Poll
-    free: true
-  - id: porz
-    name: Rosensonntagszug Porz
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 12 Uhr (Stand 2026)"
-    street: Kölner Straße
-    geo: { lat: 50.89674, lon: 7.04127 }
-    district: Porz
-    free: true
-  - id: longerich
-    name: Veedelszug Longerich
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 13 Uhr (Stand 2026)"
-    street: Contzenstraße
-    geo: { lat: 50.99530, lon: 6.90952 }
-    district: Longerich
-    free: true
-  - id: brueck
-    name: Veedelszug Brück
+  - id: brueck-veedelszug
+    name: "Brück – Veedelszug"
     from: 2027-02-07
     to: 2027-02-07
     hours: "Abmarsch 13:30 Uhr"
-    street: Kleinfeldchensweg
-    geo: { lat: 50.93924, lon: 7.08364 }
-    district: Brück
-    free: true
-  - id: duennwald
-    name: Veedelszug Dünnwald
+    street: "Kleinfeldchensweg und Nebenstraßen"
+    district: "Brück"
+    note:
+      de: "Karnevalszug durch den Stadtteil Brück."
+      en: "Carnival parade through the Brück district."
+      zh: "穿过 Brück 街区的狂欢节游行。"
+  - id: duennwald-veedelszug
+    name: "Dünnwald – Veedelszug"
     from: 2027-02-07
     to: 2027-02-07
     hours: "Abmarsch 13:30 Uhr"
-    street: Leuchterstraße
-    geo: { lat: 50.99726, lon: 7.04600 }
-    district: Dünnwald
-    free: true
-  - id: esch-auweiler
-    name: Veedelszug Esch/Auweiler
+    street: "Leuchterstraße, Höhe Amselstraße"
+    district: "Dünnwald"
+    note:
+      de: "Karnevalszug durch den Stadtteil Dünnwald."
+      en: "Carnival parade through the Dünnwald district."
+      zh: "穿过 Dünnwald 街区的狂欢节游行。"
+  - id: esch-auweiler-veedelszug
+    name: "Esch/Auweiler – Veedelszug"
     from: 2027-02-07
     to: 2027-02-07
-    hours: "Abmarsch 13:30 Uhr (Stand 2026)"
-    street: Griesberger Straße
+    hours: "Abmarsch 13:30 Uhr"
+    street: "Griesberger Straße"
+    district: "Esch/Auweiler"
     geo: { lat: 51.01435, lon: 6.85706 }
-    district: Esch/Auweiler
-    free: true
-  - id: niehl
-    name: Veedelszug Niehl
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 13:30 Uhr"
-    street: Friedrich-Karl-Straße
-    geo: { lat: 50.97499, lon: 6.97367 }
-    district: Niehl
-    free: true
-  - id: hoehenhaus
-    name: Veedelszug Höhenhaus
+    note:
+      de: "Karnevalszug durch den Stadtteil Esch/Auweiler."
+      en: "Carnival parade through the Esch/Auweiler district."
+      zh: "穿过 Esch/Auweiler 街区的狂欢节游行。"
+  - id: hoehenhaus-veedelszug
+    name: "Höhenhaus – Veedelszug"
     from: 2027-02-07
     to: 2027-02-07
     hours: "Abmarsch 14 Uhr"
-    street: Von-Ketteler-Straße
+    street: "Von-Ketteler-Straße"
+    district: "Höhenhaus"
     geo: { lat: 50.98439, lon: 7.02316 }
-    district: Höhenhaus
-    free: true
-  - id: loevenich-weiden
-    name: Veedelszug Lövenich und Weiden
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 14 Uhr (Stand 2026)"
-    street: Dieselstraße
-    geo: { lat: 50.94517, lon: 6.84129 }
-    district: Lövenich
-    free: true
-  - id: ostheim
-    name: Veedelszug Ostheim
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 14 Uhr (Stand 2026)"
-    street: Hardtgenbuscher Kirchweg
-    geo: { lat: 50.92654, lon: 7.04654 }
-    district: Ostheim
-    free: true
-  - id: widdersdorf
-    name: Veedelszug Widdersdorf
-    from: 2027-02-07
-    to: 2027-02-07
-    hours: "Abmarsch 14 Uhr"
-    street: Marktplatz Widdersdorf
-    geo: { lat: 50.96750, lon: 6.83500 }
-    district: Widdersdorf
-    free: true
-  - id: langel-rheinkassel
-    name: Veedelszug Langel, Rheinkassel und Kasselberg
+    note:
+      de: "Karnevalszug durch den Stadtteil Höhenhaus."
+      en: "Carnival parade through the Höhenhaus district."
+      zh: "穿过 Höhenhaus 街区的狂欢节游行。"
+  - id: langel-rheinkassel-und-kasselberg-veedelszug
+    name: "Langel, Rheinkassel und Kasselberg – Veedelszug"
     from: 2027-02-07
     to: 2027-02-07
     hours: "Abmarsch 14:30 Uhr"
-    street: Rheinkasseler Weg
+    street: "Rheinkasseler Weg"
+    district: "Langel, Rheinkassel und Kasselberg"
     geo: { lat: 51.04103, lon: 6.93255 }
-    district: Rheinkassel
-    free: true
+    note:
+      de: "Karnevalszug durch die Stadtteile Langel, Rheinkassel und Kasselberg."
+      en: "Carnival parade through the Langel, Rheinkassel and Kasselberg districts."
+      zh: "穿过 Langel、Rheinkassel 和 Kasselberg 街区的狂欢节游行。"
+  - id: longerich-veedelszug
+    name: "Longerich – Veedelszug"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 13 Uhr"
+    street: "Contzenstraße"
+    district: "Longerich"
+    geo: { lat: 50.9953, lon: 6.90952 }
+    note:
+      de: "Karnevalszug durch den Stadtteil Longerich."
+      en: "Carnival parade through the Longerich district."
+      zh: "穿过 Longerich 街区的狂欢节游行。"
+  - id: loevenich-und-weiden-veedelszug
+    name: "Lövenich und Weiden – Veedelszug"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 14 Uhr"
+    street: "Dieselstraße / Kölner Straße"
+    district: "Lövenich und Weiden"
+    geo: { lat: 50.94706, lon: 6.84009 }
+    note:
+      de: "Karnevalszug durch die Stadtteile Lövenich und Weiden."
+      en: "Carnival parade through the Lövenich and Weiden districts."
+      zh: "穿过 Lövenich 和 Weiden 街区的狂欢节游行。"
+  - id: niehl-veedelszug
+    name: "Niehl – Veedelszug"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 13:30 Uhr"
+    street: "Friedrich-Karl-Straße (Rewe-Parkplatz)"
+    district: "Niehl"
+    note:
+      de: "Karnevalszug durch den Stadtteil Niehl."
+      en: "Carnival parade through the Niehl district."
+      zh: "穿过 Niehl 街区的狂欢节游行。"
+  - id: ostheim-veedelszug
+    name: "Ostheim – Veedelszug"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 14 Uhr"
+    street: "Hardtgenbuscher Kirchweg"
+    district: "Ostheim"
+    geo: { lat: 50.92495, lon: 7.04698 }
+    note:
+      de: "Karnevalszug durch den Stadtteil Ostheim."
+      en: "Carnival parade through the Ostheim district."
+      zh: "穿过 Ostheim 街区的狂欢节游行。"
+  - id: poll-veedelszug
+    name: "Poll – Veedelszug"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 10 Uhr"
+    street: "Am Grauen Stein"
+    district: "Poll"
+    geo: { lat: 50.92473, lon: 6.99356 }
+    note:
+      de: "Karnevalszug durch den Stadtteil Poll."
+      en: "Carnival parade through the Poll district."
+      zh: "穿过 Poll 街区的狂欢节游行。"
+  - id: porz-rosensonntagszug
+    name: "Porz – Rosensonntagszug"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 12 Uhr"
+    street: "Kölner Straße"
+    district: "Porz"
+    geo: { lat: 50.89276, lon: 7.0479 }
+    note:
+      de: "Rosensonntagszug durch Porz."
+      en: "Rose Sunday parade through Porz."
+      zh: "穿过 Porz 的玫瑰星期日游行。"
+  - id: schull-und-veedelszoech-innenstadt
+    name: "Schull- und Veedelszöch, Innenstadt"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 11:11 Uhr"
+    street: "Chlodwigplatz"
+    district: "Südstadt"
+    geo: { lat: 50.92156, lon: 6.95948 }
+    website: "https://www.koeln.de/karneval/umzuege/schull-und-veedelszoech-koeln/"
+    note:
+      de: "Schull- und Veedelszöch am Karnevalssonntag, 07.02.2027: Abmarsch 11:11 Uhr am Chlodwigplatz, Zug durch die Innenstadt bis Tunisstraße. Über 8.000 Teilnehmer aus Schulen, Vereinen und Nachbarschaften zeigen bunte, selbstgemachte Kostüme und Wagen, dazu viel Musik; die Aufstellung beginnt ab 8 Uhr."
+      en: "Schull- und Veedelszöch on Carnival Sunday, 7 Feb 2027: departure 11:11 at Chlodwigplatz, route through the city centre to Tunisstraße. Over 8,000 participants from schools, clubs and neighbourhoods show colourful, handmade costumes and floats, with plenty of music; assembly starts at 8 a.m."
+      zh: "2027年2月7日狂欢节周日的学校与街区游行（Schull- und Veedelszöch）：11:11 从 Chlodwigplatz 出发，穿过市中心到 Tunisstraße。超过8000名来自学校、协会和街区的参与者展示色彩鲜艳、自制的服装和花车，并伴有大量音乐；8点开始集结。"
+  - id: widdersdorf-veedelszug
+    name: "Widdersdorf – Veedelszug"
+    from: 2027-02-07
+    to: 2027-02-07
+    hours: "Abmarsch 14 Uhr"
+    street: "Marktplatz"
+    district: "Widdersdorf"
+    geo: { lat: 50.97075, lon: 7.0444 }
+    note:
+      de: "Karnevalszug durch den Stadtteil Widdersdorf."
+      en: "Carnival parade through the Widdersdorf district."
+      zh: "穿过 Widdersdorf 街区的狂欢节游行。"
