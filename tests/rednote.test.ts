@@ -64,13 +64,15 @@ test("weekly and alert sets never send readers off Rednote (throttled as 推广�
   assert.deepEqual(offPlatform(s), []);
   assert.ok(s.sheets.every((c) => !c.search && !c.code), "no search box, no code");
   assert.match(s.caption, /评论区/);
-  for (const svg of s.sheets.map((c) => sheetSvg(c, "1/4"))) assert.doesNotMatch(svg, /Allo Outings|浏览器|网站/);
+  for (const svg of s.sheets.map((c) => sheetSvg(c, "1/4"))) assert.doesNotMatch(svg, /小鹿出游|Allo Outings|OpenStreetMap|浏览器|网站/, "no name, logo or source on the pictures");
   const a = alertSet({ id: "rec_abc123def456", city: "Köln", day: "2026-10-31", kind: "police_notice", line: { zh: "游行。" } }, "科隆");
   assert.deepEqual(offPlatform(a), []);
   for (const bad of ["浏览器搜索「小鹿出游 Allo Outings」", "在网站搜索框输入编号 K31-2", "outings.allo.land", "加微信"]) {
     assert.notDeepEqual(offPlatform({ caption: bad }), [], bad);
   }
-  assert.deepEqual(offPlatform({ caption: "#小鹿出游 #德国带娃 评论区聊聊～" }), [], "our own hashtag is fine");
+  assert.deepEqual(offPlatform({ caption: "#小鹿出游 #德国带娃 评论区聊聊～" }), [], "our own hashtag stays, so people find the account");
+  assert.notDeepEqual(offPlatform({ caption: "c", cards: [{ tone: "ink", title: "x", foot: "带娃日常 · 小鹿出游" }] }), [], "but not the name on a picture");
+  assert.notDeepEqual(offPlatform({ caption: "c", cards: [{ tone: "ink", title: "x", foot: "© OpenStreetMap 贡献者" }] }), []);
   assert.match(checkSetFile({ title: "t", caption: "c", cards: [{ tone: "ink", title: "x", search: "小鹿出游 Allo Outings" }] }).join(), /points off Rednote/);
 });
 

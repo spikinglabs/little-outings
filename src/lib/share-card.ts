@@ -44,7 +44,7 @@ export function shareCard(lang: string, c: CardInput, t: T): Sheet {
     search: cardSearch(lang),
     code: c.code,
     foot: t(c.code ? "share.cardCode" : "share.cardFoot"),
-    // The page poster is for WeChat and WhatsApp too, so it keeps the full name; Rednote sets show only 小鹿出游.
+    // The page poster is for WeChat and WhatsApp too, so it keeps the full name; Rednote sets carry none.
     brand: "小鹿出游 Allo Outings",
   };
 }
