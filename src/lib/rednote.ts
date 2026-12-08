@@ -140,7 +140,6 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     title: "这周末\n就先挑这些啦",
     lines: ["时间票价偶尔会变，出门前再确认下", "每周一、周五更新，有用就先收藏～"],
     note: "你们这周末去哪？评论区聊聊～",
-    foot: places ? "地点数据部分来自 © OpenStreetMap 贡献者" : undefined,
   };
   const caption = [
     `${o.townZh}这周末带娃去哪？帮大家挑了 ${ed.picks.length} 个👇`,
@@ -176,13 +175,14 @@ export const codesOf = (ed: Edition, codes = ed.picks.map((_, i) => codeOf(ed.sl
 /**
  * Text that sends readers off Rednote: a link or domain, the site's English name, "search in the browser / on
  * the website", a code to type in, other apps' names, QR codes. Rednote throttles such notes as
- * 推广其他平台 (L's two weekend notes, 2026-12-08). Our own hashtag #小鹿出游 and the account's name are fine.
+ * 推广其他平台 (L's two weekend notes, 2026-12-08, twice). Pictures name no site or data source either (小鹿出游,
+ * OpenStreetMap). Only the caption's hashtag #小鹿出游 stays, so people can find the account by it (L, 2026-12-08).
  */
-export const OFF_PLATFORM = /https?:|www\.|\b[\w-]+\.(de|com|org|net|eu|info|land)\b|allo\s*outings|浏览器|网站|官网|网页|网址|链接|搜索框|输入编号|编号|二维码|扫码|小程序|公众号|微信|抖音|淘宝|私信我|主页链接|可以搜|搜索后|搜一下/i;
+export const OFF_PLATFORM = /小鹿出游|小出游|openstreetmap|\bOSM\b|https?:|www\.|\b[\w-]+\.(de|com|org|net|eu|info|land)\b|allo\s*outings|浏览器|网站|官网|网页|网址|链接|搜索框|输入编号|编号|二维码|扫码|小程序|公众号|微信|抖音|淘宝|私信我|主页链接|可以搜|搜索后|搜一下/i;
 
 /** Every off-platform phrase in a set's title, caption and cards (search boxes and codes included). */
 export function offPlatform(s: { title?: string; caption: string; sheets?: Sheet[]; cards?: Sheet[] }): string[] {
-  const texts = [s.title ?? "", s.caption, ...(s.sheets ?? s.cards ?? []).flatMap((c) => [
+  const texts = [s.title ?? "", s.caption.replaceAll(`#${BRAND_TAG}`, ""), ...(s.sheets ?? s.cards ?? []).flatMap((c) => [
     c.tag, c.title, ...(c.lines ?? []), ...(c.rows ?? []).flatMap((r) => [r.when, r.name]), c.note, c.search, c.code ? `编号${c.code}` : "", c.foot, c.brand,
   ])].filter((t): t is string => !!t);
   const found = new Set<string>();

@@ -27,7 +27,7 @@ export interface Sheet {
   big?: boolean;
   /** A short list in two columns under the title: "Sat 10:00" | the name, which may take two rows. */
   rows?: { when: string; name: string }[];
-  /** The name next to the logo; "小鹿出游 Allo Outings" by default. */
+  /** The name next to the logo, which is drawn only with one (Rednote cards have neither). */
   brand?: string;
 }
 
@@ -182,9 +182,13 @@ export function sheetSvg(s: Sheet, page?: string, size: { w: number; h: number }
   // Bottom: the brand on the left, the code on the right, the small print above them.
   const base = h - 96;
   if (s.foot) out.push(text(x, base - 92, s.foot, 30, c.soft));
-  out.push(`<rect x="${x}" y="${base - 50}" width="60" height="60" rx="12" fill="${s.tone === "gold" ? "#ffffff" : "#ffcc00"}" stroke="#17191b" stroke-width="4"/>`);
-  out.push(`<g transform="translate(${x + 11} ${base - 39}) scale(${38 / 24})" fill="none" stroke="#17191b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${UI_ICON.brand}</g>`);
-  out.push(text(x + 84, base - 4, s.brand ?? "小鹿出游", 44, c.ink, 700));
+  // Rednote cards carry no logo or name: Rednote throttled notes for them as 推广其他平台 (L, 2026-12-08).
+  // Pictures meant for other places (the page poster, Instagram) pass their brand.
+  if (s.brand) {
+    out.push(`<rect x="${x}" y="${base - 50}" width="60" height="60" rx="12" fill="${s.tone === "gold" ? "#ffffff" : "#ffcc00"}" stroke="#17191b" stroke-width="4"/>`);
+    out.push(`<g transform="translate(${x + 11} ${base - 39}) scale(${38 / 24})" fill="none" stroke="#17191b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${UI_ICON.brand}</g>`);
+    out.push(text(x + 84, base - 4, s.brand, 44, c.ink, 700));
+  }
   if (s.code) {
     const size = 56, cw = textEm(s.code) * size * 0.82 + 56;
     out.push(`<rect x="${w - x - cw}" y="${base - 66}" width="${cw}" height="88" rx="10" fill="${BLAU}"/>`);
