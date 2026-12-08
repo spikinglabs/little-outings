@@ -49,8 +49,8 @@ test("the weekly set has a cover, a card per pick and a closing card", () => {
   const busy = weeklySet({ ...edition, picks: [{ ...edition.picks[0], time: "10:00 bis 11:30 Uhr", book: true, days: ["2026-10-31"] }] }, { townZh: "科隆", kindName });
   assert.match(busy.sheets[1].tag!, /^2026-10-31 10:00–11:30 · 免费 · 需预约$/, "a long tag drops the weekday, never the date");
   const dus = weeklySet(edition, { townZh: "杜塞尔多夫", kindName });
-  assert.equal(dus.sheets[0].title, "杜塞尔多夫\n带娃周末去哪", "pictures carry the full name");
-  assert.match(dus.caption, /^杜塞尔多夫本周末/);
+  assert.equal(dus.sheets[0].title, "杜塞尔多夫\n这周末带娃去哪玩", "pictures carry the full name");
+  assert.match(dus.caption, /^杜塞尔多夫这周末/);
   assert.equal(dus.title, "杜塞周末带娃去哪｜2026-10-31", "the note title uses the short name");
   assert.match(dus.caption, /#杜塞尔多夫带娃/, "hashtags keep the full name people search");
   const two = weeklySet({ ...edition, picks: [{ ...edition.picks[0], days: ["2026-11-01", "2026-10-31"] }] }, { townZh: "科隆", kindName });

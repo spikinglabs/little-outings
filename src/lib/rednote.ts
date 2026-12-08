@@ -97,10 +97,10 @@ function pickSheet(p: Pick, kindName: (k: string) => string): Sheet {
     lines: [
       name !== p.title ? `德语原名：${p.title}` : "",
       where ? `地点：${where}` : "",
-      p.indoor === true ? "室内，下雨也能去" : p.indoor === false ? "户外" : "",
+      p.indoor === true ? "在室内，下雨也不怕" : p.indoor === false ? "在户外，记得看看天气" : "",
     ].filter(Boolean),
     note: textIn(p.why, "zh") || undefined,
-    foot: "信息以主办方为准，出发前请再确认",
+    foot: "以主办方为准，出发前再确认一下",
   };
 }
 
@@ -119,38 +119,40 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
   const events = ed.picks.filter((p) => p.type === "event").length;
   const places = ed.picks.length - events;
   const weather = weatherLine(ed.weather, "zh");
-  const holiday = ed.holiday ? (ed.holiday.last ? "学校假期最后一天" : "学校假期中") : "";
+  const holiday = ed.holiday ? (ed.holiday.last ? "学校假期最后一天啦" : "学校还在放假") : "";
   const cover: Sheet = {
     tone: "gold",
-    tag: `本周末 · ${o.townZh}`,
+    tag: `这周末 · ${o.townZh}`,
     // A long name gets a line of its own rather than being split mid-name.
-    title: [...o.townZh].length >= 5 ? `${o.townZh}\n带娃周末去哪` : `${o.townZh}带娃\n周末去哪`,
+    title: [...o.townZh].length >= 5 ? `${o.townZh}\n这周末带娃去哪玩` : `${o.townZh}这周末\n带娃去哪玩`,
     lines: [
       dayIso(sat) + " –",
       dayIso(addDays(sat, 1)),
       weather ? `天气：${weather}` : "",
       holiday,
-      [events ? `${events} 个活动` : "", places ? `${places} 个好去处` : ""].filter(Boolean).join("，"),
+      `挑了${[events ? ` ${events} 个活动` : "", places ? ` ${places} 个好去处` : ""].filter(Boolean).join("，")}`,
     ].filter(Boolean),
     foot: "每周一、五更新",
   };
   // The closing card asks for what Rednote itself counts (save, follow, comment), never for a visit elsewhere.
   const end: Sheet = {
     tone: "ink",
-    title: "出发前\n再看一眼",
-    lines: ["时间、票价以主办方当天为准", "每周一、五更新本周末带娃去处", "先收藏，周末不用再翻"],
-    note: "你们这周末打算去哪儿？评论区聊聊～",
+    title: "这周末\n就先挑这些啦",
+    lines: ["时间票价偶尔会变，出门前再确认下", "每周一、周五更新，有用就先收藏～"],
+    note: "你们这周末去哪？评论区聊聊～",
     foot: places ? "地点数据部分来自 © OpenStreetMap 贡献者" : undefined,
   };
   const caption = [
-    `${o.townZh}本周末带娃去哪儿，挑了 ${ed.picks.length} 个👇`,
+    `${o.townZh}这周末带娃去哪？帮大家挑了 ${ed.picks.length} 个👇`,
     [weekendIso(sat), weather ? `天气：${weather}` : ""].filter(Boolean).join(" · "),
     holiday,
     "",
     ...ed.picks.map((p, i) => pickLine(p, i, o.kindName)),
     "",
-    "活动信息以主办方为准，出发前请再确认～",
-    "每周一、五更新，先收藏一下。你们周末去哪儿，评论区聊聊～",
+    "时间地点以主办方为准，出发前记得再确认一下～",
+    "每周一、周五都会更新，有用的话先收藏～",
+    "",
+    "你们这周末打算带娃去哪？评论区聊聊～",
     "",
     hashtags(TAGS(o.townZh)),
   ];
