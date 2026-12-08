@@ -6,7 +6,7 @@ import { townName } from "./format";
 import { useT } from "./i18n";
 import { codeOf } from "./rednote-code";
 import { REDNOTE_TOWNS, alertSet, codesOf, weeklySet, type XhsSet } from "./rednote";
-import { editionTowns, weekendCounts } from "./weekend-data";
+import { editionTowns } from "./weekend-data";
 import type { Pick } from "./weekend";
 
 export interface BuiltSet extends XhsSet { kind: "weekly" | "alert"; town?: string; weekend?: string; day?: string }
@@ -35,9 +35,7 @@ async function buildSets(): Promise<{ sets: BuiltSet[]; codes: Record<string, st
     const picks = kept.map(({ p }) => (p.label?.zh || !zhOf(p) ? p : { ...p, label: { de: p.title, ...p.label, zh: zhOf(p)! } }));
     const codes = kept.map((k) => k.code);
     const live = { ...ed, picks };
-    const count = weekendCounts(events, places, ed.town, ed.weekend);
-    const more = { events: Math.max(0, count.events - picks.filter((p) => p.type === "event").length), places: count.places };
-    sets.push({ kind: "weekly", town: ed.town, weekend: ed.weekend, ...weeklySet(live, { townZh: townName(ed.town, "zh", region.towns), kindName: (k) => t(`kinds.${k}`), more, codes }) });
+    sets.push({ kind: "weekly", town: ed.town, weekend: ed.weekend, ...weeklySet(live, { townZh: townName(ed.town, "zh", region.towns), kindName: (k) => t(`kinds.${k}`) }) });
     Object.assign(found, codesOf(live, codes));
   }
   // Confirmed city alerts (data/alerts.json) get a set of their own, listed first, ready as soon as the admin confirms one.

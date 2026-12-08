@@ -37,7 +37,7 @@ test("the card's text stays above the brand line however much there is", () => {
 test("the Rednote text has no link and leads its tags with #小鹿出游", () => {
   const text = rednoteText("灯笼游行", ["11月11日", "Bonn"], "波恩");
   assert.doesNotMatch(text, /https?:|www\.|allo\.land/);
-  assert.match(text, /搜索「小鹿出游 Allo Outings」/);
+  assert.doesNotMatch(text, /浏览器|网站|Allo Outings/, "nothing that sends readers off Rednote (throttled 2026-12-08)");
   assert.match(text.split("\n").at(-1)!, /^#小鹿出游 #德国带娃 #波恩带娃/);
 });
 
@@ -57,6 +57,6 @@ test("page codes are six safe characters, stay the same, and never repeat", asyn
   assert.equal(normItemCode("Spielplatz"), null);
 });
 
-test("the Rednote text names the page's code", () => {
-  assert.match(rednoteText("灯笼游行", [], "波恩", "7KQ3MX"), /输入编号 7KQ3MX/);
+test("the Rednote text carries no code to type in elsewhere", () => {
+  assert.doesNotMatch(rednoteText("灯笼游行", [], "波恩", "7KQ3MX"), /7KQ3MX|编号/);
 });

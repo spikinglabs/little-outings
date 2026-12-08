@@ -17,7 +17,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFi
 import { basename, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { load } from "js-yaml";
-import { checkSetFile, fileSet, POST_CODE, type SetFile } from "../src/lib/rednote.ts";
+import { checkSetFile, fileSet, OFF_PLATFORM, POST_CODE, type SetFile } from "../src/lib/rednote.ts";
 import { sheetSvg } from "../src/lib/sheet.ts";
 import { checkVideo, scenesFromCards, videoPage, type VideoSpec } from "../src/lib/video.ts";
 import { TRANSLATED_NAMES } from "../src/lib/zh-names.ts";
@@ -62,6 +62,9 @@ export function checkContent(p: PostFile): string[] {
   // Our own tag first and once; mums and dads alike.
   if (!/\n#小鹿出游 #/.test(caption) || caption.split("#小鹿出游").length !== 2) out.push("caption must end in the hashtags with #小鹿出游 first, once");
   if (caption.includes("#德国妈妈") !== caption.includes("#德国爸爸")) out.push("caption needs both #德国妈妈 and #德国爸爸, or neither");
+  // The video says nothing that sends readers off Rednote either (the cards are checked by checkSetFile).
+  const video = JSON.stringify(p.video ?? null);
+  if (OFF_PLATFORM.test(video) || /"search"/.test(video)) out.push("video points off Rednote (search box, site name or browser); Rednote throttles that");
   // German place names stay German (L, 2026-11-13).
   const text = JSON.stringify([p.caption, p.cards, p.video ?? null]);
   for (const name of TRANSLATED_NAMES) if (text.includes(name)) out.push(`says ${name}; keep the German name`);

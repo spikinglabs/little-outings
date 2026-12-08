@@ -184,7 +184,7 @@ export function sheetSvg(s: Sheet, page?: string, size: { w: number; h: number }
   if (s.foot) out.push(text(x, base - 92, s.foot, 30, c.soft));
   out.push(`<rect x="${x}" y="${base - 50}" width="60" height="60" rx="12" fill="${s.tone === "gold" ? "#ffffff" : "#ffcc00"}" stroke="#17191b" stroke-width="4"/>`);
   out.push(`<g transform="translate(${x + 11} ${base - 39}) scale(${38 / 24})" fill="none" stroke="#17191b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${UI_ICON.brand}</g>`);
-  out.push(text(x + 84, base - 4, s.brand ?? "小鹿出游 Allo Outings", 44, c.ink, 700));
+  out.push(text(x + 84, base - 4, s.brand ?? "小鹿出游", 44, c.ink, 700));
   if (s.code) {
     const size = 56, cw = textEm(s.code) * size * 0.82 + 56;
     out.push(`<rect x="${w - x - cw}" y="${base - 66}" width="${cw}" height="88" rx="10" fill="${BLAU}"/>`);

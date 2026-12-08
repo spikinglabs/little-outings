@@ -44,17 +44,19 @@ export function shareCard(lang: string, c: CardInput, t: T): Sheet {
     search: cardSearch(lang),
     code: c.code,
     foot: t(c.code ? "share.cardCode" : "share.cardFoot"),
+    // The page poster is for WeChat and WhatsApp too, so it keeps the full name; Rednote sets show only 小鹿出游.
+    brand: "小鹿出游 Allo Outings",
   };
 }
 
-/** The text for Rednote: no link (Rednote punishes them), the site's name to search for and the page's code, our tags. */
-export function rednoteText(title: string, lines: (string | undefined | false)[], town: string, code?: string): string {
+/**
+ * The text for Rednote: no link, no "search the site in a browser", no code to type in. Rednote throttles notes
+ * that send readers elsewhere (推广其他平台, 2026-12-08), so the text stays on Rednote and ends in our tags.
+ */
+export function rednoteText(title: string, lines: (string | undefined | false)[], town: string, _code?: string): string {
   return [
     title, ...lines.filter(Boolean), "",
     "信息以主办方为准，出发前请再确认～",
-    code
-      ? `浏览器搜索「${cardSearch("zh")}」，在网站搜索框输入编号 ${code} 就能打开这一页，还有更多${town}带娃活动和好去处。`
-      : `更多${town}带娃活动和好去处：浏览器搜索「${cardSearch("zh")}」`,
     "",
     hashtags(["德国带娃", `${town}带娃`, "遛娃", "德国生活", "德国妈妈", "德国爸爸"]),
   ].join("\n");

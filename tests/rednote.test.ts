@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { codeOf, normCode } from "../src/lib/rednote-code.ts";
-import { alertSet, alertWhen, checkSetFile, codesOf, fileSet, fitTitle, lines, POST_CODE, sheetSvg, weeklySet, weeklyTitle } from "../src/lib/rednote.ts";
+import { alertSet, alertWhen, checkSetFile, offPlatform, codesOf, fileSet, fitTitle, lines, POST_CODE, sheetSvg, weeklySet, weeklyTitle } from "../src/lib/rednote.ts";
 import { checkPosts, postJson, readPosts } from "../scripts/posts.mts";
 import type { Edition } from "../src/lib/weekend.ts";
 
@@ -34,29 +34,44 @@ test("typed codes are read loosely", () => {
 });
 
 test("the weekly set has a cover, a card per pick and a closing card", () => {
-  const s = weeklySet(edition, { townZh: "科隆", kindName, more: { events: 41, places: 600 } });
+  const s = weeklySet(edition, { townZh: "科隆", kindName });
   assert.equal(s.id, "koeln-2026-10-31");
   assert.equal(s.sheets.length, edition.picks.length + 2);
-  assert.deepEqual(s.sheets.map((x) => x.code), [undefined, "K31-1", "K31-2", undefined]);
+  assert.deepEqual(s.sheets.map((x) => x.code), [undefined, undefined, undefined, undefined], "no code to type in elsewhere");
   assert.equal(s.sheets[1].title, "MINTköln 科学日");
   assert.ok(s.sheets[1].lines!.includes("德语原名：MINTköln 2026: Aktionstag"));
   assert.match(s.sheets[2].tag!, /随时可去 · 动物园和动物 · 免费/);
-  assert.match(s.caption, /①【周六 10:00–15:00】MINTköln 科学日，Interim Zentralbibliothek（免费） 编号K31-1/);
+  assert.match(s.caption, /①【周六 10:00–15:00】MINTköln 科学日，Interim Zentralbibliothek（免费）$/m);
   assert.match(s.caption, /天气：周六 有雨 11°/);
   assert.match(s.caption, /2026-10-31（周六）– 2026-11-01（周日）/);
   assert.ok(s.sheets[0].lines!.includes("2026-10-31（周六） –") && s.sheets[0].lines!.includes("2026-11-01（周日）"), "the cover carries the dates with the year");
   assert.match(s.sheets[1].tag!, /^2026-10-31 周六 10:00–15:00 · 免费/, "an event card's tag carries its day with the year");
-  const busy = weeklySet({ ...edition, picks: [{ ...edition.picks[0], time: "10:00 bis 11:30 Uhr", book: true, days: ["2026-10-31"] }] }, { townZh: "科隆", kindName, more: { events: 1, places: 1 } });
+  const busy = weeklySet({ ...edition, picks: [{ ...edition.picks[0], time: "10:00 bis 11:30 Uhr", book: true, days: ["2026-10-31"] }] }, { townZh: "科隆", kindName });
   assert.match(busy.sheets[1].tag!, /^2026-10-31 10:00–11:30 · 免费 · 需预约$/, "a long tag drops the weekday, never the date");
-  const dus = weeklySet(edition, { townZh: "杜塞尔多夫", kindName, more: { events: 1, places: 1 } });
-  assert.equal(dus.sheets[0].title, "杜塞尔多夫\n带娃周末去哪", "pictures carry the full name");
-  assert.match(dus.caption, /^杜塞尔多夫本周末/);
+  const dus = weeklySet(edition, { townZh: "杜塞尔多夫", kindName });
+  assert.equal(dus.sheets[0].title, "杜塞尔多夫\n这周末带娃去哪玩", "pictures carry the full name");
+  assert.match(dus.caption, /^杜塞尔多夫这周末/);
   assert.equal(dus.title, "杜塞周末带娃去哪｜2026-10-31", "the note title uses the short name");
   assert.match(dus.caption, /#杜塞尔多夫带娃/, "hashtags keep the full name people search");
-  const two = weeklySet({ ...edition, picks: [{ ...edition.picks[0], days: ["2026-11-01", "2026-10-31"] }] }, { townZh: "科隆", kindName, more: { events: 1, places: 1 } });
+  const two = weeklySet({ ...edition, picks: [{ ...edition.picks[0], days: ["2026-11-01", "2026-10-31"] }] }, { townZh: "科隆", kindName });
   assert.match(two.sheets[1].tag!, /^2026-10-31、11-01 /);
   assert.match(s.caption, /#科隆带娃/);
   assert.doesNotMatch(s.caption + JSON.stringify(s.sheets), /https?:|allo\.land/);
+});
+
+test("weekly and alert sets never send readers off Rednote (throttled as 推广其他平台, 2026-12-08)", () => {
+  const s = weeklySet(edition, { townZh: "科隆", kindName });
+  assert.deepEqual(offPlatform(s), []);
+  assert.ok(s.sheets.every((c) => !c.search && !c.code), "no search box, no code");
+  assert.match(s.caption, /评论区/);
+  for (const svg of s.sheets.map((c) => sheetSvg(c, "1/4"))) assert.doesNotMatch(svg, /Allo Outings|浏览器|网站/);
+  const a = alertSet({ id: "rec_abc123def456", city: "Köln", day: "2026-10-31", kind: "police_notice", line: { zh: "游行。" } }, "科隆");
+  assert.deepEqual(offPlatform(a), []);
+  for (const bad of ["浏览器搜索「小鹿出游 Allo Outings」", "在网站搜索框输入编号 K31-2", "outings.allo.land", "加微信"]) {
+    assert.notDeepEqual(offPlatform({ caption: bad }), [], bad);
+  }
+  assert.deepEqual(offPlatform({ caption: "#小鹿出游 #德国带娃 评论区聊聊～" }), [], "our own hashtag is fine");
+  assert.match(checkSetFile({ title: "t", caption: "c", cards: [{ tone: "ink", title: "x", search: "小鹿出游 Allo Outings" }] }).join(), /points off Rednote/);
 });
 
 test("codes open the pick's page in any language", () => {
@@ -87,7 +102,7 @@ test("titles shrink before they wrap and keep forced breaks", () => {
 });
 
 test("every card draws as an SVG", () => {
-  const s = weeklySet(edition, { townZh: "科隆", kindName, more: { events: 41, places: 600 } });
+  const s = weeklySet(edition, { townZh: "科隆", kindName });
   for (const sheet of s.sheets) assert.match(sheetSvg(sheet, "1/4"), /^<svg [^>]+width="1080" height="1440"/);
 });
 
@@ -127,10 +142,8 @@ test("a post's label goes into post.json for the admin, apart from the Rednote t
   assert.match(checkPosts([{ ...base, label: "" }]).join(), /label must be text/);
 });
 
-test("a pick that dropped out leaves the other codes as posted", () => {
+test("codes posted before 2026-12-08 keep opening their pick when another dropped out", () => {
   const live = { ...edition, picks: edition.picks.slice(1) };
-  const s = weeklySet(live, { townZh: "科隆", kindName, more: { events: 1, places: 1 }, codes: ["K31-2"] });
-  assert.equal(s.sheets[1].code, "K31-2");
   assert.deepEqual(codesOf(live, ["K31-2"]), { "K31-2": "orte/osm-n1/" });
 });
 
@@ -140,7 +153,7 @@ test("the last line is never one or two lone characters", () => {
 });
 
 test("captions speak to mums and dads alike", () => {
-  const weekly = weeklySet(edition, { townZh: "科隆", kindName, more: { events: 1, places: 1 } }).caption;
+  const weekly = weeklySet(edition, { townZh: "科隆", kindName }).caption;
   const sets = posts.map((p) => fileSet(p.id, p).caption);
   for (const caption of [weekly, ...sets]) {
     assert.equal(caption.includes("#德国妈妈"), caption.includes("#德国爸爸"), caption.slice(-80));
@@ -148,7 +161,7 @@ test("captions speak to mums and dads alike", () => {
 });
 
 test("every caption carries our own #小鹿出游 tag first", () => {
-  const weekly = weeklySet(edition, { townZh: "科隆", kindName, more: { events: 1, places: 1 } }).caption;
+  const weekly = weeklySet(edition, { townZh: "科隆", kindName }).caption;
   const sets = posts.map((p) => fileSet(p.id, p).caption);
   for (const caption of [weekly, ...sets]) {
     assert.match(caption, /\n#小鹿出游 #/, caption.slice(-80));
