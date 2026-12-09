@@ -105,6 +105,16 @@ export function organiserOf(source: string | undefined, venue = ""): string {
   return v.includes(o) || (place.length >= 5 && o.includes(place)) ? "" : s;
 }
 
+/**
+ * Organisers with their own Rednote account, matched on the listing's name or the venue: their account name goes on
+ * the card and in the caption, so readers can search it on Rednote itself (L, 2026-12-09). Add a line per organiser.
+ */
+export const REDNOTE_ACCOUNTS: { match: RegExp; name: string }[] = [
+  { match: /\bV\.?\s?A\.?\s?M\b|vamart|Visual Art Music/i, name: "V.A.M音乐艺术" },
+];
+export const rednoteAccountOf = (...names: (string | undefined)[]) =>
+  REDNOTE_ACCOUNTS.find((a) => names.some((n) => n && a.match.test(n)))?.name ?? "";
+
 /** Where tickets come from, in a few words: parents asked where to buy them, and a link can't go on Rednote. */
 function ticketOf(p: Pick): string {
   // L, 2026-12-09: remind people to search the organiser and confirm first.
@@ -121,7 +131,7 @@ function pickTag(p: Pick, kindName: (k: string) => string): string {
   return tagFits(tag(true), chip) ? tag(true) : tag(false);
 }
 
-function pickSheet(p: Pick, kindName: (k: string) => string, organiser = ""): Sheet {
+function pickSheet(p: Pick, kindName: (k: string) => string, organiser = "", account = ""): Sheet {
   const name = nameOf(p);
   const where = p.type === "place" ? p.district : venueOf(p);
   // Who runs it and where tickets come from, so parents can look it up themselves (L, 2026-12-09).
@@ -135,6 +145,7 @@ function pickSheet(p: Pick, kindName: (k: string) => string, organiser = ""): Sh
       name !== p.title ? `德语原名：${p.title}` : "",
       where ? `地点：${where}` : "",
       organiser ? `主办：${organiser}` : "",
+      account ? `主办小红书：${account}` : "",
       [inout, p.type === "event" ? ticketOf(p) : ""].filter(Boolean).join(" · "),
     ].filter(Boolean),
     note: dropGermanNote(textIn(p.why, "zh")) || undefined,
@@ -143,18 +154,19 @@ function pickSheet(p: Pick, kindName: (k: string) => string, organiser = ""): Sh
 }
 
 /** One line per pick in the caption: "①【周六 10:00–15:00】MINTköln 科学日，Zentralbibliothek（免费）". */
-function pickLine(p: Pick, i: number, kindName: (k: string) => string, organiser = ""): string {
+function pickLine(p: Pick, i: number, kindName: (k: string) => string, organiser = "", account = ""): string {
   const num = "①②③④⑤⑥⑦⑧⑨"[i] ?? `${i + 1}.`;
   const when = p.type === "place" ? "随时可去" : whenShort(p, "zh");
   const where = (p.type === "place" ? p.district : venueOf(p).split(",")[0])?.trim();
   const extra = [p.type === "place" && p.kind ? kindName(p.kind) : "", p.free ? "免费" : "", p.book ? "需预约" : ""].filter(Boolean).join("，");
-  return `${num}【${when}】${nameOf(p)}${where ? `，${where}` : ""}${organiser ? `，主办 ${organiser}` : ""}${extra ? `（${extra}）` : ""}`;
+  return `${num}【${when}】${nameOf(p)}${where ? `，${where}` : ""}${organiser ? `，主办 ${organiser}` : ""}${account ? `，主办小红书「${account}」` : ""}${extra ? `（${extra}）` : ""}`;
 }
 
 /** A town's weekly set from its weekend edition: cover, one card per pick, a closing card that stays on Rednote. */
 export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string) => string; sourceOf?: (p: Pick) => string | undefined }): XhsSet {
   const sat = ed.weekend;
   const org = (p: Pick) => (p.type === "event" ? organiserOf(o.sourceOf?.(p), venueOf(p)) : "");
+  const acct = (p: Pick) => (p.type === "event" ? rednoteAccountOf(o.sourceOf?.(p), venueOf(p)) : "");
   const events = ed.picks.filter((p) => p.type === "event").length;
   const places = ed.picks.length - events;
   const weather = weatherLine(ed.weather, "zh");
@@ -185,7 +197,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     [weekendIso(sat), weather ? `天气：${weather}` : ""].filter(Boolean).join(" · "),
     holiday,
     "",
-    ...ed.picks.map((p, i) => pickLine(p, i, o.kindName, org(p))),
+    ...ed.picks.map((p, i) => pickLine(p, i, o.kindName, org(p), acct(p))),
     "",
     "出发前先搜一下主办方名字，确认时间、门票和报名，名字都写在图里了。",
     "每周一、周五都会更新，有用的话先收藏。",
@@ -198,7 +210,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     id: `${ed.slug}-${sat}`,
     title: weeklyTitle(o.townZh, sat),
     caption: caption.filter((l, i) => l !== "" || caption[i - 1] !== "").join("\n").replace(/\n{3,}/g, "\n\n"),
-    sheets: [cover, ...ed.picks.map((p) => pickSheet(p, o.kindName, org(p))), end],
+    sheets: [cover, ...ed.picks.map((p) => pickSheet(p, o.kindName, org(p), acct(p))), end],
   };
 }
 
