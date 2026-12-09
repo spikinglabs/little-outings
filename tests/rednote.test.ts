@@ -249,5 +249,5 @@ test("how much German it needs is a small chip, not a sentence (L, 2026-12-09)",
   assert.equal(dropGermanNote("周五16–17点，免费室内阅读活动，主要使用德语。"), "周五16–17点，免费室内阅读活动。");
   const s = weeklySet({ ...edition, picks: [{ ...edition.picks[0], language: "none" }] }, { townZh: "科隆", kindName });
   assert.equal(s.sheets[1].lang, "none");
-  assert.match(sheetSvg(s.sheets[1], "2/3"), /stroke-linecap="round" stroke-linejoin="round"\/>/, "the tick is drawn");
+  assert.match(sheetSvg(s.sheets[1], "2/3"), />无需德语</, "the chip says it in plain words");
 });

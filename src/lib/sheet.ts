@@ -29,12 +29,14 @@ export interface Sheet {
   rows?: { when: string; name: string }[];
   /** The name next to the logo, which is drawn only with one (Rednote cards have neither). */
   brand?: string;
-  /** How much German it needs, as a small speech chip after the tag: DE, EN, or a tick for none (L, 2026-12-09). */
+  /** How much German it needs, as a small chip after the tag: 无需德语, 英语进行 or 德语为主 (L, 2026-12-09). */
   lang?: "none" | "en" | "de";
 }
 
+/** The language chip's words; a speech bubble stands before them. */
+export const LANG_TEXT = { none: "无需德语", en: "英语进行", de: "德语为主" } as const;
 /** The language chip's width, so a tag can leave room for it. */
-export const LANG_CHIP = 132;
+export const LANG_CHIP = 66 + 4 * 34 + 22;
 
 // ---------- drawing ----------
 
@@ -129,12 +131,11 @@ export function sheetSvg(s: Sheet, page?: string, size: { w: number; h: number }
       out.push(text(x + 26, y + 50, s.tag, size, c.tagInk, 700));
     }
     if (s.lang) {
-      // A speech bubble outline with DE / EN in it, or a tick when no German is needed.
+      // A speech bubble and a few plain words: 无需德语 / 英语进行 / 德语为主 (a bare icon was too vague, L 2026-12-09).
       const cx = x + (tw ? tw + 16 : 0);
       out.push(`<rect x="${cx}" y="${y}" width="${LANG_CHIP}" height="74" rx="10" fill="none" stroke="${c.tagBg}" stroke-width="4"/>`);
-      out.push(`<g transform="translate(${cx + 14} ${y + 13}) scale(2)" fill="none" stroke="${c.ink}" stroke-width="2.2" stroke-linejoin="round">${UI_ICON.speech}</g>`);
-      if (s.lang === "none") out.push(`<path d="M${cx + 76} ${y + 38} l12 12 l24 -26" fill="none" stroke="${c.ink}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`);
-      else out.push(`<text x="${cx + 96}" y="${y + 50}" font-family="Barlow Semi Condensed" font-size="38" font-weight="700" fill="${c.ink}" text-anchor="middle">${s.lang === "en" ? "EN" : "DE"}</text>`);
+      out.push(`<g transform="translate(${cx + 14} ${y + 17}) scale(1.7)" fill="none" stroke="${c.ink}" stroke-width="2.4" stroke-linejoin="round">${UI_ICON.speech}</g>`);
+      out.push(text(cx + 66, y + 50, LANG_TEXT[s.lang], 34, c.ink, 700));
     }
     y += 74 + 70;
   } else y += 40;
