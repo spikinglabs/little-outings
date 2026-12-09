@@ -169,7 +169,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
       dayIso(addDays(sat, 1)),
       weather ? `天气：${weather}` : "",
       holiday,
-      `挑了${[events ? ` ${events} 个活动` : "", places ? ` ${places} 个好去处` : ""].filter(Boolean).join("，")}`,
+      [events ? `${events} 个活动` : "", places ? `${places} 个去处` : ""].filter(Boolean).join(" · "),
     ].filter(Boolean),
     foot: "每周一、五更新",
   };
@@ -181,7 +181,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     note: "你们这周末去哪？评论区聊聊",
   };
   const caption = [
-    `${o.townZh}这周末带娃去哪？帮大家挑了 ${ed.picks.length} 个👇`,
+    `${o.townZh}这周末适合带娃的活动和去处：`,
     [weekendIso(sat), weather ? `天气：${weather}` : ""].filter(Boolean).join(" · "),
     holiday,
     "",
