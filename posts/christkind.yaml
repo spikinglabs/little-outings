@@ -1,0 +1,75 @@
+# A Rednote (小红书) festival explainer + discussion: who brings the Christmas presents in Germany, the Christkind
+# or the Weihnachtsmann, and when they are opened. Festival explainers do well (St. Martin, NK6D). Ends on a public
+# question about family customs (never about the kids).
+# Sources (read 2026-12-09):
+# - uni-hamburg.de/newsroom/im-fokus/2025/1217-christkind.html (Universität Hamburg): the Christkind is angel-like,
+#   blond curls, white robe, golden halo; brings presents secretly, "niemand bekommt es zu Gesicht"; arose in
+#   Protestant areas as an alternative to Nikolaus when the saint lost importance; gifts moved from 6 Dec to
+#   Heiligabend or Christmas Day; Luther as "inventor" is "umstritten und nicht gesichert".
+# - evangelisch.de/inhalte/74955 (Markus Bechtold): Weber-Kellermann (1978): Christkind mainly in West- and
+#   Süddeutschland, Weihnachtsmann in most of Mittel- and Norddeutschland; Luther gave presents from 1531 in the name of
+#   the "Heiliger Christ"; no proof he invented the Christkind; the Weihnachtsmann derives from Nikolaus.
+# History (find a post by its code: grep -l "code: CK8W" posts/):
+# - 2026-12-09 weekly topic post (Kunla AL-8): spoken voice, one ～ at most, no off-platform hints, @点点 for questions.
+code: CK8W
+label: 圣诞礼物谁送的 · 圣婴还是圣诞老人
+title: 德国圣诞礼物，到底谁送来的？
+until: 2026-12-26
+caption: |
+  在德国过圣诞，娃早晚会问一句：礼物是谁送来的？
+
+  德国其实有两个答案。西部和南部很多家庭说是 Christkind，也就是圣婴。北部和中部更常说是 Weihnachtsmann，圣诞老人。这只是大概的分法，说到底还是看各家自己怎么过。
+
+  Christkind 长得像个小天使，金色卷发，白衣服，头上有光环。它是悄悄来放礼物的，谁也见不着。
+
+  这事跟马丁·路德有点关系。宗教改革以后，尼古拉斯这样的圣人不那么被看重了，送礼物的日子就慢慢从 12-06 挪到了平安夜和圣诞节。也有人说圣婴是路德发明的，这个其实没有定论。
+
+  圣诞老人呢，是从尼古拉斯慢慢变过来的。
+
+  有疑问的话评论区 @点点。
+
+  你家礼物是谁送的？平安夜拆还是圣诞早上拆？评论区聊聊～
+tags: [德国圣诞, Christkind, 圣诞礼物, 德国习俗, 德国节日, 德国带娃, 德国生活, 德国妈妈, 德国爸爸]
+cards:
+  - tone: gold
+    tag: 德国带娃 · 圣诞季
+    title: "德国圣诞礼物\n到底是\n谁送来的？"
+    big: true
+    lines:
+      - 其实有两个答案。
+    foot: 圣婴还是圣诞老人
+  - tone: paper
+    tag: 两种说法
+    title: 看你住在哪儿
+    rows:
+      - { when: "Christkind", name: 圣婴，西部和南部更常见 }
+      - { when: "Weihnachtsmann", name: 圣诞老人，北部和中部更常见 }
+    note: 只是大概的分法，主要还是看各家习惯。
+  - tone: sky
+    tag: Christkind
+    title: 像个小天使
+    lines:
+      - 金色卷发，白衣服，头上有光环。
+      - 悄悄来放礼物，谁也见不着。
+  - tone: green
+    tag: 跟路德有点关系
+    title: 送礼物的日子挪了
+    lines:
+      - 宗教改革以后，圣人不那么被看重了。
+      - 送礼物慢慢从 12-06 挪到了平安夜和圣诞节。
+    note: 说圣婴是路德发明的，其实没有定论。
+  - tone: red
+    tag: Weihnachtsmann
+    title: 从尼古拉斯变来的
+    lines:
+      - 圣诞老人是从尼古拉斯慢慢变过来的。
+      - 12-06 来放小礼物的尼古拉斯，是另一位。
+  - tone: ink
+    title: 你家礼物谁送？
+    lines:
+      - 平安夜拆还是圣诞早上拆？评论区聊聊。
+    rows:
+      - { when: "A", name: 圣婴 }
+      - { when: "B", name: 圣诞老人 }
+      - { when: "C", name: 两个都有 }
+      - { when: "D", name: 我们不讲这个 }

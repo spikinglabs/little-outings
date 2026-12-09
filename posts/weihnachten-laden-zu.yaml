@@ -1,0 +1,67 @@
+# A Rednote (小红书) discussion post: shops close from the afternoon of 24 Dec 2026 (Thursday) until Monday 28 Dec,
+# since 25 and 26 Dec are holidays and 27 Dec is a Sunday. Asks what families stock up on (public, never about kids).
+# Sources (read 2026-12-09):
+# - recht.nrw.de, Ladenöffnungsgesetz NRW § 4 Abs. 1: shops may open "am 24. Dezember an Werktagen bis 14 Uhr";
+#   § 6 Abs. 5: "1. und 2. Weihnachtstag" are holidays. Other states' texts were not readable (503), so the post
+#   says "一般" and names the NRW 14:00 rule as an example.
+# - aponet.de/apotheke/notdienstsuche (Bundesapothekerkammer data): "An Feiertagen wie Weihnachten ... finden Sie
+#   ebenfalls immer eine nahegelegene Notdienstapotheke"; the Notdienst is set by law.
+# - NRW LÖG § 9: shops in stations and airports may sell Reisebedarf on Sundays and holidays.
+# History (find a post by its code: grep -l "code: WZ4N" posts/):
+# - 2026-12-09 weekly topic post (Kunla AL-8): spoken voice, one ～ at most, no off-platform hints, @点点 for questions.
+code: WZ4N
+label: 圣诞连关四天 · 囤什么
+title: 圣诞商店连关好几天，你家囤啥？
+until: 2026-12-24
+caption: |
+  提醒一下刚来德国的朋友：今年圣诞商店一关就是好几天。
+
+  12-24 平安夜是周四，商店一般只开到下午。北威州法律写的是最晚 14 点。接着 12-25、12-26 是圣诞节假期，12-27 又是周日，所以超市要到 12-28 周一才重新开门。
+
+  药店不用太担心，节假日也一直有值班药店，德语叫 Notdienstapotheke。大一点的火车站里也有小店能买点急用的。
+
+  可以提前看一眼：牛奶、面包、水果，娃的零食，还有尿布和常用药，够不够撑到周一。
+
+  你家圣诞前都囤点啥？有啥容易忘的？有疑问评论区 @点点，经验也欢迎分享～
+tags: [德国圣诞, 德国生活, 德国超市, 圣诞假期, 德国带娃, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: red
+    tag: 德国生活 · 圣诞季
+    title: "圣诞商店\n连关好几天\n你家囤啥？"
+    big: true
+    lines:
+      - 今年 12-24 下午到 12-27 周日都不开。
+    foot: 刚来德国的看一眼
+  - tone: paper
+    tag: 2026 年
+    title: 哪几天不开门
+    rows:
+      - { when: "12-24 周四", name: 一般只开到下午 }
+      - { when: "12-25 周五", name: 圣诞节，不开 }
+      - { when: "12-26 周六", name: 圣诞节第二天，不开 }
+      - { when: "12-27 周日", name: 周日，不开 }
+      - { when: "12-28 周一", name: 重新开门 }
+    note: 比如北威州，24 号最晚开到 14 点。
+  - tone: green
+    tag: 别慌
+    title: 药店有值班的
+    lines:
+      - 节假日也一直有值班药店。
+      - 德语叫 Notdienstapotheke。
+      - 大一点的火车站里也有小店能买点急用的。
+  - tone: gold
+    tag: 提前看一眼
+    title: 这些够不够
+    lines:
+      - 牛奶、面包、水果。
+      - 娃的零食。
+      - 尿布和常用药。
+  - tone: ink
+    title: 你家都囤啥？
+    lines:
+      - 有啥容易忘的？评论区聊聊。
+    rows:
+      - { when: "A", name: 吃的喝的 }
+      - { when: "B", name: 尿布和日用品 }
+      - { when: "C", name: 常用药 }
+      - { when: "D", name: 啥也不囤，随缘 }
