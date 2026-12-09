@@ -138,7 +138,7 @@ function pickSheet(p: Pick, kindName: (k: string) => string, organiser = ""): Sh
       [inout, p.type === "event" ? ticketOf(p) : ""].filter(Boolean).join(" · "),
     ].filter(Boolean),
     note: dropGermanNote(textIn(p.why, "zh")) || undefined,
-    foot: "以主办方为准，出发前先搜一下确认；有啥不清楚的评论区问～",
+    foot: "以主办方为准，出发前先搜一下确认；有疑问评论区 @点点～",
   };
 }
 
@@ -190,7 +190,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     "出发前先搜一下主办方名字，确认时间、门票和报名，名字都写在图里了～",
     "每周一、周五都会更新，有用的话先收藏～",
     "",
-    "有啥不清楚的，直接评论区问就行～你们这周末打算带娃去哪？也来聊聊～",
+    "有啥不清楚的，可以在评论区 @点点 问问～你们这周末打算带娃去哪？也来聊聊～",
     "",
     hashtags(TAGS(o.townZh)),
   ];
