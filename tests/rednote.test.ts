@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { codeOf, normCode } from "../src/lib/rednote-code.ts";
-import { alertSet, alertWhen, checkSetFile, offPlatform, codesOf, fileSet, fitTitle, lines, POST_CODE, sheetSvg, weeklySet, weeklyTitle } from "../src/lib/rednote.ts";
+import { alertSet, alertWhen, checkSetFile, dropGermanNote, offPlatform, organiserOf, codesOf, fileSet, fitTitle, lines, POST_CODE, sheetSvg, weeklySet, weeklyTitle } from "../src/lib/rednote.ts";
 import { checkPosts, postJson, readPosts } from "../scripts/posts.mts";
 import type { Edition } from "../src/lib/weekend.ts";
 
@@ -226,4 +226,28 @@ test("the Chinese font has every character the alert cards always show", () => {
     .map((type) => alertSet({ id: "x", city: "Köln", day: "2026-11-02", kind: "police_notice", type, expected: 15000, where: "-", route: "-", lines: ["1"], line: { zh: "" } }, "科隆"));
   const missing = [...new Set([...(JSON.stringify(s.sheets) + JSON.stringify(fixed.sheets) + JSON.stringify(typed.map((x) => x.sheets)))].filter((c) => c.charCodeAt(0) >= 0x2e80 && !have.has(c)))];
   assert.deepEqual(missing, []);
+});
+
+test("event cards name the organiser and where tickets come from, so parents can look it up (L, 2026-12-09)", () => {
+  assert.equal(organiserOf("Berliner Philharmoniker Kinder und Familie", "Philharmonie Berlin, Herbert-von-Karajan-Straße 1"), "Berliner Philharmoniker");
+  assert.equal(organiserOf("Münchner Stadtbibliothek: Veranstaltungen für Kinder", "Stadtbibliothek Neuhausen"), "Münchner Stadtbibliothek");
+  assert.equal(organiserOf("Stiftung Planetarium Berlin Termine", "Zeiss-Großplanetarium"), "Stiftung Planetarium Berlin");
+  assert.equal(organiserOf("Veranstaltungen der Bundesstadt Bonn", "Brückenforum Bonn"), "", "a city calendar runs nothing");
+  assert.equal(organiserOf("koeln.de Veranstaltungen", "x"), "", "a listing site is never named");
+  assert.equal(organiserOf("Oper Frankfurt für Kinder und Familien", "Oper Frankfurt"), "", "the venue again says nothing new");
+  const s = weeklySet(edition, { townZh: "科隆", kindName, sourceOf: () => "Berliner Philharmoniker Kinder und Familie" });
+  assert.ok(s.sheets[1].lines!.includes("主办：Berliner Philharmoniker"));
+  assert.match(s.caption, /主办 Berliner Philharmoniker/);
+  assert.deepEqual(offPlatform(s), []);
+  const paid = weeklySet({ ...edition, picks: [{ ...edition.picks[0], free: false }] }, { townZh: "科隆", kindName });
+  assert.ok(paid.sheets[1].lines!.some((l) => l.includes("门票找主办方或现场买")));
+});
+
+test("how much German it needs is a small chip, not a sentence (L, 2026-12-09)", () => {
+  assert.equal(dropGermanNote("经典亲子音乐会，周六周日15点举行，几乎不需要德语。"), "经典亲子音乐会，周六周日15点举行。");
+  assert.equal(dropGermanNote("全家一起捏制陶土作品，无需德语基础，是很棒的周六下午活动。"), "全家一起捏制陶土作品，是很棒的周六下午活动。");
+  assert.equal(dropGermanNote("周五16–17点，免费室内阅读活动，主要使用德语。"), "周五16–17点，免费室内阅读活动。");
+  const s = weeklySet({ ...edition, picks: [{ ...edition.picks[0], language: "none" }] }, { townZh: "科隆", kindName });
+  assert.equal(s.sheets[1].lang, "none");
+  assert.match(sheetSvg(s.sheets[1], "2/3"), /stroke-linecap="round" stroke-linejoin="round"\/>/, "the tick is drawn");
 });

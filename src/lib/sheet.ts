@@ -29,7 +29,12 @@ export interface Sheet {
   rows?: { when: string; name: string }[];
   /** The name next to the logo, which is drawn only with one (Rednote cards have neither). */
   brand?: string;
+  /** How much German it needs, as a small speech chip after the tag: DE, EN, or a tick for none (L, 2026-12-09). */
+  lang?: "none" | "en" | "de";
 }
+
+/** The language chip's width, so a tag can leave room for it. */
+export const LANG_CHIP = 132;
 
 // ---------- drawing ----------
 
@@ -117,10 +122,20 @@ export function sheetSvg(s: Sheet, page?: string, size: { w: number; h: number }
   const out: string[] = [];
   let y = 150;
   if (page) out.push(text(w - x, 118, page, 30, c.soft, 700, ` text-anchor="end"`));
-  if (s.tag) {
-    const size = 38, tw = textEm(s.tag) * size * 1.08 + 60;
-    out.push(`<rect x="${x}" y="${y}" width="${Math.min(tw, width)}" height="74" rx="10" fill="${c.tagBg}"/>`);
-    out.push(text(x + 26, y + 50, s.tag, size, c.tagInk, 700));
+  if (s.tag || s.lang) {
+    const size = 38, tw = s.tag ? Math.min(textEm(s.tag) * size * 1.08 + 60, width - (s.lang ? LANG_CHIP + 16 : 0)) : 0;
+    if (s.tag) {
+      out.push(`<rect x="${x}" y="${y}" width="${tw}" height="74" rx="10" fill="${c.tagBg}"/>`);
+      out.push(text(x + 26, y + 50, s.tag, size, c.tagInk, 700));
+    }
+    if (s.lang) {
+      // A speech bubble outline with DE / EN in it, or a tick when no German is needed.
+      const cx = x + (tw ? tw + 16 : 0);
+      out.push(`<rect x="${cx}" y="${y}" width="${LANG_CHIP}" height="74" rx="10" fill="none" stroke="${c.tagBg}" stroke-width="4"/>`);
+      out.push(`<g transform="translate(${cx + 14} ${y + 13}) scale(2)" fill="none" stroke="${c.ink}" stroke-width="2.2" stroke-linejoin="round">${UI_ICON.speech}</g>`);
+      if (s.lang === "none") out.push(`<path d="M${cx + 76} ${y + 38} l12 12 l24 -26" fill="none" stroke="${c.ink}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`);
+      else out.push(`<text x="${cx + 96}" y="${y + 50}" font-family="Barlow Semi Condensed" font-size="38" font-weight="700" fill="${c.ink}" text-anchor="middle">${s.lang === "en" ? "EN" : "DE"}</text>`);
+    }
     y += 74 + 70;
   } else y += 40;
 

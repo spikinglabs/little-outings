@@ -35,7 +35,7 @@ async function buildSets(): Promise<{ sets: BuiltSet[]; codes: Record<string, st
     const picks = kept.map(({ p }) => (p.label?.zh || !zhOf(p) ? p : { ...p, label: { de: p.title, ...p.label, zh: zhOf(p)! } }));
     const codes = kept.map((k) => k.code);
     const live = { ...ed, picks };
-    sets.push({ kind: "weekly", town: ed.town, weekend: ed.weekend, ...weeklySet(live, { townZh: townName(ed.town, "zh", region.towns), kindName: (k) => t(`kinds.${k}`) }) });
+    sets.push({ kind: "weekly", town: ed.town, weekend: ed.weekend, ...weeklySet(live, { townZh: townName(ed.town, "zh", region.towns), kindName: (k) => t(`kinds.${k}`), sourceOf: (p) => eventById.get(p.id)?.origin?.name }) });
     Object.assign(found, codesOf(live, codes));
   }
   // Confirmed city alerts (data/alerts.json) get a set of their own, listed first, ready as soon as the admin confirms one.
