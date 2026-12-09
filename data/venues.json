@@ -54,9 +54,6 @@
   },
   "read": 3
  },
- "https://couven-museum.de/event/couven-museum-trifft-caros-laedchen-winterliche-deko-tannenzapfen/": {
-  "venue": "Couven Museum"
- },
  "https://couven-museum.de/event/fernoestliche-motive-in-der-wohnkultur-des-18-und-19-jahrhunderts-6/": {
   "venue": null,
   "guess": {
@@ -144,6 +141,9 @@
    "why": "The text states that the meeting point for the tour is in the foyer of the Historisches Museum."
   },
   "read": 3
+ },
+ "https://historisches-museum-frankfurt.ticketfritz.de/Event/Kalender/11543?Typ=Vorlage": {
+  "venue": "HMF, Leopold-Sonnemann-Saal"
  },
  "https://historisches-museum-frankfurt.ticketfritz.de/Event/Kalender/12196?Typ=Vorlage": {
   "venue": null,
@@ -377,17 +377,15 @@
  "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst/2027-01-14/": {
   "venue": "SLM"
  },
- "https://suermondt-ludwig-museum.de/event/interkultureller-kunstworkshop-3-2-2/": {
-  "venue": "Suermondt Ludwig Museum"
- },
  "https://suermondt-ludwig-museum.de/event/kunst-croissants-und-konfituere-5-2-2/": {
   "venue": "Suermondt-Ludwig-Museum"
  },
- "https://suermondt-ludwig-museum.de/event/suermondt-museumsclub-12-2-2/2026-12-08/": {
+ "https://suermondt-ludwig-museum.de/event/kuratorinnenfuehrung-finderlohn/": {
   "venue": null,
   "guess": {
    "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event title, website domain, and mention of Café Wunderkammer all point to the Suermondt-Ludwig-Museum."
+   "street": "Wilhelmstraße 18, 52070 Aachen",
+   "why": "The event is a curator-led tour with museum admission, and the event page is on the Suermondt-Ludwig-Museum's own website."
   },
   "read": 3
  },
@@ -396,6 +394,15 @@
   "guess": {
    "venue": "Suermondt-Ludwig-Museum",
    "why": "The event title, website domain, and mention of Café Wunderkammer indicate it takes place at the Suermondt-Ludwig-Museum."
+  },
+  "read": 3
+ },
+ "https://suermondt-ludwig-museum.de/event/von-niedlich-bis-verrufen-tiere-in-der-kunst-2/": {
+  "venue": null,
+  "guess": {
+   "venue": "Suermondt-Ludwig-Museum",
+   "street": "Wilhelmstraße 18, 52070 Aachen",
+   "why": "The event is a guided tour on the Suermondt-Ludwig-Museum's own website, meeting at the museum ticket desk."
   },
   "read": 3
  },
@@ -442,10 +449,6 @@
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-the-swingcredibles-feat-joo-kraus": {
   "venue": "Aula, Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
- },
- "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/weihnachtsmarkt-fuer-nachhaltigkeit-1": {
-  "venue": "Mensa (Mittelgeschoss)",
-  "street": "Zülpicher Straße 70"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/34duerener-mundartfestival": {
   "venue": "Willy-Brandt-Park (Stadtpark)"
@@ -594,10 +597,6 @@
   "venue": "Stadtmuseum Düren",
   "street": "Arnoldsweilerstraße 38"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/filmvorfuehrung-ebenezer": {
-  "venue": "Das Lumen Filmtheater",
-  "street": "Fritz-Erler Straße 21"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/formfragen-papierkunst-aus-der-sammlung": {
   "venue": "Papiermuseum Düren",
   "street": "Wallstraße 2-8"
@@ -668,6 +667,13 @@
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/historischer-annamarkt": {
   "venue": "Innenstadt Düren"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/jeck-im-multi": {
+  "venue": "Evangel. Jugendzentrum MultiKulti",
+  "street": "Rudolf-Schock-Platz"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/kinderkulturfest": {
+  "venue": "Willy-Brandt-Park (Stadtpark)"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/kindersitzung-der-kg-juezzenije-plueme-1954-e-v": {
   "venue": "Festzelt in Düren-Gürzenich",
