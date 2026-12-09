@@ -56,7 +56,7 @@ export function shareCard(lang: string, c: CardInput, t: T): Sheet {
 export function rednoteText(title: string, lines: (string | undefined | false)[], town: string, _code?: string): string {
   return [
     title, ...lines.filter(Boolean), "",
-    "信息以主办方为准，出发前请再确认～",
+    "信息以主办方为准，出发前请再确认。",
     "",
     hashtags(["德国带娃", `${town}带娃`, "遛娃", "德国生活", "德国妈妈", "德国爸爸"]),
   ].join("\n");

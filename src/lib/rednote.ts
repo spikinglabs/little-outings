@@ -16,7 +16,7 @@
 // admin's bucket on every push there, and the admin's Posts panel opens each by its code. No deploy or merge.
 //
 // Cards are 1080×1440 (3:4, what Rednote shows uncropped), drawn by src/lib/sheet.ts. Plain TypeScript, so tests run it in Node.
-import { pageLines, TONES, XHS, type Sheet } from "./sheet.ts";
+import { LANG_CHIP, pageLines, TONES, XHS, type Sheet } from "./sheet.ts";
 import { textEm } from "./og.ts";
 import { codeOf } from "./rednote-code.ts";
 import { addDays, clockText, textIn, townSlug, weatherLine, whenShort, WEEKEND_TOWNS, type Edition, type Pick } from "./weekend.ts";
@@ -77,45 +77,84 @@ function pickDays(p: Pick, weekday = true): string {
   return d.length === 2 ? `${d[0]}、${tail(d[0], d[1])}` : `${d[0]}–${tail(d[0], d.at(-1)!)}`;
 }
 
-const tagFits = (tag: string) => textEm(tag) * 38 * 1.08 + 60 <= XHS.w - 2 * 96;
+const tagFits = (tag: string, chip = false) => textEm(tag) * 38 * 1.08 + 60 <= XHS.w - 2 * 96 - (chip ? LANG_CHIP + 16 : 0);
+
+/** The language chip for a pick: "none" (tick), "en" or "de"; nothing when unknown. */
+const langOf = (p: Pick): Sheet["lang"] => (p.language === "none" || p.language === "en" || p.language === "de" ? p.language : undefined);
+
+/** The why line without its German-language clause ("无需德语", "主要使用德语"): the chip says that now (L, 2026-12-09). */
+export function dropGermanNote(s: string): string {
+  return s
+    .replace(/[，,；;]?\s*[^，,。；;！!]*德语[^，,。；;！!]*/g, "")
+    .replace(/^[，,；;。！!\s]+/, "")
+    .replace(/[，,；;\s]+([。！!]|$)/g, "$1")
+    .trim();
+}
+
+/**
+ * Who runs it, from the listing it came from: "Berliner Philharmoniker Kinder und Familie" → "Berliner Philharmoniker".
+ * City calendars and listing sites run nothing, and a name that is the venue again says nothing new: both give "".
+ */
+export function organiserOf(source: string | undefined, venue = ""): string {
+  if (!source || /\.de\b|Veranstaltungskalender der|Veranstaltungen der|^Visit\b|Navigator|^Stadt\b|farm events|^Museen\b|^cityklub$/i.test(source)) return "";
+  let s = source.split(":")[0].replace(/\s*\([^)]*\)\s*$/, "").split(",")[0].trim();
+  const TAIL = /\s+(Termine( und Veranstaltungen| für [^ ]+( und [^ ]+)?)?|Spielplan|Kalender|Veranstaltungskalender|Veranstaltungen( für .*)?|Programm|Kinderprogramm|Kindervorstellungen|Kindertheater|Kinderkino|(für )?Kinder und Familien?|Familientheater)$/i;
+  for (let prev = ""; prev !== s; ) { prev = s; s = s.replace(TAIL, "").trim(); }
+  if (!s || OFF_PLATFORM.test(s)) return "";
+  const v = venue.toLowerCase(), o = s.toLowerCase(), place = v.split(",")[0].trim();
+  return v.includes(o) || (place.length >= 5 && o.includes(place)) ? "" : s;
+}
+
+/** Where tickets come from, in a few words: parents asked where to buy them, and a link can't go on Rednote. */
+function ticketOf(p: Pick): string {
+  // L, 2026-12-09: remind people to search the organiser and confirm first.
+  if (p.free) return p.book ? "免费，要报名，先搜主办方确认" : "";
+  return p.book ? "要报名，先搜主办方确认" : "门票先搜主办方确认";
+}
 
 function pickTag(p: Pick, kindName: (k: string) => string): string {
   if (p.type === "place") return ["随时可去", p.kind ? kindName(p.kind) : "", p.free ? "免费" : ""].filter(Boolean).join(" · ");
   const tag = (weekday: boolean) =>
     [[pickDays(p, weekday), clockText(p.time)].filter(Boolean).join(" "), p.free ? "免费" : "", p.book ? "需预约" : ""].filter(Boolean).join(" · ");
   // The tag is one line on the card (src/lib/sheet.ts); a long one drops the weekday, never the date.
-  return tagFits(tag(true)) ? tag(true) : tag(false);
+  const chip = !!langOf(p);
+  return tagFits(tag(true), chip) ? tag(true) : tag(false);
 }
 
-function pickSheet(p: Pick, kindName: (k: string) => string): Sheet {
+function pickSheet(p: Pick, kindName: (k: string) => string, organiser = ""): Sheet {
   const name = nameOf(p);
   const where = p.type === "place" ? p.district : venueOf(p);
+  // Who runs it and where tickets come from, so parents can look it up themselves (L, 2026-12-09).
+  const inout = p.indoor === true ? "室内，下雨不怕" : p.indoor === false ? "户外，看看天气" : "";
   return {
     tone: "paper",
     tag: pickTag(p, kindName),
+    lang: p.type === "event" ? langOf(p) : undefined,
     title: name,
     lines: [
       name !== p.title ? `德语原名：${p.title}` : "",
       where ? `地点：${where}` : "",
-      p.indoor === true ? "在室内，下雨也不怕" : p.indoor === false ? "在户外，记得看看天气" : "",
+      organiser ? `主办：${organiser}` : "",
+      [inout, p.type === "event" ? ticketOf(p) : ""].filter(Boolean).join(" · "),
     ].filter(Boolean),
-    note: textIn(p.why, "zh") || undefined,
-    foot: "以主办方为准，出发前再确认一下",
+    note: dropGermanNote(textIn(p.why, "zh")) || undefined,
+    foot: "以主办方为准，出发前先搜一下确认；有疑问评论区 @点点",
   };
 }
 
 /** One line per pick in the caption: "①【周六 10:00–15:00】MINTköln 科学日，Zentralbibliothek（免费）". */
-function pickLine(p: Pick, i: number, kindName: (k: string) => string): string {
+function pickLine(p: Pick, i: number, kindName: (k: string) => string, organiser = ""): string {
   const num = "①②③④⑤⑥⑦⑧⑨"[i] ?? `${i + 1}.`;
   const when = p.type === "place" ? "随时可去" : whenShort(p, "zh");
   const where = (p.type === "place" ? p.district : venueOf(p).split(",")[0])?.trim();
   const extra = [p.type === "place" && p.kind ? kindName(p.kind) : "", p.free ? "免费" : "", p.book ? "需预约" : ""].filter(Boolean).join("，");
-  return `${num}【${when}】${nameOf(p)}${where ? `，${where}` : ""}${extra ? `（${extra}）` : ""}`;
+  return `${num}【${when}】${nameOf(p)}${where ? `，${where}` : ""}${organiser ? `，主办 ${organiser}` : ""}${extra ? `（${extra}）` : ""}`;
 }
 
 /** A town's weekly set from its weekend edition: cover, one card per pick, a closing card that stays on Rednote. */
-export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string) => string }): XhsSet {
+export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string) => string; sourceOf?: (p: Pick) => string | undefined }): XhsSet {
   const sat = ed.weekend;
+  const org = (p: Pick) => (p.type === "event" ? organiserOf(o.sourceOf?.(p), venueOf(p)) : "");
   const events = ed.picks.filter((p) => p.type === "event").length;
   const places = ed.picks.length - events;
   const weather = weatherLine(ed.weather, "zh");
@@ -130,7 +169,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
       dayIso(addDays(sat, 1)),
       weather ? `天气：${weather}` : "",
       holiday,
-      `挑了${[events ? ` ${events} 个活动` : "", places ? ` ${places} 个好去处` : ""].filter(Boolean).join("，")}`,
+      [events ? `${events} 个活动` : "", places ? `${places} 个去处` : ""].filter(Boolean).join(" · "),
     ].filter(Boolean),
     foot: "每周一、五更新",
   };
@@ -138,20 +177,20 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
   const end: Sheet = {
     tone: "ink",
     title: "这周末\n就先挑这些啦",
-    lines: ["时间票价偶尔会变，出门前再确认下", "每周一、周五更新，有用就先收藏～"],
-    note: "你们这周末去哪？评论区聊聊～",
+    lines: ["时间票价偶尔会变，出门前再确认下", "每周一、周五更新，有用就先收藏"],
+    note: "你们这周末去哪？评论区聊聊",
   };
   const caption = [
-    `${o.townZh}这周末带娃去哪？帮大家挑了 ${ed.picks.length} 个👇`,
+    `${o.townZh}这周末适合带娃的活动和去处：`,
     [weekendIso(sat), weather ? `天气：${weather}` : ""].filter(Boolean).join(" · "),
     holiday,
     "",
-    ...ed.picks.map((p, i) => pickLine(p, i, o.kindName)),
+    ...ed.picks.map((p, i) => pickLine(p, i, o.kindName, org(p))),
     "",
-    "时间地点以主办方为准，出发前记得再确认一下～",
-    "每周一、周五都会更新，有用的话先收藏～",
+    "出发前先搜一下主办方名字，确认时间、门票和报名，名字都写在图里了。",
+    "每周一、周五都会更新，有用的话先收藏。",
     "",
-    "你们这周末打算带娃去哪？评论区聊聊～",
+    "有啥不清楚的，可以在评论区 @点点 问问。你们这周末打算带娃去哪？也来聊聊～",
     "",
     hashtags(TAGS(o.townZh)),
   ];
@@ -159,7 +198,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     id: `${ed.slug}-${sat}`,
     title: weeklyTitle(o.townZh, sat),
     caption: caption.filter((l, i) => l !== "" || caption[i - 1] !== "").join("\n").replace(/\n{3,}/g, "\n\n"),
-    sheets: [cover, ...ed.picks.map((p) => pickSheet(p, o.kindName)), end],
+    sheets: [cover, ...ed.picks.map((p) => pickSheet(p, o.kindName, org(p))), end],
   };
 }
 
@@ -178,7 +217,7 @@ export const codesOf = (ed: Edition, codes = ed.picks.map((_, i) => codeOf(ed.sl
  * 推广其他平台 (L's two weekend notes, 2026-12-08, twice). Pictures name no site or data source either (小鹿出游,
  * OpenStreetMap). Only the caption's hashtag #小鹿出游 stays, so people can find the account by it (L, 2026-12-08).
  */
-export const OFF_PLATFORM = /小鹿出游|小出游|openstreetmap|\bOSM\b|https?:|www\.|\b[\w-]+\.(de|com|org|net|eu|info|land)\b|allo\s*outings|浏览器|网站|官网|网页|网址|链接|搜索框|输入编号|编号|二维码|扫码|小程序|公众号|微信|抖音|淘宝|私信我|主页链接|可以搜|搜索后|搜一下/i;
+export const OFF_PLATFORM = /小鹿出游|小出游|openstreetmap|\bOSM\b|https?:|www\.|\b[\w-]+\.(de|com|org|net|eu|info|land)\b|allo\s*outings|浏览器|网站|官网|网页|网址|链接|搜索框|输入编号|编号|二维码|扫码|小程序|公众号|微信|抖音|淘宝|私信我|主页链接|可以搜|搜索后/i;
 
 /** Every off-platform phrase in a set's title, caption and cards (search boxes and codes included). */
 export function offPlatform(s: { title?: string; caption: string; sheets?: Sheet[]; cards?: Sheet[] }): string[] {
