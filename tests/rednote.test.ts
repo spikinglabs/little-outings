@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { codeOf, normCode } from "../src/lib/rednote-code.ts";
-import { alertSet, alertWhen, checkSetFile, dropGermanNote, offPlatform, organiserOf, codesOf, fileSet, fitTitle, lines, POST_CODE, sheetSvg, weeklySet, weeklyTitle } from "../src/lib/rednote.ts";
+import { alertSet, alertWhen, checkSetFile, dropGermanNote, offPlatform, organiserOf, rednoteAccountOf, codesOf, fileSet, fitTitle, lines, POST_CODE, sheetSvg, weeklySet, weeklyTitle } from "../src/lib/rednote.ts";
 import { checkPosts, postJson, readPosts } from "../scripts/posts.mts";
 import type { Edition } from "../src/lib/weekend.ts";
 
@@ -250,4 +250,14 @@ test("how much German it needs is a small chip, not a sentence (L, 2026-12-09)",
   const s = weeklySet({ ...edition, picks: [{ ...edition.picks[0], language: "none" }] }, { townZh: "科隆", kindName });
   assert.equal(s.sheets[1].lang, "none");
   assert.match(sheetSvg(s.sheets[1], "2/3"), />无需德语</, "the chip says it in plain words");
+});
+
+test("an organiser with its own Rednote account is named, so readers can search it there (L, 2026-12-09)", () => {
+  assert.equal(rednoteAccountOf("V.A.M Kulturzentrum", ""), "V.A.M音乐艺术");
+  assert.equal(rednoteAccountOf("x", "Vamart Essen, Hachestraße 1"), "V.A.M音乐艺术");
+  assert.equal(rednoteAccountOf("Oper Köln", "Staatenhaus"), "");
+  const s = weeklySet({ ...edition, picks: [{ ...edition.picks[0], venue: "V.A.M Kulturzentrum, Essen" }] }, { townZh: "埃森", kindName });
+  assert.ok(s.sheets[1].lines!.includes("主办小红书：V.A.M音乐艺术"));
+  assert.match(s.caption, /主办小红书「V\.A\.M音乐艺术」/);
+  assert.deepEqual(offPlatform(s), []);
 });
