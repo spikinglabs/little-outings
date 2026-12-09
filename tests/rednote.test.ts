@@ -240,7 +240,7 @@ test("event cards name the organiser and where tickets come from, so parents can
   assert.match(s.caption, /主办 Berliner Philharmoniker/);
   assert.deepEqual(offPlatform(s), []);
   const paid = weeklySet({ ...edition, picks: [{ ...edition.picks[0], free: false }] }, { townZh: "科隆", kindName });
-  assert.ok(paid.sheets[1].lines!.some((l) => l.includes("门票找主办方或现场买")));
+  assert.ok(paid.sheets[1].lines!.some((l) => l.includes("门票先搜主办方确认")));
 });
 
 test("how much German it needs is a small chip, not a sentence (L, 2026-12-09)", () => {

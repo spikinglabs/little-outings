@@ -107,8 +107,9 @@ export function organiserOf(source: string | undefined, venue = ""): string {
 
 /** Where tickets come from, in a few words: parents asked where to buy them, and a link can't go on Rednote. */
 function ticketOf(p: Pick): string {
-  if (p.free) return p.book ? "免费，需提前报名" : "";
-  return p.book ? "要提前找主办方报名买票" : "门票找主办方或现场买";
+  // L, 2026-12-09: remind people to search the organiser and confirm first.
+  if (p.free) return p.book ? "免费，要报名，先搜主办方确认" : "";
+  return p.book ? "要报名，先搜主办方确认" : "门票先搜主办方确认";
 }
 
 function pickTag(p: Pick, kindName: (k: string) => string): string {
@@ -137,7 +138,7 @@ function pickSheet(p: Pick, kindName: (k: string) => string, organiser = ""): Sh
       [inout, p.type === "event" ? ticketOf(p) : ""].filter(Boolean).join(" · "),
     ].filter(Boolean),
     note: dropGermanNote(textIn(p.why, "zh")) || undefined,
-    foot: "以主办方为准，出发前再确认一下",
+    foot: "以主办方为准，出发前先搜一下确认",
   };
 }
 
@@ -186,7 +187,7 @@ export function weeklySet(ed: Edition, o: { townZh: string; kindName: (k: string
     "",
     ...ed.picks.map((p, i) => pickLine(p, i, o.kindName, org(p))),
     "",
-    "时间地点以主办方为准，门票和报名也找主办方，名字都写在图里了～",
+    "出发前先搜一下主办方名字，确认时间、门票和报名，名字都写在图里了～",
     "每周一、周五都会更新，有用的话先收藏～",
     "",
     "你们这周末打算带娃去哪？评论区聊聊～",
@@ -216,7 +217,7 @@ export const codesOf = (ed: Edition, codes = ed.picks.map((_, i) => codeOf(ed.sl
  * 推广其他平台 (L's two weekend notes, 2026-12-08, twice). Pictures name no site or data source either (小鹿出游,
  * OpenStreetMap). Only the caption's hashtag #小鹿出游 stays, so people can find the account by it (L, 2026-12-08).
  */
-export const OFF_PLATFORM = /小鹿出游|小出游|openstreetmap|\bOSM\b|https?:|www\.|\b[\w-]+\.(de|com|org|net|eu|info|land)\b|allo\s*outings|浏览器|网站|官网|网页|网址|链接|搜索框|输入编号|编号|二维码|扫码|小程序|公众号|微信|抖音|淘宝|私信我|主页链接|可以搜|搜索后|搜一下/i;
+export const OFF_PLATFORM = /小鹿出游|小出游|openstreetmap|\bOSM\b|https?:|www\.|\b[\w-]+\.(de|com|org|net|eu|info|land)\b|allo\s*outings|浏览器|网站|官网|网页|网址|链接|搜索框|输入编号|编号|二维码|扫码|小程序|公众号|微信|抖音|淘宝|私信我|主页链接|可以搜|搜索后/i;
 
 /** Every off-platform phrase in a set's title, caption and cards (search boxes and codes included). */
 export function offPlatform(s: { title?: string; caption: string; sheets?: Sheet[]; cards?: Sheet[] }): string[] {
