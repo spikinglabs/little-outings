@@ -5,20 +5,6 @@
   "week": 50,
   "published_at": "2026-12-07T10:41:29.173Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-12",
-      "code": 2,
-      "max": 0.2,
-      "rain": 4
-    },
-    {
-      "day": "2026-12-13",
-      "code": 71,
-      "max": 0.3,
-      "rain": 21
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-83d3059e89a7fe452d30",
@@ -167,6 +153,21 @@
         "en": "Discover animals in Stellingen; open until 7 pm in July and August.",
         "zh": "在Stellingen区的Tierpark Hagenbeck看动物，7月和8月开放至19:00。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-11T17:13:52.454Z",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 2,
+      "max": 0.2,
+      "rain": 4
+    },
+    {
+      "day": "2026-12-13",
+      "code": 71,
+      "max": 0.3,
+      "rain": 21
     }
   ]
 }

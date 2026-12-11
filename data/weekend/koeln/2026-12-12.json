@@ -5,20 +5,6 @@
   "week": 50,
   "published_at": "2026-12-07T10:41:15.263Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-12",
-      "code": 51,
-      "max": 5.5,
-      "rain": 24
-    },
-    {
-      "day": "2026-12-13",
-      "code": 53,
-      "max": 6.7,
-      "rain": 46
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-065a20626f47fd239f64",
@@ -171,6 +157,21 @@
         "en": "Open March–October 9 am–6 pm, November–February 9 am–5 pm.",
         "zh": "开放时间：3–10月9–18点，11月–次年2月9–17点。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-11T17:13:46.156Z",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 51,
+      "max": 5.5,
+      "rain": 24
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 6.7,
+      "rain": 46
     }
   ]
 }

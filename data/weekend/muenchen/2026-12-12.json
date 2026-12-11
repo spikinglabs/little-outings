@@ -5,20 +5,6 @@
   "week": 50,
   "published_at": "2026-12-07T10:41:15.330Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-12",
-      "code": 3,
-      "max": 1.8,
-      "rain": 48
-    },
-    {
-      "day": "2026-12-13",
-      "code": 71,
-      "max": 1.2,
-      "rain": 37
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-c195c7efbdfc59186fad",
@@ -163,6 +149,43 @@
         "en": "Free and open daily 8:00–20:00, including public holidays, ideal for a spontaneous outing.",
         "zh": "免费开放，每天8:00–20:00，法定节假日也开放，适合临时外出游玩。"
       }
+    },
+    {
+      "id": "ck-evt-7ce66dafa30f364323a6",
+      "type": "event",
+      "title": "Weltkinder",
+      "venue": "Stadtbibliothek Maxvorstadt",
+      "days": [
+        "2026-12-11"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Weltkinder – Stadtbibliothek Maxvorstadt",
+        "en": "Weltkinder – Stadtbibliothek Maxvorstadt",
+        "zh": "Weltkinder – Stadtbibliothek Maxvorstadt"
+      },
+      "why": {
+        "de": "Freitag, 16 Uhr, drinnen in der Stadtbibliothek Maxvorstadt – perfekt bei Regenwetter.",
+        "en": "Friday at 16:00, indoors at Stadtbibliothek Maxvorstadt – a cosy option on a rainy day.",
+        "zh": "周五16:00，在Stadtbibliothek Maxvorstadt室内举行，雨天也很合适。"
+      }
+    }
+  ],
+  "refreshed_at": "2026-12-11T17:13:52.307Z",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 3,
+      "max": 1.8,
+      "rain": 48
+    },
+    {
+      "day": "2026-12-13",
+      "code": 71,
+      "max": 1.2,
+      "rain": 37
     }
   ]
 }

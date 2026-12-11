@@ -5,20 +5,6 @@
   "week": 50,
   "published_at": "2026-12-07T10:41:41.607Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-12",
-      "code": 85,
-      "max": 4.8,
-      "rain": 35
-    },
-    {
-      "day": "2026-12-13",
-      "code": 53,
-      "max": 6.1,
-      "rain": 50
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-83a44cce97906c0532f6",
@@ -164,6 +150,21 @@
         "en": "Indoor pool open Saturday 9–16 and Sunday 8–13:30, a great rain-proof swim day for the family.",
         "zh": "室内游泳池，周六9–16点、周日8–13:30开放，不怕天气，适合全家一起游泳。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-11T17:13:52.514Z",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 85,
+      "max": 4.8,
+      "rain": 35
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 6.1,
+      "rain": 50
     }
   ],
   "still": [

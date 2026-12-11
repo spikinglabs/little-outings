@@ -5,20 +5,6 @@
   "week": 50,
   "published_at": "2026-12-07T10:41:15.296Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-12",
-      "code": 51,
-      "max": 5.3,
-      "rain": 22
-    },
-    {
-      "day": "2026-12-13",
-      "code": 53,
-      "max": 7,
-      "rain": 45
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-20b03f6cd5a81f06055e",
@@ -170,6 +156,21 @@
         "en": "An indoor pool in Unterbilk, open 8:00–16:00 on weekends, so it's great for a rainy day!",
         "zh": "Unterbilk 的室内游泳池，周末 8:00–16:00 开放，下雨天也能尽情玩水！"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-11T17:13:46.270Z",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 51,
+      "max": 5.3,
+      "rain": 22
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 7,
+      "rain": 45
     }
   ],
   "still": [

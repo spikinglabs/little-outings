@@ -5,20 +5,6 @@
   "week": 50,
   "published_at": "2026-12-07T10:41:15.347Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-12",
-      "code": 61,
-      "max": 4.8,
-      "rain": 17
-    },
-    {
-      "day": "2026-12-13",
-      "code": 61,
-      "max": 4.6,
-      "rain": 30
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-a240c0adb24b71a55dc1",
@@ -166,6 +152,21 @@
         "en": "Indoor pool in Sachsenhausen, open Saturday and Sunday until 8 pm, great for a splash.",
         "zh": "位于Sachsenhausen的室内游泳池，周六、周日营业至20点，很适合全家周末戏水。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-11T17:13:52.379Z",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 61,
+      "max": 4.8,
+      "rain": 17
+    },
+    {
+      "day": "2026-12-13",
+      "code": 61,
+      "max": 4.6,
+      "rain": 30
     }
   ]
 }

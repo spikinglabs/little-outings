@@ -5,20 +5,6 @@
   "week": 50,
   "published_at": "2026-12-07T10:41:41.591Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-12",
-      "code": 51,
-      "max": 4.7,
-      "rain": 24
-    },
-    {
-      "day": "2026-12-13",
-      "code": 53,
-      "max": 6.3,
-      "rain": 47
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-8359ed32c337d8bf702d",
@@ -143,6 +129,21 @@
         "en": "Sunday, 3 to 4 p.m., at the Domschatz: Christmas and food 500 years ago.",
         "zh": "周日 15 至 16 点，在 Domschatz Essen 宝物馆，了解 500 年前的圣诞与饮食。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-11T17:13:52.488Z",
+  "weather": [
+    {
+      "day": "2026-12-12",
+      "code": 51,
+      "max": 4.7,
+      "rain": 24
+    },
+    {
+      "day": "2026-12-13",
+      "code": 53,
+      "max": 6.3,
+      "rain": 47
     }
   ]
 }

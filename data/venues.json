@@ -78,14 +78,6 @@
   },
   "read": 3
  },
- "https://couven-museum.de/event/fernoestliche-motive-in-der-wohnkultur-des-18-und-19-jahrhunderts-6/": {
-  "venue": null,
-  "guess": {
-   "venue": "Couven-Museum",
-   "why": "The event is hosted on the Couven-Museum website and is a guided tour of its permanent exhibition."
-  },
-  "read": 3
- },
  "https://couven-museum.de/event/zwischen-oeffentlichkeit-und-privatheit-portraits-im-couven-museum/": {
   "venue": "Couven-Museum"
  },
@@ -459,10 +451,6 @@
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/arirang-echo-koeln-2026-winteredition-korea-und-tuerkiye-im-dialog-der-kulturen": {
   "venue": "Aula 2 und im Foyer Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
- },
- "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/koelnalumni-eisstockschiessen": {
-  "venue": "Eisstockbahn Heinzels Wintermärchen",
-  "street": "Heumarkt"
  },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-hear-the-merry-bells-musik-zu-advent-und-weihnachten": {
   "venue": "Basilika St. Aposteln",
