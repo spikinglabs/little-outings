@@ -452,6 +452,10 @@
   "venue": "Aula 2 und im Foyer Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
  },
+ "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-echoes-of-nature": {
+  "venue": "Aula, Hauptgebäude",
+  "street": "Albertus-Magnus-Platz"
+ },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-hear-the-merry-bells-musik-zu-advent-und-weihnachten": {
   "venue": "Basilika St. Aposteln",
   "street": "Neumarkt 30"
@@ -777,6 +781,10 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/weihnachtliches-konzert-der-musikschule-dueren-in-der-marienkirche-16-12-2026": {
   "venue": "Kath. Kirche St. Marien",
   "street": "Franziskanerstraße"
+ },
+ "https://www.juedischesmuseum.de/besuch/detail/die-nazis-der-rabbi-und-die-kamera-fuehrung-dokumentarfilm-und-gespraech-2-1": {
+  "venue": "DFF – Deutsches Filminstitut & Filmmuseum",
+  "street": "Schaumainkai 41"
  },
  "https://www.koeln.de/event/konzert-des-jugendsinfonieorchesters-der-rheinischen-musikschule-koeln/": {
   "venue": "Hochschule für Musik und Tanz Köln",
