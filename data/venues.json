@@ -61,22 +61,8 @@
   "venue": "Centre Charlemagne",
   "street": "Katschhof"
  },
- "https://centre-charlemagne.eu/termin/schatzkisten-werkstatt-rahmenprogramm-weihnachtsmarkt-2/": {
-  "venue": "Centre Charlemagne"
- },
- "https://centre-charlemagne.eu/termin/von-aquae-granni-bis-roma-secunda-6/": {
-  "venue": "Centre Charlemagne"
- },
  "https://centre-charlemagne.eu/termin/von-aquae-granni-bis-roma-secunda-7/": {
   "venue": "Centre Charlemagne"
- },
- "https://couven-museum.de/event/alles-couven-oder-was-19/": {
-  "venue": null,
-  "guess": {
-   "venue": "Couven-Museum",
-   "why": "The event is a guided tour through the permanent exhibition hosted on the Couven-Museum website."
-  },
-  "read": 3
  },
  "https://couven-museum.de/event/zwischen-oeffentlichkeit-und-privatheit-portraits-im-couven-museum/": {
   "venue": "Couven-Museum"
@@ -764,15 +750,8 @@
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/spaziergang-der-sinne-erdung-durch-umwelt-und-natur": {
-  "venue": "Schloss Burgau"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/tierheimfuehrung-fuer-kinder-im-tierheim-dueren": {
   "venue": "Tierheim Düren"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/udo-unsterblich-12-12-2026": {
-  "venue": "Theater Düren im Haus der Stadt",
-  "street": "Stefan-Schwer-Straße 4-6"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/vintage-wonderland": {
   "venue": "Theater Düren im Haus der Stadt",
@@ -804,6 +783,14 @@
  },
  "https://www.mfk-frankfurt.de/mc-events/vorfuehrung-der-historischen-briefsortieranlage/?mc_id=4328": {
   "venue": "Museum für Kommunikation Frankfurt"
+ },
+ "https://www.schauburg.net/de/programm/monster-lab": {
+  "venue": "Schauburg Labor in Ramersdorf",
+  "street": "Rosenheimer Straße 192"
+ },
+ "https://www.schauburg.net/de/programm/rache-der-boesewichte": {
+  "venue": "Schauburg Labor in Ramersdorf",
+  "street": "Rosenheimer Straße 192"
  },
  "https://www.visitduesseldorf.de/redirect/event/01a157f4-5e8c-7323-8858-f322ffed3103/de": {
   "venue": "Gustav-Adolf-Kirche"
