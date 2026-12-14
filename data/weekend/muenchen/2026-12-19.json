@@ -1,0 +1,171 @@
+{
+  "town": "München",
+  "slug": "muenchen",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.733Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 3,
+      "max": 7.3,
+      "rain": 5
+    },
+    {
+      "day": "2026-12-20",
+      "code": 3,
+      "max": 7.7,
+      "rain": 44
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-a4c5e793c2ed7535fa63",
+      "type": "event",
+      "title": "Musikalisch-chemisches Weihnachtsmenü",
+      "venue": "Deutsches Museum, Museumsinsel 1",
+      "district": "Ludwigsvorstadt-Isarvorstadt",
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "13:00–13:30",
+      "indoor": true,
+      "tags": [
+        "music",
+        "tour",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Musikalisch-chemisches Weihnachtsmenü",
+        "en": "Musical chemistry Christmas menu",
+        "zh": "音乐化学圣诞菜单"
+      },
+      "why": {
+        "de": "Experimente und Musik im Deutschen Museum, kurz und wortarm, an beiden Tagen.",
+        "en": "Short, wordless experiments and music at the Deutsches Museum, on both days.",
+        "zh": "在 Deutsches Museum 里有简短、少文字的实验和音乐，周六周日都有。"
+      }
+    },
+    {
+      "id": "ck-evt-3279bc6fa98f606b5658",
+      "type": "event",
+      "title": "Teddys großes Weihnachtsabenteuer",
+      "venue": "Münchner Marionettentheater, Blumenstraße 32",
+      "district": "Altstadt-Lehel",
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Teddys großes Weihnachtsabenteuer",
+        "en": "Teddy's big Christmas adventure",
+        "zh": "泰迪的圣诞大冒险（木偶剧）"
+      },
+      "why": {
+        "de": "Marionettentheater für die Kleinsten, an beiden Tagen; wenig Sprache nötig.",
+        "en": "A marionette show that suits the youngest kids, on both days; little language needed.",
+        "zh": "Münchner Marionettentheater 的木偶剧，适合最小的孩子，周六周日都有，语言要求低。"
+      }
+    },
+    {
+      "id": "ck-evt-f93aae538062f57d2348",
+      "type": "event",
+      "title": "Workshop 'Kistenwerkstatt' in der Seidlvilla",
+      "venue": "KJW Seidlvilla @ 1B Nikolaiplatz, München, Bayern, 80802, Deutschland",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "14:00–18:00",
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kistenwerkstatt in der Seidlvilla",
+        "en": "Crate workshop at Seidlvilla",
+        "zh": "Seidlvilla 的木箱手作工坊"
+      },
+      "why": {
+        "de": "Basteln und Bauen mit Kisten am Samstagnachmittag, ganz ohne Deutschkenntnisse.",
+        "en": "A hands-on Saturday afternoon of building with crates, no German needed.",
+        "zh": "周六下午动手用木箱搭建和制作，无需德语基础。"
+      }
+    },
+    {
+      "id": "ck-evt-92a4aa3b03a56365060d",
+      "type": "event",
+      "title": "Kekswerkstatt",
+      "venue": "Schauburg Labor in Ramersdorf – Rosenheimer Straße 192",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "12:00",
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kekswerkstatt in der Schauburg",
+        "en": "Cookie workshop at Schauburg Labor",
+        "zh": "Schauburg Labor 的饼干工坊"
+      },
+      "why": {
+        "de": "Plätzchen backen und verzieren am Sonntagmittag, mit Mitmachen statt Zuhören.",
+        "en": "Bake and decorate cookies on Sunday midday, all hands-on and easy to follow.",
+        "zh": "周日中午烤制并装饰饼干，全程动手，容易跟上。"
+      }
+    },
+    {
+      "id": "ck-evt-7093ff82b434c64268f7",
+      "type": "event",
+      "title": "Kinderballett Nussknacker",
+      "venue": "Alte Kongresshalle",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "14:00–16:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Kinderballett Nussknacker",
+        "en": "Children's ballet: The Nutcracker",
+        "zh": "儿童芭蕾《胡桃夹子》"
+      },
+      "why": {
+        "de": "Ein Nussknacker-Ballett für Kinder am Sonntagnachmittag, ohne Worte.",
+        "en": "A children's Nutcracker ballet on Sunday afternoon, performed without words.",
+        "zh": "周日下午的儿童版《胡桃夹子》芭蕾，几乎没有台词。"
+      }
+    },
+    {
+      "id": "osm-way-775421089",
+      "type": "place",
+      "title": "Spielhaus Sophienstraße",
+      "kind": "playground",
+      "free": true,
+      "district": "Maxvorstadt",
+      "venue": "Sophienstraße",
+      "days": [],
+      "label": {
+        "de": "Spielhaus Sophienstraße",
+        "en": "Spielhaus Sophienstraße",
+        "zh": "Spielhaus Sophienstraße 游乐场"
+      },
+      "why": {
+        "de": "Kostenlos spielen in der Maxvorstadt, ideal für einen entspannten Familiennachmittag.",
+        "en": "Free play in Maxvorstadt, a relaxed afternoon for the whole family this weekend.",
+        "zh": "Maxvorstadt 免费游玩，适合全家周末轻松度过一个下午。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "town": "Essen",
+  "slug": "essen",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.822Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 51,
+      "max": 8.4,
+      "rain": 61
+    },
+    {
+      "day": "2026-12-20",
+      "code": 51,
+      "max": 10.2,
+      "rain": 40
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-a2f10c45c03860cd966c",
+      "type": "event",
+      "title": "Kindertheater Träumewelt gastiert in Essen mit fantasievollen Geschichten",
+      "venue": "Festplatz Borbeck, Frintroper Straße 100, Frintroper Straße 100",
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "16:00–17:00",
+      "indoor": true,
+      "tags": [
+        "reading",
+        "stage",
+        "animals"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Kindertheater Träumewelt",
+        "en": "Kindertheater Träumewelt (children's theater)",
+        "zh": "Kindertheater Träumewelt 儿童剧场"
+      },
+      "why": {
+        "de": "Fantasievolle Geschichten, Fr bis So 16–17 Uhr am Festplatz Borbeck.",
+        "en": "Imaginative stories, Fri–Sun 4–5 pm at Festplatz Borbeck, mostly in German.",
+        "zh": "周五至周日16–17点，在Festplatz Borbeck演出充满想象力的故事，主要为德语。"
+      }
+    },
+    {
+      "id": "ck-evt-0349801a9bcb4f7221ca",
+      "type": "event",
+      "title": "Erlebnisrundfahrt Essen",
+      "venue": "Essen Hbf - Haus der Technik, Hollestr. 1",
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "10:15–12:15",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Erlebnisrundfahrt Essen",
+        "en": "Erlebnisrundfahrt Essen (sightseeing tour)",
+        "zh": "Erlebnisrundfahrt Essen 城市观光游览"
+      },
+      "why": {
+        "de": "Sa und So 10:15–12:15 Uhr, vom Essen Hbf bis zum Haus der Technik.",
+        "en": "Sat and Sun 10:15–12:15, from Essen Hbf to Haus der Technik.",
+        "zh": "周六和周日10:15–12:15，从Essen Hbf出发，途经Haus der Technik。"
+      }
+    },
+    {
+      "id": "ck-evt-d85809486191bed34e8f",
+      "type": "event",
+      "title": "ART ON THE SIDE – Offener Workshop für alle (ab 5 Jahren)",
+      "venue": "Museum Folkwang, Museumsplatz 1",
+      "district": "Südviertel",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "13:00–16:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "ART ON THE SIDE Offener Workshop",
+        "en": "ART ON THE SIDE open workshop",
+        "zh": "ART ON THE SIDE 开放式工作坊"
+      },
+      "why": {
+        "de": "Sa 13–16 Uhr im Museum Folkwang, offen für alle ab 5 Jahren.",
+        "en": "Sat 1–4 pm at Museum Folkwang, open to all kids from 5 years old, no German needed.",
+        "zh": "周六13–16点在Museum Folkwang举办，5岁以上皆可参加，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-c2cb6e8ac139f8a7f973",
+      "type": "event",
+      "title": "Weihnachtskonzert",
+      "venue": "V.A.M Kulturzentrum, Rellinghauser Straße 14",
+      "district": "Südviertel",
+      "days": [
+        "2026-12-19"
+      ],
+      "indoor": true,
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Weihnachtskonzert",
+        "en": "Weihnachtskonzert (Christmas concert)",
+        "zh": "Weihnachtskonzert 圣诞音乐会"
+      },
+      "why": {
+        "de": "Sa im V.A.M Kulturzentrum, kein Deutsch nötig.",
+        "en": "Saturday at V.A.M Kulturzentrum, no German needed.",
+        "zh": "周六在V.A.M Kulturzentrum举办，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-8b11c71850bd5be369ce",
+      "type": "event",
+      "title": "Mammut, Mensch und Feuerstein",
+      "venue": "Ruhr Museum, Gelsenkirchener Straße 181",
+      "district": "Stoppenberg",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Mammut, Mensch und Feuerstein",
+        "en": "Mammut, Mensch und Feuerstein (exhibition)",
+        "zh": "Mammut, Mensch und Feuerstein 展览（Ruhr Museum）"
+      },
+      "why": {
+        "de": "So um 14 Uhr im Ruhr Museum, eine spannende Reise in die Urzeit.",
+        "en": "Sunday at 2 pm at Ruhr Museum, an exciting trip back to prehistoric times.",
+        "zh": "周日14点在Ruhr Museum举行，带你回到史前时代，充满趣味。"
+      }
+    }
+  ]
+}

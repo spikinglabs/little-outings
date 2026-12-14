@@ -1,0 +1,197 @@
+{
+  "town": "Düsseldorf",
+  "slug": "duesseldorf",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.673Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 51,
+      "max": 8.9,
+      "rain": 61
+    },
+    {
+      "day": "2026-12-20",
+      "code": 51,
+      "max": 10.2,
+      "rain": 52
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-8931524f596920b6b0e0",
+      "type": "event",
+      "title": "Kasper und der Weihnachtsmann",
+      "venue": "Puppentheater Helmholtzstraße",
+      "days": [
+        "2026-12-18"
+      ],
+      "time": "16:00:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Kasper und der Weihnachtsmann",
+        "en": "Kasper and Father Christmas",
+        "zh": "Kasper und der Weihnachtsmann 木偶剧"
+      },
+      "why": {
+        "de": "Freitag im Puppentheater Helmholtzstraße: Kasper trifft den Weihnachtsmann, drinnen und meist auf Deutsch.",
+        "en": "Friday at the Puppentheater Helmholtzstraße: Kasper meets Father Christmas indoors, mostly in German.",
+        "zh": "周五在 Puppentheater Helmholtzstraße 木偶剧院，Kasper 与圣诞老人相遇，室内演出，主要为德语。"
+      }
+    },
+    {
+      "id": "ck-evt-e2336c8a26bab3176651",
+      "type": "event",
+      "title": "Tierische Überlebenskünstler – Alltag unter extremen Bedingungen",
+      "venue": "Aquazoo Löbbecke Museum, Kaiserswerther Straße 380",
+      "district": "Stockum",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "11 – 13.30 Uhr",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "animals",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Tierische Überlebenskünstler",
+        "en": "Animal Survival Artists",
+        "zh": "Tierische Überlebenskünstler 活动"
+      },
+      "why": {
+        "de": "Samstag um 11 Uhr im Aquazoo Löbbecke Museum: Wie Tiere unter extremen Bedingungen leben. Kein Deutsch nötig.",
+        "en": "Saturday at 11:00 at the Aquazoo Löbbecke Museum: how animals live under extreme conditions. No German needed.",
+        "zh": "周六 11 点在 Aquazoo Löbbecke Museum，了解动物如何在极端环境中生存。无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-ca5790821270f2c583d1",
+      "type": "event",
+      "title": "Weihnachts-Gospel-Konzert Sweet Chariot",
+      "venue": "Graf-Recke-Kirche (ev.)",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "18:00:00",
+      "indoor": true,
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Weihnachts-Gospel-Konzert Sweet Chariot",
+        "en": "Sweet Chariot Christmas Gospel Concert",
+        "zh": "Sweet Chariot 圣诞福音音乐会"
+      },
+      "why": {
+        "de": "Samstag in der Graf-Recke-Kirche: Weihnachtliche Gospelmusik, drinnen und ganz ohne Deutschkenntnisse.",
+        "en": "Saturday at the Graf-Recke-Kirche: festive gospel music indoors, no German needed.",
+        "zh": "周六在 Graf-Recke-Kirche（福音派教堂）举办圣诞福音音乐会，室内进行，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-639e40aa3a9dd8a38ca2",
+      "type": "event",
+      "title": "Vorlesezeit im Playground",
+      "venue": "K20 Grabbeplatz, Grabbeplatz 5",
+      "district": "Altstadt",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "14:00–15:00",
+      "indoor": true,
+      "tags": [
+        "reading"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Vorlesezeit im Playground",
+        "en": "Story Time in the Playground",
+        "zh": "Vorlesezeit im Playground 朗读时间"
+      },
+      "why": {
+        "de": "Sonntag 14–15 Uhr im K20 am Grabbeplatz in der Altstadt: Vorlesen für Kinder, drinnen und meist auf Deutsch.",
+        "en": "Sunday 14:00–15:00 at K20 Grabbeplatz in the Altstadt: reading aloud for children, indoors, mostly in German.",
+        "zh": "周日 14–15 点，在 Altstadt 的 K20 Grabbeplatz 为儿童朗读，室内进行，主要为德语。"
+      }
+    },
+    {
+      "id": "ck-evt-01ba065364b2ae90e72e",
+      "type": "event",
+      "title": "FAMILIENFÜHRUNG Kinder erleben das Schloss",
+      "venue": "Schloss Benrath, Benrather Schlossallee 100-108",
+      "district": "Benrath",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "15:30",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Kinder erleben das Schloss",
+        "en": "Kids Experience the Palace",
+        "zh": "Schloss Benrath 家庭导览"
+      },
+      "why": {
+        "de": "Sonntag 15:30 im Schloss Benrath: Familienführung speziell für Kinder, drinnen und meist auf Deutsch.",
+        "en": "Sunday 15:30 at Schloss Benrath: a family tour made for children, indoors, mostly in German.",
+        "zh": "周日 15:30 在 Schloss Benrath 举办儿童家庭导览，室内进行，主要为德语。"
+      }
+    },
+    {
+      "id": "osm-node-6284707943",
+      "type": "place",
+      "title": "Familienbad Niederheid",
+      "kind": "pool",
+      "hours": "Mo 06:00-08:00,11:45-14:00; Tu,Th 06:00-08:00,09:15-11:15,14:00-22:00; We,Fr 06:00-08:00,14:00-22:00; PH,Sa,Su 08:00-20:00",
+      "indoor": true,
+      "district": "Holthausen",
+      "venue": "Paul-Thomas-Straße 35",
+      "days": [],
+      "label": {
+        "de": "Familienbad Niederheid",
+        "en": "Familienbad Niederheid Pool",
+        "zh": "Familienbad Niederheid 游泳池"
+      },
+      "why": {
+        "de": "Samstag und Sonntag 8–20 Uhr: Schwimmen für die ganze Familie im Familienbad Niederheid in Holthausen, drinnen.",
+        "en": "Saturday and Sunday 8:00–20:00: family swimming at Familienbad Niederheid in Holthausen, indoors.",
+        "zh": "周六和周日 8–20 点，在 Holthausen 的 Familienbad Niederheid 室内游泳，适合全家。"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-0bc2f63b6dccb8d1ca23",
+      "title": "\"Seepferdchen\" Aufbaukurs I - Lehrschwimmen für Kinder ab 5 Jahre",
+      "venue": "Fritz-Henkel-Schule, Stettiner Str. 98",
+      "end": "2026-12-18"
+    },
+    {
+      "id": "ck-evt-9648c79c29cdc2a7ca0b",
+      "title": "\"Seepferdchen\" Aufbaukurs I - Lehrschwimmen für Kinder ab 6 Jahre",
+      "venue": "Janusz-Korczak-Schule, Wrangelstr. 40",
+      "end": "2026-12-18"
+    },
+    {
+      "id": "ck-evt-32fc23e18d3e42526048",
+      "title": "Entdecken, Bewegen & Kreativsein mit Eltern und Kinder ab 1-3 Jahren",
+      "venue": "Pempelfort, Collenbachstr. 10, efa-Stadtteiltreff, Collenbachstr. 10",
+      "end": "2026-12-18"
+    }
+  ]
+}

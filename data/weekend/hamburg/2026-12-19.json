@@ -1,0 +1,167 @@
+{
+  "town": "Hamburg",
+  "slug": "hamburg",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.793Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 61,
+      "max": 7.7,
+      "rain": 20
+    },
+    {
+      "day": "2026-12-20",
+      "code": 3,
+      "max": 8.4,
+      "rain": 18
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-dcf2d6afb401e2de4968",
+      "type": "event",
+      "title": "DUPLO®-Nachmittag",
+      "venue": "Bücherhalle Dehnhaide",
+      "days": [
+        "2026-12-18"
+      ],
+      "time": "14:00–18:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "DUPLO®-Nachmittag",
+        "en": "DUPLO® afternoon",
+        "zh": "DUPLO® 积木下午（Bücherhalle Dehnhaide）"
+      },
+      "why": {
+        "de": "Großzügige Bauzeit mit DUPLO® am Freitag, auch für die Kleinsten geeignet.",
+        "en": "A long Friday building session with DUPLO®, suitable for the youngest kids too.",
+        "zh": "周五可以长时间玩DUPLO®积木，最小的孩子也适合。"
+      }
+    },
+    {
+      "id": "ck-evt-aeea58eba962e25fc874",
+      "type": "event",
+      "title": "FleetKids-Freitag: Offene Weihnachtswerkstatt",
+      "venue": "Bücherhalle Neuallermöhe",
+      "days": [
+        "2026-12-18"
+      ],
+      "time": "15:00–16:30",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Offene Weihnachtswerkstatt",
+        "en": "Open Christmas workshop",
+        "zh": "开放式圣诞工坊（Bücherhalle Neuallermöhe）"
+      },
+      "why": {
+        "de": "Basteln ohne Vorkenntnisse, am Freitagnachmittag, und kaum Deutsch nötig.",
+        "en": "Drop-in crafting on Friday afternoon, with almost no German needed.",
+        "zh": "周五下午随到随做手工，几乎不需要德语。"
+      }
+    },
+    {
+      "id": "ck-evt-14755fddb99929fff778",
+      "type": "event",
+      "title": "Weihnachtliche Bastelstunde",
+      "venue": "Bücherhalle Elbvororte",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "11:00–12:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Weihnachtliche Bastelstunde",
+        "en": "Christmas craft session",
+        "zh": "圣诞手工课（Bücherhalle Elbvororte）"
+      },
+      "why": {
+        "de": "Ein Samstagvormittag zum gemeinsamen Basteln, ganz ohne Deutschkenntnisse.",
+        "en": "A Saturday morning of crafting together, needing no German at all.",
+        "zh": "周六上午一起做手工，完全不需要德语。"
+      }
+    },
+    {
+      "id": "ck-evt-09d40a8d314318fb19b9",
+      "type": "event",
+      "title": "Weihnachten unterm Sternenzelt",
+      "venue": "Planetarium Hamburg, Linnering 1",
+      "district": "Winterhude",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Weihnachten unterm Sternenzelt",
+        "en": "Christmas under the stars (planetarium)",
+        "zh": "星空下的圣诞（Planetarium Hamburg 天文馆）"
+      },
+      "why": {
+        "de": "Eine Sternenshow im Planetarium, perfekt für einen winterlichen Samstag.",
+        "en": "A starry planetarium show, a perfect winter Saturday outing.",
+        "zh": "在天文馆观看星空秀，是冬日周六的好去处。"
+      }
+    },
+    {
+      "id": "ck-evt-8f3b2b30986cd08e8d5f",
+      "type": "event",
+      "title": "Familien-Aktion: Abenteuer Archäologie",
+      "venue": "Archäologisches Museum Hamburg, Harburger Rathausplatz 5",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "12:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Abenteuer Archäologie",
+        "en": "Archaeology adventure family day",
+        "zh": "考古探险亲子活动（Archäologisches Museum Hamburg）"
+      },
+      "why": {
+        "de": "Eine Familienaktion am Sonntagmittag, bei der Kinder Archäologie entdecken.",
+        "en": "A Sunday lunchtime family activity where kids explore archaeology.",
+        "zh": "周日中午的亲子活动，让孩子们探索考古的奥秘。"
+      }
+    },
+    {
+      "id": "osm-way-35041189",
+      "type": "place",
+      "title": "Spielplatz Schwalbenplatz",
+      "kind": "playground",
+      "free": true,
+      "district": "Barmbek-Nord",
+      "venue": "Schwalbenplatz",
+      "days": [],
+      "label": {
+        "de": "Spielplatz Schwalbenplatz",
+        "en": "Schwalbenplatz Playground",
+        "zh": "Schwalbenplatz 游乐场"
+      },
+      "why": {
+        "de": "Kostenlos spielen auf dem Spielplatz Schwalbenplatz in Barmbek-Nord, ideal fürs Wochenende.",
+        "en": "Free play time at the Schwalbenplatz playground in Barmbek-Nord, perfect for the weekend.",
+        "zh": "周末带孩子到Barmbek-Nord的Schwalbenplatz游乐场玩耍，而且免费。"
+      }
+    }
+  ]
+}

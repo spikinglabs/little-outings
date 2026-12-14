@@ -2,9 +2,6 @@
  "https://aachenerkinder.de/veranstaltung/omas-vorratsschrank-kueche-und-haushalt-im-18-und-19-jahrhundert/": {
   "venue": "Couven Museum"
  },
- "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2026-12-13/": {
-  "venue": "Centre Charlemagne"
- },
  "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2026-12-20/": {
   "venue": "Centre Charlemagne"
  },
@@ -50,9 +47,6 @@
  "https://centre-charlemagne.eu/termin/geschichten-von-grenze-und-zoll/": {
   "venue": "Zollmuseum",
   "street": "Horbacher Straße 497"
- },
- "https://centre-charlemagne.eu/termin/highlights-der-stadtgeschichte-25/": {
-  "venue": "Centre Charlemagne"
  },
  "https://centre-charlemagne.eu/termin/karl-der-grosse-4/": {
   "venue": "Centre Charlemagne"
@@ -327,10 +321,6 @@
   "venue": "Kunstwerkstatt des Ludwig Forum",
   "street": "Jülicher Straße 97–109"
  },
- "https://ludwigforum.de/event/sonntagsmalerei-2026-12-13/": {
-  "venue": "Ludwig Forum Aachen",
-  "street": "Jülicher Straße 97–109"
- },
  "https://ludwigforum.de/event/sonntagsmalerei-2027-01-10/": {
   "venue": "Ludwig Forum Aachen",
   "street": "Jülicher Straße 97–109"
@@ -426,14 +416,6 @@
   },
   "read": 3
  },
- "https://suermondt-ludwig-museum.de/event/vorweihnachtszeit-fuer-familie-weihnachtskarten-und-geschenkanhaenger/": {
-  "venue": null,
-  "guess": {
-   "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event is hosted on the Suermondt-Ludwig-Museum website and requires only museum admission."
-  },
-  "read": 3
- },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/arirang-echo-koeln-2026-winteredition-korea-und-tuerkiye-im-dialog-der-kulturen": {
   "venue": "Aula 2 und im Foyer Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
@@ -441,10 +423,6 @@
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-echoes-of-nature": {
   "venue": "Aula, Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
- },
- "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-hear-the-merry-bells-musik-zu-advent-und-weihnachten": {
-  "venue": "Basilika St. Aposteln",
-  "street": "Neumarkt 30"
  },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-machet-die-tore-weit-musik-zur-advents-und-weihnachtszeit": {
   "venue": "Historisches Rathaus zu Köln (Piazzetta)",
@@ -488,10 +466,6 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/ausstellung-geheimnis-papier": {
   "venue": "Schloss Burgau",
   "street": "Von-Aue-Straße 1"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/ausstellung-kontraste-im-komm-mit-dem-kuenstlerstammtisch-kunstrukt": {
-  "venue": "KOMM – Kulturzentrum Pleußmühle",
-  "street": "August-Klotz Straße 21"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/bad-sign": {
   "venue": "KOMM – Kulturzentrum Pleußmühle",
@@ -665,10 +639,6 @@
   "venue": "Stadtmuseum",
   "street": "Arnoldsweilerstraße 38"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/histolab-fuer-kids_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
-  "venue": "Stadtmuseum",
-  "street": "Arnoldsweilerstraße 38"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/historischer-annamarkt": {
   "venue": "Innenstadt Düren"
  },
@@ -791,9 +761,6 @@
  "https://www.schauburg.net/de/programm/rache-der-boesewichte": {
   "venue": "Schauburg Labor in Ramersdorf",
   "street": "Rosenheimer Straße 192"
- },
- "https://www.visitduesseldorf.de/redirect/event/01a157f4-5e8c-7323-8858-f322ffed3103/de": {
-  "venue": "Gustav-Adolf-Kirche"
  },
  "https://www.visitduesseldorf.de/redirect/event/01a1a54c-6944-7127-8f69-192a5b63354e/de": {
   "venue": "Schloss Eller"

@@ -1,0 +1,176 @@
+{
+  "town": "Frankfurt am Main",
+  "slug": "frankfurt",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.763Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 80,
+      "max": 8.1,
+      "rain": 47
+    },
+    {
+      "day": "2026-12-20",
+      "code": 61,
+      "max": 8,
+      "rain": 48
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-1697d79b1b8a5cbed2de",
+      "type": "event",
+      "title": "Rumpelstilzchen",
+      "venue": "Papageno Musiktheater",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "13:30",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Rumpelstilzchen – Musiktheater",
+        "en": "Rumpelstilzchen musical theatre",
+        "zh": "Rumpelstilzchen 音乐剧场"
+      },
+      "why": {
+        "de": "Märchen als Musiktheater am Samstagnachmittag. Musik und Spiel helfen beim Verstehen.",
+        "en": "A fairy tale as musical theatre on Saturday afternoon. Music and acting help even without much German.",
+        "zh": "周六下午的音乐剧童话，音乐和表演帮助孩子理解剧情。"
+      }
+    },
+    {
+      "id": "ck-evt-fbd405bc6cf83d49babc",
+      "type": "event",
+      "title": "Offene Werkstatt Sonntag Musik",
+      "venue": "Junges Museum Frankfurt",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "14:00–17:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "music",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Offene Werkstatt Musik",
+        "en": "Open music workshop",
+        "zh": "Junges Museum 开放式音乐工坊"
+      },
+      "why": {
+        "de": "Offene Musikwerkstatt am Samstag ohne Anmeldung nötig. Kinder dürfen selbst ausprobieren, ohne Deutsch.",
+        "en": "A drop-in music workshop on Saturday where kids can try things out. No German needed.",
+        "zh": "周六的开放式音乐工坊，孩子可以自由尝试，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-9f0268d9020c0b392448",
+      "type": "event",
+      "title": "Sterntaler",
+      "venue": "Galli Theater Frankfurt",
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Sterntaler – Theater",
+        "en": "Sterntaler theatre show",
+        "zh": "Sterntaler 童话剧场"
+      },
+      "why": {
+        "de": "Märchenvorstellung am Samstag und Sonntag, also zwei Termine zur Auswahl.",
+        "en": "A fairy-tale show on both Saturday and Sunday, so you have two chances to go.",
+        "zh": "周六和周日都有的童话演出，两天都可以选择。"
+      }
+    },
+    {
+      "id": "ck-evt-15f7516b31780e4e1214",
+      "type": "event",
+      "title": "Handpuppenführung",
+      "venue": "Städel Museum",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Handpuppenführung im Städel",
+        "en": "Hand-puppet tour at Städel Museum",
+        "zh": "Städel Museum 手偶导览"
+      },
+      "why": {
+        "de": "Sonntagsführung mit Handpuppen macht Kunst für Kleine lebendig, auch wenn die Sprache Deutsch ist.",
+        "en": "A Sunday tour with hand puppets brings art to life for little ones, even though it's in German.",
+        "zh": "周日的手偶导览让孩子更容易接触艺术，虽然以德语进行。"
+      }
+    },
+    {
+      "id": "ck-evt-e7254380a657b3b3ce97",
+      "type": "event",
+      "title": "Süße Tempelkunst – Familienworkshop in der Vorweihnachtszeit",
+      "venue": "Archäologisches Museum Frankfurt",
+      "days": [
+        "2026-12-20"
+      ],
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Süße Tempelkunst – Familienworkshop",
+        "en": "Sweet temple art family workshop",
+        "zh": "甜蜜神庙艺术亲子工作坊"
+      },
+      "why": {
+        "de": "Familienworkshop im Archäologischen Museum, ohne Deutschkenntnisse. Kinder können kreativ mitmachen.",
+        "en": "A family workshop at the Archäologisches Museum that needs no German. Kids can get creative.",
+        "zh": "Archäologisches Museum Frankfurt 的亲子工作坊，无需德语，孩子可以动手创作。"
+      }
+    },
+    {
+      "id": "osm-way-1128065306",
+      "type": "place",
+      "title": "Main Bad Bornheim",
+      "kind": "pool",
+      "hours": "Mo-Su 09:00-22:00",
+      "free": false,
+      "indoor": true,
+      "district": "Bornheim",
+      "venue": "Am Bornheimer Hang 2",
+      "days": [],
+      "label": {
+        "de": "Main Bad Bornheim (Hallenbad)",
+        "en": "Main Bad Bornheim (indoor pool)",
+        "zh": "Main Bad Bornheim 游泳池"
+      },
+      "why": {
+        "de": "Hallenbad in Bornheim, täglich 9–22 Uhr – ideal für einen Schwimmausflug bei jedem Wetter.",
+        "en": "Indoor pool in Bornheim, open daily 9:00–22:00 – great for a swim trip in any weather.",
+        "zh": "Bornheim 室内游泳池，每天 9:00–22:00 开放，无论天气如何都适合全家游泳。"
+      }
+    }
+  ]
+}

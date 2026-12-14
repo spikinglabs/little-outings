@@ -1,0 +1,153 @@
+{
+  "town": "Köln",
+  "slug": "koeln",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:30:47.408Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 53,
+      "max": 9,
+      "rain": 59
+    },
+    {
+      "day": "2026-12-20",
+      "code": 51,
+      "max": 10.4,
+      "rain": 42
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-dd33c393afcf7399b256",
+      "type": "event",
+      "title": "Weihnachtscircus",
+      "venue": "Palastzelt Schanzenviertel, Peter-Huppertz-Straße 11",
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "15:30",
+      "price": "25€",
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Weihnachtscircus",
+        "en": "Christmas Circus",
+        "zh": "Weihnachtscircus 马戏表演"
+      },
+      "why": {
+        "de": "Weihnachtscircus im Palastzelt Schanzenviertel, Fr bis So um 15:30 Uhr, 25 €.",
+        "en": "Christmas circus in the Palastzelt tent in Schanzenviertel, Fri to Sun at 15:30, €25.",
+        "zh": "Palastzelt Schanzenviertel 帐篷内的圣诞马戏，周五至周日 15:30 开演，25 欧元。"
+      }
+    },
+    {
+      "id": "ck-evt-055bf799942700590e1d",
+      "type": "event",
+      "title": "Schere, Stift, Papier",
+      "venue": "Stadtteilbibliothek Chorweiler, Pariser Platz 1",
+      "district": "Chorweiler",
+      "days": [
+        "2026-12-18"
+      ],
+      "time": "16 bis 17 Uhr",
+      "free": true,
+      "price": "Die Teilnahme ist kostenlos.",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Schere, Stift, Papier",
+        "en": "Scissors, Pencil, Paper",
+        "zh": "Schere, Stift, Papier 手工活动"
+      },
+      "why": {
+        "de": "Basteln in der Stadtteilbibliothek Chorweiler, Fr 16–17 Uhr, kostenlos und drinnen.",
+        "en": "Crafting at Stadtteilbibliothek Chorweiler, Fri 4–5 pm, free and indoors.",
+        "zh": "Stadtteilbibliothek Chorweiler 图书馆的手工活动，周五 16–17 点，免费，室内进行。"
+      }
+    },
+    {
+      "id": "ck-evt-65cf0cbf47d6109dba30",
+      "type": "event",
+      "title": "Weihnachtliches Kinder-Konzert zum Miterleben und Mitsingen des Sinfonischen BlasOrchesters Köln",
+      "venue": "Sankt Karl Borromäus, Zülpicher Straße 275",
+      "district": "Sülz",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "11 Uhr",
+      "free": true,
+      "price": "Eintritt frei!",
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Weihnachtliches Kinder-Konzert",
+        "en": "Christmas Children's Concert",
+        "zh": "圣诞儿童音乐会"
+      },
+      "why": {
+        "de": "Weihnachtskonzert zum Mitsingen, Sa 11 Uhr in Sankt Karl Borromäus, kostenlos.",
+        "en": "Christmas concert to listen and sing along, Sat 11:00 at Sankt Karl Borromäus, free.",
+        "zh": "Sankt Karl Borromäus 教堂的圣诞儿童音乐会，周六 11:00，可边听边唱，免费，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-8543dcd06994234a9dcf",
+      "type": "event",
+      "title": "Wege durch die Sammlung: Jahresausklang: Weihnachtliche Impressionen im Museum Schnütgen",
+      "venue": "Museum Schnütgen",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "14:30",
+      "indoor": true,
+      "tags": [
+        "tour",
+        "season"
+      ],
+      "label": {
+        "de": "Weihnachtliche Impressionen",
+        "en": "Christmas Impressions",
+        "zh": "Weihnachtliche Impressionen 展览"
+      },
+      "why": {
+        "de": "Sammlungsweg mit winterlichen Eindrücken im Museum Schnütgen, So 14:30 Uhr, drinnen.",
+        "en": "Collection walk with winter impressions at Museum Schnütgen, Sun 14:30, indoors.",
+        "zh": "Museum Schnütgen 博物馆的冬季藏品漫步，周日 14:30，室内进行。"
+      }
+    },
+    {
+      "id": "ck-evt-3aef985bfff1556b0fe2",
+      "type": "event",
+      "title": "Familienfilm MALI NANA – OMAS HAUS",
+      "venue": "Filmforum NRW",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "MALI NANA – OMAS HAUS",
+        "en": "MALI NANA – OMAS HAUS",
+        "zh": "MALI NANA – OMAS HAUS 家庭电影"
+      },
+      "why": {
+        "de": "Familienfilm im Filmforum NRW, So 15 Uhr, drinnen; überwiegend auf Deutsch.",
+        "en": "Family film at Filmforum NRW, Sun 15:00, indoors; mostly in German.",
+        "zh": "Filmforum NRW 的家庭电影，周日 15:00，室内放映，主要为德语。"
+      }
+    }
+  ]
+}

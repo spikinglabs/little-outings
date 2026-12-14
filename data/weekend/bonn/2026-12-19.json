@@ -1,0 +1,110 @@
+{
+  "town": "Bonn",
+  "slug": "bonn",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.643Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 80,
+      "max": 9,
+      "rain": 56
+    },
+    {
+      "day": "2026-12-20",
+      "code": 3,
+      "max": 10.4,
+      "rain": 39
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-f78e8b28b04ea26cd0c0",
+      "type": "event",
+      "title": "Bonner Weihnachtscircus",
+      "venue": "Bonner Weihnachtscircus – Zeltpalast Pützchens Marktwiesen, Holzlarer Weg 24",
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "14:00",
+      "indoor": false,
+      "tags": [
+        "season"
+      ]
+    },
+    {
+      "id": "ck-evt-ec732ab9abfe1079d437",
+      "type": "event",
+      "title": "CARILLON - Weihnachtsliedersingen",
+      "venue": "Trinkpavillon / Carillon, Koblenzer Straße 78",
+      "days": [
+        "2026-12-18"
+      ],
+      "time": "15:00",
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none"
+    },
+    {
+      "id": "ck-evt-3a5b71d13107a9744232",
+      "type": "event",
+      "title": "Selbstverteidigung & Kampfsport für Kinder und Jugendliche in Bonn – Kostenloses Probetraining",
+      "venue": "KopfKörperSchule Bonn, Erich-Hoffmann-Straße 6",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [
+        "sport"
+      ],
+      "language": "none"
+    },
+    {
+      "id": "ck-evt-4da63795e2c79e1433dc",
+      "type": "event",
+      "title": "Aufbrechen: Chormusik auf dem Weg zum Weihnachtswunder",
+      "venue": "Bonner Münster, Münsterplatz",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "12:00",
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none"
+    },
+    {
+      "id": "ck-evt-ca3211fb693d5dda4860",
+      "type": "event",
+      "title": "Kindertheater Papperlapupp: Der kleine Weihnachtsmann",
+      "venue": "Brotfabrik Bühne Bonn, Kreuzstr. 16",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "season"
+      ],
+      "language": "de"
+    },
+    {
+      "id": "osm-way-4818020",
+      "type": "place",
+      "title": "Freizeitpark Rheinaue",
+      "kind": "park",
+      "district": "Bad Godesberg",
+      "venue": "Herbert-Wehner-Platz",
+      "days": []
+    }
+  ]
+}

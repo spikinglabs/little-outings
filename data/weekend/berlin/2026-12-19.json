@@ -1,0 +1,177 @@
+{
+  "town": "Berlin",
+  "slug": "berlin",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.703Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 61,
+      "max": 6.9,
+      "rain": 14
+    },
+    {
+      "day": "2026-12-20",
+      "code": 45,
+      "max": 7.6,
+      "rain": 31
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-8e6d9c3cb5c4de476ea8",
+      "type": "event",
+      "title": "Weihnachtsgans Auguste",
+      "venue": "ATZE Musiktheater, Luxemburger Straße 20",
+      "district": "Mitte",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Weihnachtsgans Auguste (Musiktheater)",
+        "en": "Weihnachtsgans Auguste (musical theatre)",
+        "zh": "Weihnachtsgans Auguste 音乐剧"
+      },
+      "why": {
+        "de": "Samstag um 11 Uhr im ATZE Musiktheater in Mitte, drinnen und überwiegend auf Deutsch.",
+        "en": "Saturday at 11:00 at ATZE Musiktheater in Mitte, indoors and mostly in German.",
+        "zh": "周六11:00在Mitte区的ATZE Musiktheater演出，室内进行，主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-71bd4260c073344f5da6",
+      "type": "event",
+      "title": "Der Traumzauberbaum",
+      "venue": "Zeiss-Großplanetarium",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "12:30",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Der Traumzauberbaum (Planetariumsshow)",
+        "en": "Der Traumzauberbaum (planetarium show)",
+        "zh": "Der Traumzauberbaum 天象馆节目"
+      },
+      "why": {
+        "de": "Samstag um 12:30 Uhr im Zeiss-Großplanetarium, drinnen und überwiegend auf Deutsch.",
+        "en": "Saturday at 12:30 at the Zeiss-Großplanetarium, indoors and mostly in German.",
+        "zh": "周六12:30在Zeiss-Großplanetarium观看，室内进行，主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-0dc48cd56017bda23673",
+      "type": "event",
+      "title": "FamilienKonzert mit dem Konzerthausorchester",
+      "venue": "Großer Saal, Gendarmenmarkt",
+      "district": "Mitte",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "15:00",
+      "indoor": false,
+      "tags": [
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "FamilienKonzert mit dem Konzerthausorchester",
+        "en": "Family concert with the Konzerthausorchester",
+        "zh": "Konzerthausorchester 家庭音乐会"
+      },
+      "why": {
+        "de": "Samstag um 15 Uhr im Großen Saal am Gendarmenmarkt, ganz ohne Deutschkenntnisse.",
+        "en": "Saturday at 15:00 in the Großer Saal at Gendarmenmarkt, no German needed.",
+        "zh": "周六15:00在Gendarmenmarkt的Großer Saal举行，无需德语能力。"
+      }
+    },
+    {
+      "id": "ck-evt-cbae1d5d2ce764373368",
+      "type": "event",
+      "title": "Ox und Esel",
+      "venue": "Theater an der Parkaue, Parkaue 29",
+      "district": "Lichtenberg",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "animals"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Ox und Esel (Theaterstück)",
+        "en": "Ox und Esel (theatre play)",
+        "zh": "Ox und Esel 戏剧演出"
+      },
+      "why": {
+        "de": "Samstag um 16 Uhr im Theater an der Parkaue in Lichtenberg, drinnen und überwiegend auf Deutsch.",
+        "en": "Saturday at 16:00 at Theater an der Parkaue in Lichtenberg, indoors and mostly in German.",
+        "zh": "周六16:00在Lichtenberg区的Theater an der Parkaue演出，室内进行，主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-e14c32b57c8ae36e5d17",
+      "type": "event",
+      "title": "Technik kreativ: Textil",
+      "venue": "Deutsches Technikmuseum, Trebbiner Straße 9",
+      "district": "Friedrichshain-Kreuzberg",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "14:00–16:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Technik kreativ: Textil",
+        "en": "Technik kreativ: Textil",
+        "zh": "Technik kreativ: Textil 活动"
+      },
+      "why": {
+        "de": "Sonntag von 14 bis 16 Uhr im Deutschen Technikmuseum, drinnen und ohne Deutschkenntnisse.",
+        "en": "Sunday 14:00–16:00 at the Deutsches Technikmuseum, indoors and no German needed.",
+        "zh": "周日14:00–16:00在Deutsches Technikmuseum举行，室内进行，无需德语能力。"
+      }
+    },
+    {
+      "id": "osm-node-12923555501",
+      "type": "place",
+      "title": "Småland",
+      "kind": "indoor",
+      "hours": "Sa 10:00-19:00",
+      "indoor": true,
+      "district": "Schöneberg",
+      "venue": "Sachsendamm 47",
+      "days": [],
+      "label": {
+        "de": "Småland (Ort im Innenbereich)",
+        "en": "Småland (indoor place)",
+        "zh": "Småland 室内场所"
+      },
+      "why": {
+        "de": "Samstags von 10 bis 19 Uhr geöffnet in der Sachsendamm 47 in Schöneberg, drinnen.",
+        "en": "Open Saturdays 10:00–19:00 at Sachsendamm 47 in Schöneberg, indoors.",
+        "zh": "周六10:00–19:00开放，位于Schöneberg区的Sachsendamm 47，室内场所。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "town": "Aachen",
+  "slug": "aachen",
+  "weekend": "2026-12-19",
+  "week": 51,
+  "published_at": "2026-12-14T16:31:02.852Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 53,
+      "max": 8.6,
+      "rain": 55
+    },
+    {
+      "day": "2026-12-20",
+      "code": 51,
+      "max": 9.7,
+      "rain": 43
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-a9d8120ade09a1f73fde",
+      "type": "event",
+      "title": "Puppenspiel: Mascha und drei Bären",
+      "venue": "Die Kleine Theaterfabrik, Strüverweg 116",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Puppenspiel: Mascha und drei Bären",
+        "en": "Puppet show: Masha and the Three Bears",
+        "zh": "木偶剧：玛莎和三只熊"
+      },
+      "why": {
+        "de": "Ein Puppenspiel in der Kleinen Theaterfabrik, das auch Kleine gut verfolgen können.",
+        "en": "A puppet show at Die Kleine Theaterfabrik that little ones can follow easily.",
+        "zh": "在 Die Kleine Theaterfabrik 的木偶剧，小朋友也能轻松跟上剧情。"
+      }
+    },
+    {
+      "id": "ck-evt-40101c11bfba6fcc24a8",
+      "type": "event",
+      "title": "Archäologie-Werkstatt",
+      "days": [
+        "2026-12-19"
+      ],
+      "time": "15:00–17:00",
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Archäologie-Werkstatt",
+        "en": "Archaeology workshop",
+        "zh": "考古工作坊"
+      },
+      "why": {
+        "de": "Ein Mitmachangebot zum Ausprobieren, das kaum Deutsch erfordert.",
+        "en": "A hands-on activity to try out, requiring little German.",
+        "zh": "可以亲自动手尝试的活动，几乎不需要德语。"
+      }
+    },
+    {
+      "id": "ck-evt-2855e051cb66d36c8ac3",
+      "type": "event",
+      "title": "2. Krabbelkonzert »Schneeflöckchen tanzt!«",
+      "venue": "Spiegelfoyer, Theaterplatz 1",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "music",
+        "sport"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Krabbelkonzert: Schneeflöckchen tanzt!",
+        "en": "Toddler concert: Little Snowflake Dances!",
+        "zh": "幼儿音乐会：雪花在跳舞！"
+      },
+      "why": {
+        "de": "Musik für die Kleinsten im Spiegelfoyer, ganz ohne Deutschkenntnisse.",
+        "en": "Music made for the youngest, in the Spiegelfoyer, with no German needed.",
+        "zh": "在 Spiegelfoyer 为最小的孩子准备的音乐会，无需德语也能看懂。"
+      }
+    },
+    {
+      "id": "ck-evt-6bc3afce074a18451b7e",
+      "type": "event",
+      "title": "Vorweihnachtszeit für Familie: Farbige Prägefolienkunst",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "14:00–16:00",
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Farbige Prägefolienkunst für Familien",
+        "en": "Colourful embossed-foil craft for families",
+        "zh": "彩色压花箔手工活动（亲子）"
+      },
+      "why": {
+        "de": "Eine Bastelaktion für die ganze Familie, bei der alle gemeinsam kreativ werden.",
+        "en": "A hands-on craft session where the whole family creates together.",
+        "zh": "全家一起动手的手工活动，大家一起创作。"
+      }
+    },
+    {
+      "id": "ck-evt-dc46f979fe2a7986d1d5",
+      "type": "event",
+      "title": "Weihnachtssingen auf dem Tivoli",
+      "venue": "Tivoli",
+      "days": [
+        "2026-12-20"
+      ],
+      "time": "18:00–20:30",
+      "tags": [
+        "music",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Weihnachtssingen auf dem Tivoli",
+        "en": "Christmas singing at the Tivoli",
+        "zh": "Tivoli 圣诞歌唱会"
+      },
+      "why": {
+        "de": "Ein Weihnachtssingen am Abend, für das keine Deutschkenntnisse nötig sind.",
+        "en": "An evening Christmas singing event that needs no German.",
+        "zh": "傍晚的圣诞歌唱活动，无需德语即可参加。"
+      }
+    },
+    {
+      "id": "osm-way-10644727",
+      "type": "place",
+      "title": "Elisengarten",
+      "kind": "park",
+      "district": "Burtscheid",
+      "venue": "Hartmannstraße",
+      "days": [],
+      "label": {
+        "de": "Elisengarten",
+        "en": "Elisengarten",
+        "zh": "Elisengarten 公园"
+      },
+      "why": {
+        "de": "Ein grüner Park in Burtscheid, ideal für einen entspannten Familienausflug.",
+        "en": "A green park in Burtscheid, ideal for a relaxed family outing this weekend.",
+        "zh": "Burtscheid 的绿色公园，适合全家周末轻松游玩。"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-a1a5e0492dcc301c2869",
+      "title": "Aachen im Winterzauber – Deine Weihnachtsschatzsuche",
+      "venue": "Friedrich-Wilhelm-Platz Aachen, Friedrich-Wilhelm-Platz",
+      "end": "2027-01-12"
+    }
+  ]
+}
