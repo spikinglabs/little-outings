@@ -53,6 +53,12 @@
   "zh": "开放式亲子聚会，家长交流经验和建议，孩子们一起手工和玩耍。",
   "sha": "23f70c25097c3ab6"
  },
+ "https://aachenerkinder.de/veranstaltung/familienfuehrung-geschichten-von-grenze-und-zoll/2026-12-28/ | Familienführung „Geschichten von Grenze und Zoll“": {
+  "de": "Ein Guide erzählt Geschichten über Römer, Stadttore, Ritter und Schmuggel in der Grenzregion; Familienfoto mit ausgestopftem Bären.",
+  "en": "A guide tells stories about Romans, city gates, knights and border smuggling; families can take a photo with a stuffed bear.",
+  "zh": "导游讲述罗马人、城门、骑士和边境走私的故事，还可与一只填充熊合影。",
+  "sha": "24dfc6c1aa35851b"
+ },
  "https://aachenerkinder.de/veranstaltung/games-day-laedt-junge-spielerinnen-und-spieler-ins-alte-rathaus-ein/2026-12-17/ | „Games Day“ lädt junge Spielerinnen und Spieler ins „Alte Rathaus“ ein": {
   "de": "Junge Leute spielen im Jugendtreff „Altes Rathaus“ Dart, Kicker, Billard, Mensch ärgere dich nicht oder Schiffe versenken.",
   "en": "Young people play darts, table football, billiards, Ludo or Battleship at the youth centre Altes Rathaus.",
@@ -263,12 +269,7 @@
   "read": 1,
   "sha": "957759c2f0b93e63"
  },
- "https://atzeberlin.de/spielplan/ | Das kleine Ich bin ich": {
-  "none": true,
-  "read": 1,
-  "sha": "0a609cdfbb5df335"
- },
- "https://atzeberlin.de/spielplan/ | Das tapfere Schneiderlein": {
+ "https://atzeberlin.de/spielplan/ | Das hässliche Entlein": {
   "none": true,
   "ages": [
    5,
@@ -276,6 +277,11 @@
   ],
   "read": 1,
   "sha": "d22a82a69f293a06"
+ },
+ "https://atzeberlin.de/spielplan/ | Das kleine Ich bin ich": {
+  "none": true,
+  "read": 1,
+  "sha": "0a609cdfbb5df335"
  },
  "https://atzeberlin.de/spielplan/ | Die Maus im Porzellanladen": {
   "none": true,
@@ -290,6 +296,15 @@
   "none": true,
   "read": 1,
   "sha": "3823804c0211b3be"
+ },
+ "https://atzeberlin.de/spielplan/ | Komm bald wieder": {
+  "none": true,
+  "ages": [
+   3,
+   18
+  ],
+  "read": 1,
+  "sha": "0a609cdfbb5df335"
  },
  "https://atzeberlin.de/spielplan/ | Rico, Oskar und die Tieferschatten": {
   "none": true,
@@ -382,6 +397,12 @@
   "zh": "由Gudrun Liegl-Raditschnigg博士带领的常设展览公开导览。",
   "sha": "e3a6890a14b58791"
  },
+ "https://centre-charlemagne.eu/termin/geschichten-von-grenze-und-zoll/ | Geschichten von Grenze und Zoll": {
+  "de": "Eine Führung erzählt von Römern, Stadttoren, Rittern und Schmugglern der 50er Jahre.",
+  "en": "A guided tour tells stories of Romans, city gates, knights and smugglers from the 1950s.",
+  "zh": "导览讲述罗马人、城门、骑士以及50年代走私者的故事。",
+  "sha": "d51842e5fbd2a91a"
+ },
  "https://centre-charlemagne.eu/termin/karl-der-grosse-4/ | Karl der Große": {
   "de": "Öffentliche Führung durch die Dauerausstellung über Karl den Großen als Idealkönig, Mythos und Projektionsfigur.",
   "en": "A public guided tour through the permanent exhibition on Charlemagne as ideal king, myth and projection figure.",
@@ -422,6 +443,11 @@
   "de": "Der Junge Chor der Deutschen Oper und die Kammersymphonie Berlin musizieren Werke von Corelli und den Weihnachtsteil von Händels Messiah.",
   "en": "The Young Choir and Kammersymphonie Berlin perform works by Corelli and Handel's Christmas Messiah section.",
   "zh": "青年合唱团与室内交响乐团演奏科雷利作品及亨德尔《弥赛亚》圣诞部分。"
+ },
+ "https://e-shop.neanderthal.de/de/guided-tours/6682?date=2026-12-28 | \"Mit dem Wischmopp durch die Steinzeit\" Erlebnisführung": {
+  "none": true,
+  "read": 1,
+  "sha": "2784ef7d2fec096f"
  },
  "https://e-shop.neanderthal.de/de/guided-tours/6683?date=2026-12-20 | Familienführung - Steinzeit": {
   "de": "Interaktive Führung durch die Dauerausstellung zur Steinzeit.",
@@ -544,23 +570,17 @@
   "zh": "一条彩虹鱼丢失了一片闪亮的鳞片，和小蓝鱼一起前往深海。",
   "sha": "11da4bd638f5de2b"
  },
- "https://freies-deutsches-hochstift.de/besuch/termine/-/einfuehrung-zum-deutschen-romantik-museum/1192/2026-12-14/6584/ | Einführung zum Deutschen Romantik-Museum": {
-  "de": "Ein etwa 30-minütiger Rundgang gibt einen Einblick in das Ausstellungskonzept des Museums.",
-  "en": "A roughly 30-minute guided introduction gives an insight into the museum's exhibition concept.",
-  "zh": "约30分钟的导览，介绍Deutsches Romantik-Museum的展览理念。",
-  "sha": "5cd236c94a9ce825"
- },
  "https://freies-deutsches-hochstift.de/besuch/termine/-/einfuehrung-zum-deutschen-romantik-museum/1192/2026-12-15/6585/ | Einführung zum Deutschen Romantik-Museum": {
-  "de": "Circa 30-minütige Führung, die einen Einblick in das Ausstellungskonzept des Museums gibt.",
-  "en": "A roughly 30-minute guided introduction to the museum's exhibition concept.",
-  "zh": "约30分钟的导览，介绍Deutsches Romantik-Museum的展览概念。",
-  "sha": "baf3d1fcfd9dcdf9"
+  "de": "Eine rund 30-minütige Führung gibt einen Einblick in das Ausstellungskonzept des Museums.",
+  "en": "A roughly 30-minute guided introduction gives an insight into the museum's exhibition concept.",
+  "zh": "约30分钟的导览介绍Deutsches Romantik-Museum的展览理念。",
+  "sha": "dd3fe163d21b8911"
  },
  "https://freies-deutsches-hochstift.de/besuch/termine/-/einfuehrung-zum-deutschen-romantik-museum/1192/2026-12-16/6586/ | Einführung zum Deutschen Romantik-Museum": {
-  "de": "Die Einführung gibt einen etwa 30-minütigen Einblick in das Ausstellungskonzept des Museums.",
-  "en": "A guided introduction of about 30 minutes gives an overview of the museum's exhibition concept.",
-  "zh": "约30分钟的导览，介绍Deutsches Romantik-Museum的展览理念。",
-  "sha": "45eb86c57826ab01"
+  "de": "Eine etwa 30-minütige öffentliche Führung gibt einen Einblick in das Ausstellungskonzept des Museums.",
+  "en": "A roughly 30-minute public guided tour gives an overview of the museum's exhibition concept.",
+  "zh": "约30分钟的公开导览，介绍博物馆的展览理念。",
+  "sha": "60e3f79e07869d1f"
  },
  "https://freies-deutsches-hochstift.de/besuch/termine/-/einfuehrung-zum-deutschen-romantik-museum/1192/2026-12-17/6587/ | Einführung zum Deutschen Romantik-Museum": {
   "de": "Eine rund 30-minütige Einführung gibt einen Einblick in das Ausstellungskonzept des Museums.",
@@ -616,6 +636,12 @@
   "zh": "约30分钟的导览，介绍博物馆的展览理念。",
   "sha": "8470218775078031"
  },
+ "https://freies-deutsches-hochstift.de/besuch/termine/-/einfuehrung-zum-deutschen-romantik-museum/1192/2026-12-28/6601/ | Einführung zum Deutschen Romantik-Museum": {
+  "de": "Ein etwa 30-minütiger Einblick in das Ausstellungskonzept des Museums.",
+  "en": "An approximately 30-minute overview of the museum's exhibition concept.",
+  "zh": "约30分钟的导览，介绍博物馆的展览理念。",
+  "sha": "bc280999a2e96f7d"
+ },
  "https://freies-deutsches-hochstift.de/besuch/termine/-/familienfuehrung-im-goethehaus-2/59/2026-12-26/5850/ | Familien-Führung im Goethe-Haus": {
   "de": "Familienrundgang durch Goethes Elternhaus mit Geschichten und Gegenständen zum Anfassen; zum Schluss Schreiben mit der Gänsefeder.",
   "en": "Family tour of Goethe's childhood home with stories and objects to touch; at the end, writing with a goose quill.",
@@ -632,23 +658,17 @@
   "zh": "导览穿过Freies Deutsches Hochstift的艺术收藏，展示约100年间的作品。",
   "sha": "ed016d87cd5be6ff"
  },
- "https://freies-deutsches-hochstift.de/besuch/termine/-/oeffentliche-fuehrung-goethe-haus/378/2026-12-14/6536/ | Öffentliche Führung": {
-  "de": "Führung durch die historisch eingerichteten Räume von Goethes Elternhaus mit Einblick in Familienleben und Frankfurt im 18. Jahrhundert.",
-  "en": "Guided tour through the historically furnished rooms of Goethe's childhood home, showing family life and 18th-century Frankfurt.",
-  "zh": "参观历史陈设的歌德故居房间，了解歌德一家的家庭生活和18世纪的法兰克福。",
-  "sha": "4ac73f91097eb0ef"
- },
  "https://freies-deutsches-hochstift.de/besuch/termine/-/oeffentliche-fuehrung-goethe-haus/378/2026-12-15/6537/ | Öffentliche Führung": {
-  "de": "Führung durch Goethes Geburtshaus mit historisch eingerichteten Räumen, die das Familienleben der Goethes und Frankfurt im 18. Jahrhundert zeigen.",
-  "en": "A guided tour through Goethe's birth house with historically furnished rooms, showing the Goethe family's home life and 18th-century Frankfurt.",
-  "zh": "参观 Goethe-Haus 历史陈设的房间，了解歌德一家与18世纪法兰克福。",
-  "sha": "0e34a39dfb0835a4"
+  "de": "Die Führung zeigt die historisch eingerichteten Räume des Goethe-Hauses und erzählt vom Familienleben der Goethes.",
+  "en": "The tour shows the historically furnished rooms of Goethe's birth house and tells of the Goethe family's home life.",
+  "zh": "参观Goethe-Haus（歌德故居）中按历史布置的房间，了解歌德一家的家庭生活。",
+  "sha": "8875b54a02e4fc20"
  },
  "https://freies-deutsches-hochstift.de/besuch/termine/-/oeffentliche-fuehrung-goethe-haus/378/2026-12-16/6540/ | Öffentliche Führung": {
-  "de": "Führung durch die historisch eingerichteten Räume des Goethe-Hauses, die Familienleben und Frankfurt im 18. Jahrhundert zeigt.",
-  "en": "Guided tour through the historically furnished rooms of the Goethe-Haus, showing family life and 18th-century Frankfurt.",
-  "zh": "参观历史陈设的Goethe-Haus房间，了解歌德一家的家庭生活和18世纪的法兰克福。",
-  "sha": "7db9cad2f13a062f"
+  "de": "Führung durch das historisch eingerichtete Goethe-Haus mit Einblicken in das Familienleben der Goethes und das Frankfurt des 18. Jahrhunderts.",
+  "en": "A guided tour through the historically furnished Goethe-Haus, showing the Goethe family's life and 18th-century Frankfurt.",
+  "zh": "在 Goethe-Haus 歌德故居参观历史陈设的房间，了解歌德家庭生活和18世纪法兰克福。",
+  "sha": "cfcdc4b0e3f7f76e"
  },
  "https://freies-deutsches-hochstift.de/besuch/termine/-/oeffentliche-fuehrung-goethe-haus/378/2026-12-17/6541/ | Öffentliche Führung": {
   "de": "Die Führung zeigt das historisch eingerichtete Geburtshaus Goethes und lässt das Familienleben und Frankfurt im 18. Jahrhundert lebendig werden.",
@@ -703,6 +723,12 @@
   "en": "Guided tour through the historically furnished rooms of the Goethe-Haus, showing the Goethe family's life and 18th-century Frankfurt.",
   "zh": "参观 Goethe-Haus 历史陈设的房间，了解歌德的家庭生活和18世纪的法兰克福。",
   "sha": "b1151187f5c2a64f"
+ },
+ "https://freies-deutsches-hochstift.de/besuch/termine/-/oeffentliche-fuehrung-goethe-haus/378/2026-12-28/6564/ | Öffentliche Führung": {
+  "de": "Eine Führung durch Goethes Geburtshaus am Großen Hirschgraben, mit historisch eingerichteten Räumen zum Familienleben und Frankfurt im 18. Jahrhundert.",
+  "en": "A guided tour of Goethe's birthplace house, with historically furnished rooms showing family life and 18th-century Frankfurt.",
+  "zh": "导览参观Goethe-Haus（歌德故居），了解歌德家庭生活与18世纪法兰克福。",
+  "sha": "a5c38051e0f42685"
  },
  "https://galli-frankfurt.de/events/aladdin-die-wunderlampe-13/ | Aladdin & die Wunderlampe": {
   "de": "Ein Märchentheater über Aladdin, der eine Wunderlampe findet, aus der ein Geist erscheint, der Wünsche erfüllt.",
@@ -833,6 +859,26 @@
   ],
   "sha": "51948103f1b78fa6"
  },
+ "https://junges-museum-frankfurt.de/kalender | Offene Werkstatt Samstag Kaufladen": {
+  "de": "Besucher*innen mit Kindern können in eine der Werkstätten blicken und ohne Anmeldung mitmachen.",
+  "en": "Visitors with children can look into one of the workshops and join in without registration.",
+  "zh": "来访者可与孩子一起了解其中一个工作室，并免预约参与动手活动。",
+  "ages": [
+   7,
+   18
+  ],
+  "sha": "ecc0e047cef5a671"
+ },
+ "https://junges-museum-frankfurt.de/kalender | Offene Werkstatt Samstag Papierschöpfen": {
+  "de": "Kinder können in der offenen Werkstatt mitmachen und Papier schöpfen.",
+  "en": "Children can take part in the open workshop and make paper by hand.",
+  "zh": "孩子可以在开放工坊中参与手工造纸。",
+  "ages": [
+   8,
+   18
+  ],
+  "sha": "084546861d9b2135"
+ },
  "https://junges-museum-frankfurt.de/kalender | Offene Werkstatt Sonntag Audio-Lab": {
   "de": "Kinder können in einer offenen Werkstatt mitmachen und einen Einblick in eine der Werkstätten bekommen.",
   "en": "Children can join in an open hands-on workshop and get an insight into one of the museum's workshops.",
@@ -853,11 +899,19 @@
   ],
   "sha": "48f752a77047d90b"
  },
- "https://junges-museum-frankfurt.de/kalender | Open House Winter": {
-  "de": "Schulklassen besuchen Werkstätten, ein Stationenspiel durch das Museum oder einen Stadtgang zur Revolution 1848.",
-  "en": "School classes join workshops, a station game through the museum, or a city walk on the 1848 revolution.",
-  "zh": "学生可参加工作坊、博物馆分站游戏，或1848年革命主题的城市漫步。",
-  "sha": "8932ad8efa0e64ac"
+ "https://junges-museum-frankfurt.de/kalender | Offene Werkstatt Sonntag Papierschöpfen": {
+  "de": "In der offenen Werkstatt können Kinder mit Begleitung selbst Papier schöpfen und mitmachen.",
+  "en": "In the open workshop, children and their companions can make paper by hand and join in.",
+  "zh": "孩子们可在开放工作坊中与同伴一起手工造纸并参与制作。",
+  "ages": [
+   8,
+   18
+  ],
+  "sha": "1bb09a064c7cbb2c"
+ },
+ "https://koelncongress.de/eventkalender/ | BRINGS – Das Weihnachtskonzert 3.0": {
+  "none": true,
+  "read": 1
  },
  "https://koelncongress.de/eventkalender/ | Winterterrasse": {
   "de": "Auf den Rheinterrassen gibt es Essen, warme winterliche Getränke und den Blick auf die Kölner Skyline.",
@@ -865,14 +919,10 @@
   "zh": "Rheinterrassen Köln 露台提供美食、热饮，可眺望科隆天际线。"
  },
  "https://komoedie-hamburg.de/familientheater/der-froschkoenig-kuessen-verboten | Der Froschkönig - Küssen verboten": {
-  "de": "Ein Frosch möchte am Ball der königlichen Familie teilnehmen, doch Prinzessin Dahlia ist von ihm nicht begeistert.",
-  "en": "A frog wants to join the royal family's ball, but Princess Dahlia is not impressed by him.",
-  "zh": "一只青蛙想参加王室舞会，但Dahlia公主对他并不感兴趣。",
-  "ages": [
-   6,
-   18
-  ],
-  "sha": "488fd9bc796b84c7"
+  "de": "Ein Frosch will beim Ball der Königsfamilie von Blumenau dabei sein, als Dahlias goldene Kugel in seinem Brunnen landet.",
+  "en": "A frog wishes to join the royal ball in Blumenau after Princess Dahlia's golden ball lands in his well.",
+  "zh": "青蛙想参加布卢梅瑙王室的舞会，公主达莉亚的金球落进了他的井里。",
+  "sha": "d80fc0898657c805"
  },
  "https://ludwigforum.de/event/lufonauten-museumsclub-fuer-kinder/ | Lufonauten - Museumsclub für Kinder": {
   "de": "Kinder erkunden das Museum, lernen Kunstwerke kennen und werden in der Kunstwerkstatt selbst künstlerisch aktiv.",
@@ -887,6 +937,11 @@
   "de": "Neun Künstler*innen gestalten je einen ehemaligen Privatraum des Schlosses Morsbroich mit temporären Installationen.",
   "en": "Nine artists turn former private rooms of Schloss Morsbroich into temporary installations.",
   "zh": "九位艺术家将Schloss Morsbroich的旧私人房间改造为临时装置艺术。"
+ },
+ "https://lust-auf-leverkusen.de/veranstaltung/der-nussknacker-ballett-in-zwei-akten/ | Der Nussknacker. Ballett in zwei Akten.": {
+  "de": "Ein italienisches Ensemble tanzt die Geschichte von Clara, die in der Weihnachtsnacht Figuren, Mäuse und einen Prinzen erlebt.",
+  "en": "An Italian ensemble dances Clara's Christmas night journey among living figures, fighting mice and a prince.",
+  "zh": "意大利舞团演绎克拉拉的圣诞夜之旅，她遇见会动的人偶、打斗的老鼠和一位王子。"
  },
  "https://lust-auf-leverkusen.de/veranstaltung/der-wald-und-seine-tiere-ausstellung/ | Der Wald und seine Tiere. Ausstellung.": {
   "de": "Die Ausstellung zeigt echte Exponate und vermittelt Wissen über Tiere und Lebensraum Wald.",
@@ -965,14 +1020,14 @@
   "zh": "展览展示了来自巴伐利亚的古生物化石以及一千多万年前的景观复原。"
  },
  "https://monsun.theater/veranstaltungen/annelieses-und-peterchens-mondfahrt | Annelieses und Peterchens Mondfahrt": {
-  "de": "Anneliese und Peterchen reisen mit Maikäfer Sumsemann zum Mond, um dessen verlorenes Beinchen zu holen.",
-  "en": "Anneliese and Peterchen travel with the beetle Sumsemann to the moon to fetch his lost little leg.",
-  "zh": "安内丽泽和彼得与金龟子松森曼一起去月亮上找回它丢失的小腿。",
+  "de": "Anneliese und Peterchen reisen mit Maikäfer Sumsemann in einer Winternacht zum Mond, um ein verlorenes Beinchen zu holen.",
+  "en": "Anneliese and Peterchen travel with beetle Sumsemann on a winter night to the moon to fetch a lost leg.",
+  "zh": "安内莉泽和小彼得与金龟子松森曼在冬夜前往月球，寻找丢失的一条小腿。",
   "ages": [
    5,
    18
   ],
-  "sha": "ff14d3a90d243288"
+  "sha": "248e7a0677905a7e"
  },
  "https://museen-tempelhof-schoeneberg.de/events/offenes-atelier-im-jugend-museum-36/ | Offenes Atelier im Jugend Museum": {
   "de": "Kinder können in der Kreativwerkstatt experimentieren, basteln und werkeln, etwa zum Thema Weltall, mit Mini-Gärten oder musizierenden Klapperschlangen.",
@@ -989,6 +1044,12 @@
   "en": "A lecture by Dr. Sabine von Mering about women in natural history.",
   "zh": "Sabine von Mering 博士的讲座，介绍自然史领域的女性。",
   "sha": "b3a85499e1961d8a"
+ },
+ "https://museumfrankfurt.senckenberg.de/de/kalender/ | Ferienführung: Senckenberg-Highlights": {
+  "de": "Übersichtsführung durch das Naturmuseum mit Geschichten zu ausgewählten Exponaten wie T. rex und Dodo.",
+  "en": "Overview tour of the natural history museum with stories about selected exhibits such as T. rex and Dodo.",
+  "zh": "参观自然博物馆的概览导览，讲解T. rex、渡渡鸟等精选展品的故事。",
+  "sha": "61e95e6fa2640117"
  },
  "https://museumfrankfurt.senckenberg.de/de/kalender/ | Senckenberg-Highlights": {
   "de": "Eine Führung vermittelt Geschichten und Hintergründe zu ausgewählten Museumsexponaten wie T. rex, Finnwal und Anakonda.",
@@ -1225,10 +1286,10 @@
   "sha": "bbb362041d3f0f61"
  },
  "https://visitessen.de/veranstaltungskalender/dornroeschen-e_101278414/?at=2026-12-15T15%3A00%3A00%2B01%3A00&date=2026-12-15 | Dornröschen": {
-  "de": "Ein Schauspiel nach dem Märchen Dornröschen: Prinz Owain bricht einen Fluch, trifft Feen und den Spinnenkönig.",
-  "en": "A stage version of Dornröschen in which Prince Owain breaks a curse and meets fairies and the Spider King.",
-  "zh": "舞台剧《Dornröschen》：Owain王子破除魔咒，遇见仙女和蜘蛛王。",
-  "sha": "1ac0c1609f8c490d"
+  "de": "Ein Schauspiel nach dem Märchen Dornröschen: Prinzessin Rose, ein Halbdrache und Prinz Owain bekämpfen einen Fluch.",
+  "en": "A stage play based on Dornröschen, where Princess Rose, a half-dragon and Prince Owain fight a curse.",
+  "zh": "根据童话《睡美人》改编的舞台剧，公主罗丝、半龙格里夫与王子欧文一起破除魔咒。",
+  "sha": "d6a8ae095ad4abd9"
  },
  "https://visitessen.de/veranstaltungskalender/dornroeschen-e_101278414/?at=2026-12-26T14%3A30%3A00%2B01%3A00&date=2026-12-26 | Dornröschen": {
   "de": "Eine moderne Bühnenfassung des Märchens: Prinzessin Rose, ein Halbdrache namens Gryff und Prinz Owain bestehen Abenteuer gegen einen Fluch.",
@@ -1339,6 +1400,29 @@
   "zh": "两部木偶剧：一部冬季童话《冰雪女王》，一部Paw Patrol恐龙冒险故事。",
   "sha": "c176ebb6597b1305"
  },
+ "https://visitessen.de/veranstaltungskalender/kombifuehrung-zeche-zollverein-e_100797353/?at=2026-12-19T11%3A45%3A00%2B01%3A00&date=2026-12-19 | Kombiführung Zeche Zollverein": {
+  "de": "Geführte Besichtigung der Zeche Zollverein, eines UNESCO-Welterbes, ab dem Besucherzentrum Ruhr.",
+  "en": "A guided tour of the Zeche Zollverein, a UNESCO World Heritage site, starting at the Besucherzentrum Ruhr.",
+  "zh": "导览参观 Zeche Zollverein 矿区（UNESCO 世界遗产），从 Besucherzentrum Ruhr 出发。",
+  "sha": "429b18903efd5f7f"
+ },
+ "https://visitessen.de/veranstaltungskalender/kombifuehrung-zeche-zollverein-e_100797353/?at=2026-12-20T11%3A45%3A00%2B01%3A00&date=2026-12-20 | Kombiführung Zeche Zollverein": {
+  "de": "Eine kombinierte Führung durch das UNESCO-Welterbe Zeche Zollverein.",
+  "en": "A combined guided tour of the Zollverein colliery, a UNESCO World Heritage site.",
+  "zh": "在联合国教科文组织世界遗产 Zeche Zollverein 矿区进行组合导览参观。",
+  "sha": "3b58b2cd3c0267cb"
+ },
+ "https://visitessen.de/veranstaltungskalender/kombifuehrung-zeche-zollverein-e_100797353/?at=2026-12-26T11%3A45%3A00%2B01%3A00&date=2026-12-26 | Kombiführung Zeche Zollverein": {
+  "none": true,
+  "read": 1,
+  "sha": "8cbb390cac5ebb00"
+ },
+ "https://visitessen.de/veranstaltungskalender/kombifuehrung-zeche-zollverein-e_100797353/?at=2026-12-27T11%3A45%3A00%2B01%3A00&date=2026-12-27 | Kombiführung Zeche Zollverein": {
+  "de": "Geführte Besichtigung der Zeche Zollverein, einem UNESCO-Welterbe.",
+  "en": "Guided tour of the Zollverein colliery, a UNESCO World Heritage site.",
+  "zh": "导览参观 Zeche Zollverein 煤矿遗址（UNESCO世界遗产）。",
+  "sha": "e36167432a839f69"
+ },
  "https://visitessen.de/veranstaltungskalender/kunstkaue-e_100587956/?at=2026-12-18T18%3A00%3A00%2B01%3A00&date=2026-12-18 | Kunstkaue": {
   "de": "Jugendliche probieren in einer Kreativwerkstatt verschiedene Materialien und Techniken aus: Zeichnen, Malen und Formen.",
   "en": "Young people try out different materials and techniques in a creative workshop: drawing, painting and shaping.",
@@ -1348,6 +1432,11 @@
    18
   ],
   "sha": "214eacfc34fbc861"
+ },
+ "https://visitessen.de/veranstaltungskalender/lustige-weihnachten-e_101418088/?at=2026-12-19T19%3A00%3A00%2B01%3A00&date=2026-12-19 | Lustige Weihnachten": {
+  "none": true,
+  "read": 1,
+  "sha": "8f423400b76bebae"
  },
  "https://visitessen.de/veranstaltungskalender/new-york-gospel-stars-tour-2026-2027-e_101336933/?at=2026-12-27T16%3A00%3A00%2B01%3A00&date=2026-12-27 | NEW YORK GOSPEL STARS - Tour 2026 / 2027": {
   "none": true,
@@ -1393,10 +1482,10 @@
   "sha": "d368541dd2d72bd5"
  },
  "https://visitessen.de/veranstaltungskalender/pact-cafe-e_100575973/?at=2026-12-16T15%3A00%3A00%2B01%3A00&date=2026-12-16 | PACT Café": {
-  "de": "Im Foyer der ehemaligen Waschkaue können Kinder frei spielen, mit Holzspielzeug, Büchern, Gesellschaftsspielen und Bastelmaterial.",
-  "en": "Children can play freely in the foyer of the former washhouse, with wooden toys, picture books, board games and craft materials.",
-  "zh": "孩子们可以在原洗浴房的门厅自由玩耍，有木制玩具、儿童书、桌游和手工材料。",
-  "sha": "12f5f143bf17d164"
+  "de": "Kinder spielen frei in einer Spiellandschaft mit Holzspielzeug, Kinderbüchern, Gesellschaftsspielen und Bastelmaterial.",
+  "en": "Children play freely in a play area with wooden toys, children's books, board games and craft materials.",
+  "zh": "孩子们可以在木质玩具、绘本、桌游和手工材料组成的游戏区自由玩耍。",
+  "sha": "d9d91e5045c6b7b5"
  },
  "https://visitessen.de/veranstaltungskalender/singkaue-e_101291858/?at=2026-12-15T19%3A00%3A00%2B01%3A00&date=2026-12-15 | SingKaue": {
   "none": true,
@@ -1423,15 +1512,15 @@
   "read": 1,
   "sha": "d8cdea1ca10a2136"
  },
+ "https://visitessen.de/veranstaltungskalender/tanzhommage-an-queen-e_100490726/?at=2026-12-28T19%3A30%3A00%2B01%3A00&date=2026-12-28 | Tanzhommage an Queen": {
+  "none": true,
+  "read": 1,
+  "sha": "66bfd94136ef6b8a"
+ },
  "https://visitessen.de/veranstaltungskalender/technik-fuehrung-e_101360800/?at=2026-12-19T13%3A00%3A00%2B01%3A00&date=2026-12-19 | Technik-Führung": {
   "none": true,
   "read": 1,
   "sha": "ed518df66ec83f51"
- },
- "https://visitessen.de/veranstaltungskalender/the-sarahbanda-a-cuban-christmas-e_101273233/?at=2026-12-14T20%3A00%3A00%2B01%3A00&date=2026-12-14 | The Sarahbanda A Cuban Christmas": {
-  "none": true,
-  "read": 1,
-  "sha": "cb67852d2e8e9486"
  },
  "https://visitessen.de/veranstaltungskalender/weihnachtsoratorium-e_101278580/?at=2026-12-18T19%3A30%3A00%2B01%3A00&date=2026-12-18 | Weihnachtsoratorium": {
   "none": true,
@@ -1464,11 +1553,6 @@
   "read": 1,
   "sha": "0c9ba534f75fe025"
  },
- "https://www.aachen.de/in-aachen-leben/kultur/musik-und-tanz/musikschule/ | Klassenvorspiel Klavier": {
-  "none": true,
-  "read": 1,
-  "sha": "aa916fae1bb63deb"
- },
  "https://www.aachen.de/in-aachen-leben/kultur/musik-und-tanz/musikschule/ | Klassenvorspiel Querflöte": {
   "none": true,
   "read": 1,
@@ -1484,6 +1568,32 @@
   "en": "Stalls sell organic fruit, vegetables, cheese, meat and bread, plus local honey and a food truck.",
   "zh": "摊位出售有机水果、蔬菜、奶酪、肉类和面包，还有本地蜂蜜和一辆餐车。",
   "sha": "391ce2350ab386f7"
+ },
+ "https://www.aachen.de/services/veranstaltungskalender/ | Italienisch-Deutsche Vorlesestunde + Bingospiel": {
+  "de": "Kinder hören ein Bilderbuch zuerst auf Italienisch, dann auf Deutsch, und spielen danach ein Bingo-Spiel über Italien.",
+  "en": "Children hear a picture book story first in Italian, then in German, and then play a Bingo game about Italy.",
+  "zh": "孩子们先听意大利语讲述的绘本故事，再听德语版本，然后玩关于意大利的宾果游戏。",
+  "ages": [
+   4,
+   18
+  ],
+  "sha": "d8b2bcc7e0ba9074"
+ },
+ "https://www.aachen.de/services/veranstaltungskalender/ | Musik mit Markus": {
+  "de": "Die Teilnehmenden hören Musik, singen gemeinsam und entdecken Rhythmik.",
+  "en": "Participants listen to music, sing together and discover rhythm.",
+  "zh": "参与者一起听音乐、唱歌，并探索节奏。",
+  "sha": "9bceb1534adce6f4"
+ },
+ "https://www.aachen.de/services/veranstaltungskalender/ | Märchenerzählstunde mit Maria: Der Weihnachtsmann aus Miami kommt versteckt in einem Brotkorb": {
+  "de": "Die Kinder erfinden gemeinsam mit Maria Riga eigene Märchen zu einem Thema, ganz ohne Vorlesen.",
+  "en": "Children invent their own fairy tales together with Maria Riga, without any reading aloud.",
+  "zh": "孩子们在Maria Riga的带领下一起编写自己的童话，不朗读故事。",
+  "ages": [
+   4,
+   18
+  ],
+  "sha": "8c2353ff5bd76776"
  },
  "https://www.aachen.de/services/veranstaltungskalender/ | Vorlesestunde": {
   "de": "Bei einer Vorlesestunde wird Kindern vorgelesen.",
@@ -1554,6 +1664,16 @@
   ],
   "sha": "3cfc3c0097a65fba"
  },
+ "https://www.akki-ev.de/event/die-lichtmaschinerie-mitmach-ausstellung-fuer-familien/2026-12-28/ | „Die Lichtmaschinerie!“ – Mitmach-Ausstellung für Familien": {
+  "de": "Kinder treten Pedale, bewegen Zahnräder und Räderwände, bemalen Scheiben mit einer Maschine und erleben Licht- und Klangmaschinen.",
+  "en": "Children pedal machines, turn gears and wheel walls, paint discs in a centrifugal machine, and experience light and sound effects.",
+  "zh": "孩子们踩踏板让齿轮和轮墙转动，在离心机器中绘制圆盘，并体验灯光和声音装置。",
+  "ages": [
+   5,
+   18
+  ],
+  "sha": "8ae4966b0b07c331"
+ },
  "https://www.alteoper.de/de/programm/aus-dem-leben-eines-viersaiters/19119 | Aus dem Leben eines Viersaiters": {
   "de": "Vier Cellisten spielen ein Familienkonzert über das Leben eines Viersaiters.",
   "en": "Four cellists perform a family concert about the life of a four-stringed instrument.",
@@ -1565,34 +1685,34 @@
   "sha": "92c7114843a94c7c"
  },
  "https://www.alteoper.de/de/programm/die-schneekonigin-schulkonzert/18943 | Die Schneekönigin - Schulkonzert": {
-  "de": "Kinder erleben das Märchen von Kai und Gerda, die auf der Suche nach ihrem Freund durch Schnee und Eis reist.",
-  "en": "Children watch the fairy tale of Kai and Gerda, who travels through snow and ice to search for her friend.",
-  "zh": "孩子们观看童话《雪女王》，小格尔达穿越冰雪寻找她的朋友小凯。",
+  "de": "Gerda macht sich auf, ihren Freund Kai aus dem Eispalast zu retten, und trifft unterwegs Räuberin, Prinzessin und Rentier.",
+  "en": "Gerda sets out to rescue Kai from the ice palace, meeting a robber girl, a princess and a reindeer.",
+  "zh": "格尔达出发去救好友凯，途中遇见强盗女孩、公主和驯鹿。",
   "ages": [
    5,
    18
   ],
-  "sha": "501ce19625fe10d3"
+  "sha": "d62462946d9344d2"
  },
  "https://www.alteoper.de/de/programm/die-schneekonigin/18942 | Die Schneekönigin": {
-  "de": "Musikalisches Märchen: Gerda macht sich auf die Suche nach ihrem Freund Kai, der von der Schneekönigin in den Eispalast gelockt wurde.",
-  "en": "A musical fairy tale in which Gerda sets out to rescue her friend Kai, who has been lured away by the Snow Queen.",
-  "zh": "音乐童话：格尔达踏上旅程，去救被雪王后诱到冰宫的朋友凯。",
+  "de": "Gerda sucht ihren Freund Kai, der vom Eis der Schneekönigin gefangen ist, und trifft dabei Räuberin, Prinzessin und Rentier.",
+  "en": "Gerda searches for her friend Kai, captured by the Snow Queen, meeting a robber girl, a princess and a reindeer.",
+  "zh": "小格尔达去寻找被雪女王困住的朋友凯，途中遇到强盗女孩、公主和驯鹿。",
   "ages": [
    5,
    18
   ],
-  "sha": "ed29591443d9411e"
+  "sha": "a10ee695000f45a5"
  },
  "https://www.alteoper.de/de/programm/die-schneekonigin/18945 | Die Schneekönigin": {
-  "de": "Gerda sucht Kai, den die Schneekönigin in den Eispalast lockte, und trifft ein Räubermädchen, eine Prinzessin und ein Rentier.",
-  "en": "Gerda searches for Kai, lured away by the Snow Queen, and meets a robber girl, a princess and a reindeer.",
-  "zh": "格尔达寻找被雪女王引入冰宫的卡伊，途中遇到强盗女孩、公主和驯鹿。",
+  "de": "Ein Musiktheater erzählt das Märchen: Gerda macht sich auf die Suche nach ihrem Freund Kai, eine Krähe führt durch die Handlung.",
+  "en": "A musical fairy tale in which Gerda sets out to find her friend Kai, with a crow guiding the story.",
+  "zh": "音乐童话讲述格尔达踏上旅程寻找好友凯，一只乌鸦一路引导故事。",
   "ages": [
    5,
    18
   ],
-  "sha": "6ee308aab842e60d"
+  "sha": "ac25bcf22d10177b"
  },
  "https://www.alteoper.de/de/programm/die-schneekonigin/18947 | Die Schneekönigin": {
   "de": "Gerda reist durch Schnee und Eis, um ihren Freund Kai aus dem Eispalast zu retten, begleitet von einer Krähe.",
@@ -1665,425 +1785,6 @@
    18
   ],
   "sha": "b4c1a339f505ff95"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=131989 | Spandauer Weihnachtsmarkt - Markt - Altstadt Spandau": {
-  "none": true,
-  "read": 1,
-  "sha": "e1d3eff3cc2d04e8"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=145957 | Vorlesestunde in der Bibliothek im Märkischen Viertel": {
-  "de": "Kinder hören in der Bibliothek vorgelesene Geschichten.",
-  "en": "Children listen to stories read aloud in the library.",
-  "zh": "孩子们在图书馆里听人朗读故事。",
-  "ages": [
-   4,
-   8
-  ],
-  "sha": "9b55d7e07cb9e848"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=168990 | Zitadelle Spandau - Fünf Museen 365 Tage im Jahr für Sie geöffnet": {
-  "none": true,
-  "read": 1,
-  "sha": "d177c960611970f2"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=233200 | Spielenachmittag": {
-  "de": "Offener Spielenachmittag in der Kinderbibliothek mit Brettspielen und Lego, bei dem alle mitspielen können.",
-  "en": "Open games afternoon in the children's library with board games and Lego, where everyone can join in.",
-  "zh": "儿童图书馆的开放式游戏下午，有桌游和乐高，大家都可以参加。",
-  "ages": [
-   3,
-   18
-  ],
-  "sha": "e5f524999e4402fe"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=240049 | Vorlesezeit mit Lesewelt e.V.": {
-  "de": "Vorlesende lesen montags Kindern aus Büchern vor, um die Freude am Lesen zu wecken.",
-  "en": "Volunteer readers read aloud from books to children on Mondays, to encourage a love of reading.",
-  "zh": "志愿朗读者每周一为孩子朗读书籍，培养他们的阅读兴趣。",
-  "sha": "3d545b584326a995"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=241924 | Kamishibai Erzähltheater": {
-  "de": "Kinder hören Geschichten im Kamishibai-Erzähltheater, abwechselnd auf Deutsch und mehrsprachig.",
-  "en": "Children listen to stories told with kamishibai picture theatre, alternately in German and in several languages.",
-  "zh": "孩子们在Kamishibai绘本剧场中听故事，故事轮流用德语和多种语言讲述。",
-  "sha": "5cb3387243034bfa"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=242011 | Bilderbuchkino": {
-  "de": "Geschichten aus Bilderbüchern werden erzählt, im Veranstaltungsraum als Bilderbuchkino oder als Papierkino (Kamishibai).",
-  "en": "Stories from picture books are told, either as a picture book cinema in the event room or as Kamishibai paper theatre.",
-  "zh": "讲述绘本故事，在活动室以绘本电影或纸剧场（Kamishibai）形式呈现。",
-  "ages": [
-   4,
-   18
-  ],
-  "sha": "4ab5eafdb3d75f55"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=242077 | Family & Friends Gaming in der Bibliothek": {
-  "none": true,
-  "read": 1,
-  "sha": "64f1f811051fca49"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=246283 | Ausstellung - AUF SCHMALEM WEG": {
-  "none": true,
-  "read": 1,
-  "sha": "447aa666ab884a36"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=261886 | Volleyball V": {
-  "none": true,
-  "read": 1,
-  "sha": "325d5fe861fbf835"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=266308 | Drinnen oder Draußen Spielen": {
-  "de": "Im Sommer draußen auf dem Vorplatz, im Winter drinnen mit Lego und Robotern gemeinsam spielen.",
-  "en": "Children play together outdoors on the forecourt in summer and indoors with Lego and robots in winter.",
-  "zh": "孩子们夏季在Bibliothek am Luisenbad图书馆前广场玩耍，冬季室内玩乐高和机器人。",
-  "sha": "5d7b7c17cd834a53"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=267751 | Vorlesestunde in der Bibliothek am Schäfersee": {
-  "de": "Kinder hören vorgelesene Geschichten.",
-  "en": "Children listen to stories being read aloud.",
-  "zh": "孩子们聆听朗读的故事。",
-  "ages": [
-   4,
-   12
-  ],
-  "sha": "85814927eaeed815"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=267922 | Bastel-Montag": {
-  "none": true,
-  "read": 1,
-  "sha": "4f69f593038d4bb6"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=270247 | Coding & Co.": {
-  "de": "Kinder nehmen an MINT-Workshops teil, zum Beispiel mit den Programmierrobotern BlueBots oder mit Osmo.",
-  "en": "Children take part in STEM workshops, for example with the programmable BlueBots robots or with Osmo.",
-  "zh": "孩子们参加MINT工作坊，例如使用可编程机器人BlueBots或Osmo。",
-  "ages": [
-   6,
-   18
-  ],
-  "sha": "22cba8b523566fc7"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=273964 | MitSpielen: Gaming Lounge in der Bibliothek am Luisenbad": {
-  "de": "Kinder und Jugendliche entwickeln selbstbestimmt Games und Spiele, medienpädagogisch begleitet.",
-  "en": "Children and young people develop their own games and play, supported by media educators.",
-  "zh": "孩子和青少年在媒体教育人员指导下自主开发游戏和玩耍。",
-  "ages": [
-   6,
-   18
-  ],
-  "sha": "a757a92b75877242"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=275797 | Makerspace in der Ehm-Welk-Bibliothek": {
-  "de": "Kinder können in der Bibliothek mit LEGO oder Brettspielen gemeinsam spielen; digitales Gaming ist später geplant.",
-  "en": "Children can play together with LEGO or board games; digital gaming is planned for later.",
-  "zh": "孩子们可以在 Ehm-Welk-Bibliothek 图书馆一起玩 LEGO 或桌游，电子游戏之后会提供。",
-  "sha": "8b8b61bb7a99997d"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=276031 | Wir lesen vor": {
-  "de": "Ehrenamtliche Vorleserinnen lesen jungen Zuhörerinnen und Zuhörern aus Büchern vor.",
-  "en": "Volunteer readers read books aloud to young listeners.",
-  "zh": "志愿者朗读员为年幼的听众朗读书籍。",
-  "sha": "0ba747cc36ce6b95"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=276079 | Sven liest: Alice im Wunderland": {
-  "de": "Sven liest aus dem Buch „Alice im Wunderland“ vor.",
-  "en": "Sven reads aloud from the book “Alice in Wonderland”.",
-  "zh": "Sven朗读《爱丽丝梦游仙境》。",
-  "sha": "b41bcb0a2a0cf4fb"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=277576 | Erzählzeit in der Dietrich-Bonhoeffer-Bibliothek": {
-  "de": "Kinder hören spannende, lustige und bunte Geschichten aus Bilderbüchern und sehen die Illustrationen auf einem Smartboard.",
-  "en": "Children hear exciting, funny and colourful stories from picture books and see the illustrations on a smartboard.",
-  "zh": "孩子们听绘本里的有趣故事，并在智能电子白板上观赏插图。",
-  "sha": "e2926df8e491c552"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=279103 | Weihnachten in Hogwarts": {
-  "de": "Kinder spielen, rätseln und basteln in der verzauberten Bibliothek, die als weihnachtliches Hogwarts gestaltet ist.",
-  "en": "Children play games, solve puzzles and craft in a Christmas-themed Hogwarts library, meeting the talking hat.",
-  "zh": "孩子们在圣诞主题的霍格沃茨图书馆里玩游戏、解谜和手工制作，还能见到会说话的分院帽。",
-  "ages": [
-   8,
-   12
-  ],
-  "sha": "baf1af18af181f37"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=281089 | Wanderausstellung „Neu-Hohenschönhausen im Miniaturformat“": {
-  "de": "Eine Wanderausstellung zeigt Neu-Hohenschönhausen als Modell aus Klemmbausteinen sowie Bilder und Informationstafeln.",
-  "en": "An exhibition shows Neu-Hohenschönhausen as a model built from building bricks, plus pictures and information boards.",
-  "zh": "积木搭建的Neu-Hohenschönhausen街区模型及图片、信息展板。",
-  "sha": "01a9c9c2de0ac860"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=281773 | Ausstellung Furore": {
-  "none": true,
-  "read": 1,
-  "sha": "76bce5995d7498ab"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=285598 | \"Klingel bei Anna\" - Ausstellung 100 Jahre queeres Leben in Lichtenberg": {
-  "none": true,
-  "read": 1,
-  "sha": "225dc77111841bc5"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=287083 | Kissi-CHOR: Cantate! – Chormusik im Advent": {
-  "none": true,
-  "read": 1,
-  "sha": "54a5e95ca0628ff5"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=287107 | Vorlesen und Erzählen mit ehrenamtlichen Vorleser*innen in der Philipp-Schaeffer-Bibliothek": {
-  "de": "Ehrenamtliche Vorleser*innen lesen Kindern vor und entdecken mit ihnen gemeinsam Bücher.",
-  "en": "Volunteer readers read aloud to children and explore books together.",
-  "zh": "志愿朗读者为孩子朗读，并与他们一起探索书籍。",
-  "ages": [
-   0,
-   12
-  ],
-  "sha": "92cc059501b337b6"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=287146 | 5 Ausstellungen ........................................... im ZAK - Zentrum für Aktuelle Kunst -": {
-  "none": true,
-  "read": 1,
-  "sha": "3cc1c80876314a71"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=288572 | Oliver Grammel - Hokus, Pokus, Weihnachtszauberei!": {
-  "de": "Ein Zauberer zeigt eine Weihnachts-Zaubershow zum Mitmachen, bei der gemeinsam ein Weihnachtsbaum verzaubert wird.",
-  "en": "A magician performs an interactive Christmas magic show in which the group magically decorates a Christmas tree together.",
-  "zh": "魔术师表演圣诞魔术秀，孩子们可以一起参与，共同施展魔法装饰圣诞树。",
-  "ages": [
-   3,
-   18
-  ],
-  "sha": "d6a7b46629042d27"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=289088 | Bilderbuchkino in der Stadtteilbibliothek Reinickendorf-West": {
-  "none": true,
-  "read": 1,
-  "sha": "0df94a38c132ae13"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=289127 | Hausaufgabenhilfe für die 1.-10. Klasse („Lern mit mir!“)": {
-  "de": "Kinder bekommen im Gruppenarbeitsraum Hilfe bei ihren Hausaufgaben und lernen in ruhiger Atmosphäre.",
-  "en": "Children get help with their homework and study in a quiet atmosphere in the group work room.",
-  "zh": "孩子们在Schiller-Bibliothek图书馆的安静工作室里获得作业辅导并学习。",
-  "sha": "d2320588a58b4341"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=289133 | Hausaufgabenhilfe für die 3.-6. Klasse": {
-  "de": "In der Kinderbibliothek bekommen Kinder Hilfe bei ihren Hausaufgaben und können in ruhiger Atmosphäre lernen.",
-  "en": "In the children's library, children get help with their homework and can study in a quiet atmosphere.",
-  "zh": "孩子们在儿童图书馆获得作业帮助，并可在安静的环境中学习。",
-  "sha": "1da49e40aff90542"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=289247 | Ausstellung „Frauenarbeit – Frauenalltag – Frauenrechte“, ein Ausstellungsprojekt mit Zeitzeuginnen aus Brandenburg in der Bibliothek Schöneberg": {
-  "de": "Ausstellung über Frauenarbeit, Frauenalltag und Frauenrechte mit Zeitzeuginnen aus Brandenburg.",
-  "en": "Exhibition on women's work, everyday life and rights, with contemporary witnesses from Brandenburg.",
-  "zh": "展览讲述女性工作、日常生活和女性权利，有来自勃兰登堡的时代见证人参与。",
-  "sha": "62200611244be40b"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=290333 | Ausstellung: \"Aufbruch\" – Interpretationen der „Dienstagsmaler:innen“": {
-  "none": true,
-  "read": 1,
-  "sha": "c8a89ef88787d511"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=290372 | Ausstellung: \"Monochrome Melancholie – Stille sichtbar machen\" von Eberhard Hollerbach": {
-  "none": true,
-  "read": 1,
-  "sha": "d2ad4e85549d44da"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=291119 | Die Lese-Lustigen – Neuer Lese-Kreis in der Humboldt-Bibliothek": {
-  "none": true,
-  "read": 1,
-  "sha": "78605364e66c5d09"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=291289 | Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos": {
-  "none": true,
-  "read": 1,
-  "sha": "87bcf7b4568d6001"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=292501 | KONZERT -The Swinging Hermlins": {
-  "none": true,
-  "read": 1,
-  "sha": "4d9d3a37f5f26e16"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=293527 | DENKMAL UM. georgia Krawiec": {
-  "none": true,
-  "read": 1,
-  "sha": "232fb964cea340b3"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=294217 | Ausstellung \"Future Archives / Archive Futures\" - Kunstverein Tiergarten e. V. in der rk-Galerie": {
-  "none": true,
-  "read": 1,
-  "sha": "5ad8917d56586097"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=294277 | Ausstellung: \"Wir Marzahner - Eine fotografische Liebeserklärung\" von Asger Hunov": {
-  "none": true,
-  "read": 1,
-  "sha": "50982367b7aa5343"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=294442 | Ausstellungseröffnung: Helmut Frelke | Holzmanifestationen": {
-  "de": "Ausstellung mit Tafelbildern, die aus der Maserung edler Hölzer entstanden sind.",
-  "en": "An exhibition of panel paintings made from the grain of precious woods.",
-  "zh": "展出由珍贵木材纹理创作的木板画。",
-  "sha": "eebbbd1ecb62cd6c"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=294847 | DISSOLUTIONS—Julius Pristauz": {
-  "none": true,
-  "read": 1,
-  "sha": "850d5b369b50f305"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=295247 | Giacometti. Figur. Raum": {
-  "none": true,
-  "read": 1,
-  "sha": "6091d8529a2c9dec"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=295310 | Mini-WM Handball Grundschulen (Vorrunde)": {
-  "none": true,
-  "read": 1,
-  "sha": "1445027de0f1ed8c"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=295376 | Ausstellung -NEBENBÜHNE – Fotografien kurz vor dem Auftritt": {
-  "de": "Die Ausstellung zeigt Fotografien, die kurz vor einem Auftritt entstanden sind.",
-  "en": "The exhibition shows photographs taken shortly before a performance.",
-  "zh": "展出演出前不久拍摄的照片。",
-  "sha": "ec9635c98f91dec5"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=296585 | Krabbelgruppe „Büchermäuse“": {
-  "de": "Eltern tauschen sich in den Räumen der Bibliothek aus, Kleinkinder können altersgerechte Spielzeuge nutzen.",
-  "en": "Parents exchange ideas in the library rooms while toddlers can play with age-appropriate toys.",
-  "zh": "家长在图书馆房间里交流，幼儿可以玩适合其年龄的玩具。",
-  "ages": [
-   0,
-   2
-  ],
-  "sha": "4ffd71e045a48d03"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=296810 | Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg": {
-  "de": "Kinder können Bilder eines Malwettbewerbs ansehen, die zeigen, wie sie sich ihre Stadt wünschen.",
-  "en": "Children can see paintings from a competition showing how they would like their city to be.",
-  "zh": "孩子们可以看到儿童绘画比赛的作品，画的是他们心目中理想的城市。",
-  "sha": "e67ed1e068d2e6a0"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=296864 | Ausstellungseröffnung: Zeitlose Momente-Hochzeiten aus alten Familienalben": {
-  "de": "Eine Ausstellung zeigt historische Hochzeitsfotos aus privaten Familienalben aus Berlin-Kaulsdorf bis 1976.",
-  "en": "An exhibition shows historical wedding photos from private family albums in Berlin-Kaulsdorf up to 1976.",
-  "zh": "展览展示Kaulsdorf街区家庭相册中1976年前的历史婚礼照片。",
-  "sha": "ec3e2b4d44333c3a"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=297845 | Lebendiger Adventskalender": {
-  "none": true,
-  "read": 1,
-  "sha": "816ceae78e770fab"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=297914 | Schüler:innenvorspiel der Violinenklasse": {
-  "none": true,
-  "read": 1,
-  "sha": "d12a5f337bbff54d"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=298058 | Kinder Kinder": {
-  "de": "Ausstellung mit Fotografien von Kindern, aufgenommen in Conakry und in der Umgebung der Fotokünstler.",
-  "en": "An exhibition of photographs of children, taken in Conakry and in the artists' surroundings.",
-  "zh": "展览展示摄影师拍摄的儿童照片，包括在科纳克里和周边拍摄的孩子。",
-  "sha": "0740d87c82e2ea59"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=298196 | Sonnenblumen-Berlin: Malen mit Kindern": {
-  "de": "Kinder malen in Malkursen und entwickeln dabei ihre kreativen Fähigkeiten.",
-  "en": "Children take part in painting courses and develop their creative skills.",
-  "zh": "孩子们参加绘画课程，培养创造力。",
-  "ages": [
-   6,
-   13
-  ],
-  "sha": "67aabdb77cc73932"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=298493 | Soldiner Kiez Adventskalender": {
-  "de": "Kinder sammeln Stempel bei Aktionen im Kiez, etwa Basteln, LEGO-Werkstatt und Kinofilme.",
-  "en": "Children collect stamps at activities across the Kiez, including crafts, a LEGO workshop and cinema screenings.",
-  "zh": "孩子们参加街区各处的活动收集印章，活动包括手工、乐高工坊和电影放映。",
-  "sha": "43bd28f75db9fb2d"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=298496 | Schiller Adventskalender": {
-  "de": "Kinder suchen jeden Tag einen versteckten Weihnachtswichtel in der Bibliothek und erhalten bei einem Fund ein kleines Adventskalendertütchen.",
-  "en": "Children search the library every day for a hidden Christmas elf and receive a small advent calendar bag when they find it.",
-  "zh": "孩子们每天在图书馆里寻找藏起来的圣诞小精灵，找到后可以获得一个小小的降临节日历袋。",
-  "ages": [
-   2,
-   12
-  ],
-  "sha": "abda05025bdaacab"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=298718 | Weihnachtliche Bastelei": {
-  "de": "Kinder basteln Weihnachtsbaumschmuck und hören danach eine passende Vorlesegeschichte.",
-  "en": "Children make Christmas tree decorations themselves and then listen to a matching story reading.",
-  "zh": "孩子们自己动手制作圣诞树装饰，之后听一段应景的故事朗读。",
-  "ages": [
-   4,
-   18
-  ],
-  "sha": "44e75f27744c0d69"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=298940 | Musizierstunde in der Bibliothek": {
-  "none": true,
-  "read": 1,
-  "sha": "6320389bc3923e5d"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=299111 | Vorlesen in der Bibliothek": {
-  "de": "Kinder sehen auf der Leinwand ein Bilderbuch, das passend zur Gruppe ausgewählt wird.",
-  "en": "Children watch a picture book shown on a screen, chosen to suit the group of the day.",
-  "zh": "孩子们在屏幕上观看一本绘本，书目会根据当天的小组选定。",
-  "ages": [
-   3,
-   18
-  ],
-  "sha": "dfa9d2188a309309"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=299177 | Kleine Schillerei": {
-  "de": "Kinder können kreativ sein, spielen und Sprache entdecken.",
-  "en": "Children can be creative, play and discover language.",
-  "zh": "孩子们可以发挥创意、玩耍，并探索语言。",
-  "ages": [
-   0,
-   12
-  ],
-  "sha": "c9c33893e1d2a248"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=299363 | Ausstellung „Wohnen in Berlin“": {
-  "none": true,
-  "read": 1,
-  "sha": "b2cdaa9b60bcf2db"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=299657 | Ausstellung \"Hunde.Leben.Kotti. – 28 Hunde rund um das Kottbusser Tor\"": {
-  "none": true,
-  "read": 1,
-  "sha": "6114f5502d2015aa"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=299732 | ZEITSPRUNG - Beats & Moves": {
-  "none": true,
-  "read": 1,
-  "sha": "9f09f7d62e4b1ec6"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=300002 | Der lebendige Kiez-Adventskalender mit Elke Querbeet": {
-  "none": true,
-  "read": 1,
-  "sha": "fb829e241debae3e"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=300029 | Kamishibai in der Stadtteilbibliothek Lankwitz": {
-  "de": "Bilderbuchklassiker und neuere Literatur werden mit dem japanischen Papiertheater Kamishibai gezeigt und vorgelesen.",
-  "en": "Picture book classics and newer literature are read aloud and shown with Kamishibai, a Japanese paper theatre.",
-  "zh": "用日本纸芝居（Kamishibai）讲述并展示经典绘本和较新的文学作品。",
-  "sha": "bb9d043f35f6c982"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=300503 | ENTFÄLLT: VR für Familien in der Bibliothek Schöneberg": {
-  "de": "Familien lernen, wie VR funktioniert, und erleben interaktive Welten in virtuellen Umgebungen.",
-  "en": "Families learn how VR works and try interactive experiences in virtual worlds.",
-  "zh": "家人了解VR的工作原理，体验互动式的虚拟世界。",
-  "ages": [
-   8,
-   18
-  ],
-  "sha": "8d2cc65b9667ed6b"
- },
- "https://www.berlin.de/land/kalender/index.php?detail=300506 | Wunschbaum-Aktion in der Bibliothek Schöneberg": {
-  "de": "Besucherinnen und Besucher können im Foyer der Bibliothek Wünsche ukrainischer Kinder vom Wunschbaum erfüllen und Geschenke abgeben.",
-  "en": "Visitors can fulfil wishes of Ukrainian children from a wish tree in the library foyer by donating gifts.",
-  "zh": "参观者可以从大厅的许愿树上选取乌克兰儿童的愿望并捐赠礼物。",
-  "sha": "b11ea2af6a1aeaef"
  },
  "https://www.bonn.de/veranstaltungskalender/veranstaltungen/hauptkalender/bonn-information/bonn-zu-fuss-entdecken.php | Bonn zu Fuß entdecken": {
   "de": "Ein geführter Rundgang zu Fuß durch das Bonner Stadtzentrum führt zu historischen Sehenswürdigkeiten bis zum Beethoven-Geburtshaus.",
@@ -2770,22 +2471,6 @@
    18
   ],
   "sha": "4a670987a7093ed0"
- },
- "https://www.buecherhallen.de/elbvororte-termin/maexchens-kasperltheater-spielt-der-kleine-drache-rettet-weihnachten/datum/20261214.html | Mäxchens Kasperltheater spielt \"Der kleine Drache rettet Weihnachten\"": {
-  "de": "Das Kasperltheater Mäxchen zeigt das Stück „Der kleine Drache rettet Weihnachten“.",
-  "en": "Mäxchen's Kasperl puppet theatre performs the play \"The Little Dragon Saves Christmas\".",
-  "zh": "Mäxchens Kasperltheater 上演木偶戏《小龙拯救圣诞节》。",
-  "sha": "e366c521196733d5"
- },
- "https://www.buecherhallen.de/elbvororte-termin/maexchens-kaspertheater-spielt-der-kleine-drache-rettet-weihnachten/datum/20261214.html | Mäxchens Kaspertheater spielt \"Der kleine Drache rettet Weihnachten\"": {
-  "de": "Kasper will dem kranken Weihnachtsmann helfen und geht mit Hilfe der Kinder in den Drachenwald.",
-  "en": "Kasper tries to help the sick Santa Claus and goes into the Drachenwald with the children's help.",
-  "zh": "卡斯珀在孩子们的帮助下前往Drachenwald，为生病的圣诞老人想办法。",
-  "ages": [
-   4,
-   18
-  ],
-  "sha": "7cdac651c71a2f30"
  },
  "https://www.buecherhallen.de/elbvororte-termin/weihnachtliche-bastelstunde/datum/20261219.html | Weihnachtliche Bastelstunde": {
   "de": "Kinder basteln Baumschmuck aus Filz und stempeln Geschenkanhänger und Weihnachtspapier.",
@@ -3633,9 +3318,10 @@
   "sha": "13c917604317bc48"
  },
  "https://www.buecherhallen.de/zentralbibliothek-termin/kinderkino-am-sonntag-21377/datum/20261227.html | Kinderkino am Sonntag": {
-  "none": true,
-  "read": 1,
-  "sha": "8bc3904eea865703"
+  "de": "Kinder sehen in der Kinderbibliothek einen Film, das Traumhaus wird dafür zum Filmhaus.",
+  "en": "Children watch a film in the children's library, where the Traumhaus becomes a Filmhaus.",
+  "zh": "孩子们在Zentralbibliothek的儿童图书馆观看一部电影，Traumhaus变成“Filmhaus”。",
+  "sha": "d822fc6ea4ad26a2"
  },
  "https://www.buecherhallen.de/zentralbibliothek-termin/medien-kids-am-samstag/datum/20261219.html | Medien-Kids am Samstag": {
   "de": "Kinder tüfteln an Robotik und Programmieren oder erleben ein wechselndes Programm mit Bilderbuchkino und Basteln.",
@@ -3787,29 +3473,33 @@
   "zh": "参与者进行化学反应，检测食品中是否含有淀粉、蛋白质或糖。",
   "sha": "57e2213464e98e95"
  },
+ "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/redoxreaktionen#2026-12-15T14:00:00+01:00 | Redoxreaktionen": {
+  "de": "Kinder beobachten Farbspiele von Metallen und bauen einen eigenen Stromkreis, um Redoxreaktionen praktisch zu erleben.",
+  "en": "Children observe colourful reactions of metals and build their own electric circuit to experience redox reactions hands-on.",
+  "zh": "孩子们观察金属的彩色反应，并搭建自己的电路，亲手体验氧化还原反应。",
+  "ages": [
+   10,
+   18
+  ],
+  "sha": "c85ac29acb82a01b"
+ },
  "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/roboter-in-der-landwirtschaft#2026-12-15T11:00:00+01:00 | Roboter in der Landwirtschaft": {
   "de": "Ein Roboterhund führt durch die Ausstellung und zeigt autonomes Melken, Feldroboter und Vorführungen.",
   "en": "A robot dog guides visitors through the agriculture exhibition, showing autonomous milking, field robots and demonstrations.",
   "zh": "机器人狗带领参观农业展区，展示自动挤奶、田间机器人和表演。",
   "sha": "1ae62c4d27db4764"
  },
- "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/weihnachtsrallye-im-museum#2026-12-14T09:00:00+01:00 | Weihnachtsrallye im Museum": {
-  "de": "Kinder beantworten Rätselfragen und lösen kleine Mitmachaufgaben bei einer Rallye durch mehrere Ausstellungen.",
-  "en": "Children answer puzzling questions and do small hands-on tasks on a rally through several exhibitions.",
-  "zh": "孩子们在一次穿越多个展区的闯关活动中回答谜题并完成小型动手任务。",
-  "sha": "f18552c8e0aa87a2"
- },
  "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/weihnachtsrallye-im-museum#2026-12-15T09:00:00+01:00 | Weihnachtsrallye im Museum": {
-  "de": "Kinder lösen auf einer Rallye durch viele Ausstellungen 11 Rätselaufgaben mit kleinen Mitmachaufgaben.",
-  "en": "Children solve 11 riddle questions and small hands-on tasks on a rally through many exhibitions.",
-  "zh": "孩子们在博物馆各展区边走边解答11道谜题，并完成小型动手任务。",
-  "sha": "33334b82bceff9b4"
+  "de": "Kinder beantworten auf einer Rallye durch viele Ausstellungen Rätselfragen und lösen kleine Mitmachaufgaben.",
+  "en": "Children walk through many exhibitions, answering quiz questions and doing small hands-on tasks.",
+  "zh": "孩子们边参观多个展区，边回答问题并完成小型动手任务。",
+  "sha": "7e69ca0e8da314b3"
  },
  "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/weihnachtsrallye-im-museum#2026-12-16T09:00:00+01:00 | Weihnachtsrallye im Museum": {
-  "de": "Kinder beantworten Fragen und lösen kleine Mitmachaufgaben bei einer Rallye durch mehrere Ausstellungen.",
-  "en": "Children answer quiz questions and do small hands-on tasks on a rally through several exhibitions.",
-  "zh": "孩子们在Deutsches Museum的多个展区回答问题并完成小小的动手任务。",
-  "sha": "105bfd85a284bbf1"
+  "de": "Kinder gehen durch mehrere Ausstellungen, beantworten knifflige oder lustige Fragen und lösen kleine Mitmachaufgaben.",
+  "en": "Children walk through several exhibitions, answering tricky or funny questions and doing small hands-on tasks.",
+  "zh": "孩子们穿行多个展览，回答有趣的问题并完成小小的动手任务。",
+  "sha": "7e69ca0e8da314b3"
  },
  "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/weihnachtsrallye-im-museum#2026-12-17T09:00:00+01:00 | Weihnachtsrallye im Museum": {
   "de": "Besucher lösen auf einer Rallye durch viele Ausstellungen 11 Rätselaufgaben mit kleinen Mitmachaufgaben.",
@@ -3860,10 +3550,16 @@
   "sha": "33334b82bceff9b4"
  },
  "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/weihnachtsrallye-im-museum#2026-12-27T09:00:00+01:00 | Weihnachtsrallye im Museum": {
-  "de": "Kinder lösen auf einem Fragebogen Rätsel und entdecken Ausstellungsstücke quer durch das Museum.",
-  "en": "Children solve riddles from a questionnaire while exploring the whole museum.",
-  "zh": "孩子们按照问卷解答谜题，在博物馆各处探索。",
-  "sha": "15392fedbf259029"
+  "de": "Kinder lösen auf einer Rallye 11 Rätsel und kleine Mitmachaufgaben quer durch viele Ausstellungen.",
+  "en": "Children solve 11 riddles and small hands-on tasks while touring many exhibitions with a rally sheet.",
+  "zh": "孩子们凭答题卡完成11道谜题和小型动手任务，穿行多个展厅。",
+  "sha": "7e69ca0e8da314b3"
+ },
+ "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/weihnachtsrallye-im-museum#2026-12-28T09:00:00+01:00 | Weihnachtsrallye im Museum": {
+  "de": "Kinder beantworten Rätselfragen und lösen kleine Mitmachaufgaben in verschiedenen Ausstellungen des Museums.",
+  "en": "Children answer quiz questions and do small hands-on tasks across several exhibitions in the museum.",
+  "zh": "孩子们在 Deutsches Museum 的多个展区回答谜题并完成小型动手任务。",
+  "sha": "7e69ca0e8da314b3"
  },
  "https://www.dhaus.de/home/junges-schauspiel/ | Das NEINhorn": {
   "none": true,
@@ -3871,14 +3567,14 @@
   "sha": "6e54bffd63b6ec1e"
  },
  "https://www.dhaus.de/home/junges-schauspiel/ | Der Hobbit": {
-  "de": "Bühnenstück nach J. R. R. Tolkiens Roman „Der Hobbit“, gespielt vom Jungen Schauspiel.",
-  "en": "A stage play adapting J. R. R. Tolkien's novel The Hobbit, performed by Junges Schauspiel.",
-  "zh": "根据J. R. R. 托尔金小说《霍比特人》改编的舞台剧，由Junges Schauspiel演出。",
+  "de": "Auf der Bühne wird Tolkiens Roman „Der Hobbit“ als Schauspiel für Kinder und Familien gespielt.",
+  "en": "A stage play adapts Tolkien's novel „The Hobbit“ as a family performance for children.",
+  "zh": "舞台剧改编托尔金的小说《霍比特人》，面向儿童和家庭观众。",
   "ages": [
    6,
    18
   ],
-  "sha": "a9f469300e375724"
+  "sha": "287e6cdcd5a564ed"
  },
  "https://www.dhaus.de/home/junges-schauspiel/ | Die Tür": {
   "none": true,
@@ -3916,14 +3612,10 @@
   "sha": "afb303ca018cc4d4"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/201-der-nussknacker | Der Nussknacker": {
-  "de": "Tänzerinnen und Tänzer führen das Ballett Der Nussknacker von John Neumeier auf, begleitet von den Symphonikern Hamburg.",
-  "en": "Dancers perform John Neumeier's ballet Der Nussknacker, accompanied live by the Symphoniker Hamburg.",
-  "zh": "舞者在 Staatsoper 演出 John Neumeier 的芭蕾舞剧 Der Nussknacker，由汉堡交响乐团现场伴奏。",
-  "ages": [
-   8,
-   18
-  ],
-  "sha": "fbe00ac7f9512769"
+  "de": "Auf ihrem 12. Geburtstag nimmt Ballettmeister Drosselmeier Marie ins Hoftheater, wo sie mit dem Kadetten Günther tanzt.",
+  "en": "On her 12th birthday, Marie is taken to the Hoftheater by Drosselmeier and dances with cadet Günther.",
+  "zh": "玛丽12岁生日后，德罗塞尔迈尔带她去Hoftheater，她与军校生金特尔一起跳舞。",
+  "sha": "8d111ac47a0127f3"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/akustik-session-dren_copy_copy_copy | AKUSTIK SESSION DÜREN": {
   "de": "Ein offener Treff im KOMM für alle, die selbst Musik machen wollen.",
@@ -4043,28 +3735,10 @@
   "en": "Children enjoy various play and movement activities while fathers connect and chat.",
   "zh": "孩子们体验各种玩耍和活动的机会，父亲们则相互交流。"
  },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/147264 | Vater-Kind-Kurs: Mutig und sicher bewegen und spielen Für Väter und Kinder ab ca. 3 Jahren": {
-  "de": "Väter und Kinder bewegen sich gemeinsam und spielen in der Kita.",
-  "en": "Fathers and children move and play together at the daycare center.",
-  "zh": "父亲和孩子们一起在幼儿园运动并做游戏。",
-  "ages": [
-   3,
-   18
-  ]
- },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/152034 | Elternstart NRW - Offener Treff": {
   "de": "Eltern und Kinder im ersten Lebensjahr spielen, turnen und singen gemeinsam.",
   "en": "Parents and babies in their first year of life play, exercise, and sing together.",
   "zh": "家长与一周岁内的婴儿一起玩耍、活动身体和唱歌。",
-  "ages": [
-   0,
-   1
-  ]
- },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/152051 | Eltern-Baby-Zeit (Babys geb. Mai - Juli 26)": {
-  "de": "Eltern und Babys erleben Spiel- und Bewegungsanregungen sowie gemeinsames Singen und Fingerspiele.",
-  "en": "Parents and babies experience play and movement activities, singing together, and finger games.",
-  "zh": "家长和婴儿一起体验适龄的游戏与运动启发、唱歌及手指游戏。",
   "ages": [
    0,
    1
@@ -4153,24 +3827,6 @@
   "zh": "孩子们和家长一起唱歌、律动，并体验手鼓、沙锤或音棒等简单乐器。",
   "ages": [
    0,
-   3
-  ]
- },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/152097 | Musiklöwen (Babys 6-12 Monate)": {
-  "de": "Eltern und Kinder singen, bewegen sich gemeinsam und probieren einfache Instrumente wie Trommeln, Rasseln oder Klangstäbe aus.",
-  "en": "Parents and children sing, move together, and try out simple instruments like drums, rattles, or chime bars.",
-  "zh": "家长和孩子一起唱歌律动，并尝试鼓、沙锤或音条等简单乐器。",
-  "ages": [
-   0,
-   1
-  ]
- },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/152098 | Musiklöwen (Kinder 1-2 Jahre)": {
-  "de": "Eltern und Kinder singen, bewegen sich zusammen und musizieren mit einfachen Instrumenten wie Trommeln, Rasseln oder Klangstäben.",
-  "en": "Parents and children sing, move together, and play simple instruments like drums, rattles, or chime bars.",
-  "zh": "家长和孩子一起唱歌、律动，并使用手鼓、沙锤或音棒等简单乐器感知节奏。",
-  "ages": [
-   1,
    3
   ]
  },
@@ -4851,11 +4507,6 @@
    1
   ]
  },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/153531 | Singen, lauschen, spielen–ein festes Konzept für die musikalische Frühförderung von 6-24 Monaten": {
-  "de": "Kinder entdecken Musik und Rhythmus durch Körperspiellieder, Fingerspiele, Bewegung und kleine Instrumente.",
-  "en": "Children discover music and rhythm through action songs, finger plays, movement, and small instruments.",
-  "zh": "孩子们通过身体律动歌曲、手指游戏和小型乐器探索音乐与节奏。"
- },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/153532 | Baby Krabbelgruppe": {
   "de": "Babys erleben altersgerechte Bewegungs- und Sinnesanregungen und entdecken spielerisch die Welt.",
   "en": "Babies experience age-appropriate movement and sensory activities with plenty of time for free exploration.",
@@ -4955,15 +4606,6 @@
    3
   ]
  },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/153547 | Kreativen Kindertanz für Eltern und Kinder (2,5–4 Jahre) - in festes Konzept": {
-  "de": "Kinder entdecken spielerisch Tanz und Bewegung durch kindgerechte Musik und kreative Bewegungsaufgaben.",
-  "en": "Children playfully discover dance and movement through child-friendly music and creative movement exercises.",
-  "zh": "孩子们通过适合儿童的音乐和创意的动作练习，探索舞蹈与动作的乐趣。",
-  "ages": [
-   1,
-   3
-  ]
- },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/153548 | Spaß- und Bewegungsgruppe von 4 bis 5 Jahren": {
   "de": "Kinder entdecken mit Bewegungsspielen und Spiellandschaften ihre Bewegungsmöglichkeiten, erkunden Materialien und schlüpfen in Rollen.",
   "en": "Children explore their movement possibilities with active games and play landscapes, try materials, and act in roles.",
@@ -5004,16 +4646,6 @@
    0,
    1
   ]
- },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/156262 | Zeit für uns - kreativer Workshop für Eltern mit Kindern ab 3 Jahren": {
-  "de": "Eltern und Kinder malen, basteln und werken gemeinsam, auch mit Naturmaterialien.",
-  "en": "Parents and children paint, craft and work together, sometimes with natural materials.",
-  "zh": "家长和孩子一起绘画、手工制作，有时也用天然材料创作。",
-  "ages": [
-   3,
-   6
-  ],
-  "sha": "846728cdcd0f2f2a"
  },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/156278 | Eltern-Kind-Schwimmen für Eltern mit Kindern im Alter von 3-4 Jahren": {
   "de": "Kinder lernen mit Hilfe der Eltern spielerisch das Wasser kennen und haben Spaß an der Bewegung.",
@@ -5186,24 +4818,6 @@
    18
   ]
  },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/156312 | \"Seepferdchen\" Aufbaukurs I - Lehrschwimmen für Kinder ab 5 Jahre": {
-  "de": "Kinder verbessern ihre Brustschwimmtechnik, tauchen, üben die Rückenlage und können das Seepferdchen-Abzeichen erwerben.",
-  "en": "Children improve breaststroke techniques, dive, practice the backstroke position, and can earn the Seepferdchen swimming badge.",
-  "zh": "孩子们练习蛙泳技巧、潜水与仰泳，并可考取海马游泳徽章。",
-  "ages": [
-   3,
-   6
-  ]
- },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/156313 | \"Seeräuber\" Aufbaukurs II - Lehrschwimmen für Kinder ab 5 Jahre": {
-  "de": "Kinder vertiefen ihre Schwimm- und Tauchkenntnisse, trainieren ihre Ausdauer und können Schwimmabzeichen erwerben.",
-  "en": "Children deepen their swimming and diving skills, train endurance, and can earn swimming badges.",
-  "zh": "孩子们练习并提高游泳和潜水技能、锻炼耐力，并可考取游泳徽章。",
-  "ages": [
-   3,
-   6
-  ]
- },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/156314 | \"Wasserfrösche\" Lehrschwimmen für Kinder ab 5 Jahre": {
   "de": "Kinder gewöhnen sich spielerisch an das Wasser, üben Tauchen, Gleiten, Springen und machen erste Schwimmversuche.",
   "en": "Children playfully get used to the water, practice diving, gliding, jumping, and make their first swimming attempts.",
@@ -5247,24 +4861,6 @@
   "ages": [
    0,
    6
-  ]
- },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/157496 | Eltern-Kind-Kurs: Bewegung und Spiel Für Eltern und Kinder von 2 bis 3 Jahren": {
-  "de": "Beim Klettern, Springen und Rennen lernen Kinder zusammen mit ihren Eltern ihren Körper und ihre Umgebung kennen.",
-  "en": "Children explore their bodies and surroundings while climbing, jumping, and running alongside their parents.",
-  "zh": "孩子们在父母陪伴下通过攀爬、跳跃和奔跑来探索自己的身体与周围环境。",
-  "ages": [
-   2,
-   3
-  ]
- },
- "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/157497 | Eltern-Kind-Kurs: Konzentrationstraining mit Bewegung und Spiel Für Eltern und Kinder von 4 bis 5 Jahren": {
-  "de": "Kinder trainieren Motorik, Koordination und Konzentration spielerisch mit Ballspielen und Kletterübungen.",
-  "en": "Children playfully train motor skills, coordination, and concentration through ball games and climbing exercises.",
-  "zh": "孩子们通过球类游戏和攀爬练习，在玩乐中锻炼运动技能、协调性与专注力。",
-  "ages": [
-   4,
-   5
   ]
  },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/157498 | Eltern-Kind-Kurs: Bewegung und Spiel Für Eltern und Kinder von 3 bis 4 Jahren": {
@@ -5385,14 +4981,14 @@
   ]
  },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/51815 | Kindertheater": {
-  "de": "Einmal im Monat spielt ein Kindertheater Stücke nach Kinderbüchern, eigene Stücke mit Schauspiel und Musik oder Märchenklassiker.",
-  "en": "Once a month a children's theatre performs plays based on children's books, original pieces with acting and music, or fairy tales.",
-  "zh": "每月一次，儿童剧团演出根据儿童书改编的故事、原创表演与音乐剧或经典童话。",
+  "de": "Ein Kindertheater spielt einmal im Monat Stücke nach Kinderbüchern, Märchen oder eigenen Stücken mit Schauspiel und Musik.",
+  "en": "A children's theatre group performs monthly plays based on children's books, fairy tales or original works with acting and music.",
+  "zh": "每月一次，儿童剧团演出改编自儿童读物、童话或原创的表演与音乐剧。",
   "ages": [
    3,
    10
   ],
-  "sha": "f30b39a52bcde41f"
+  "sha": "8efc9190ce150c6e"
  },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/51817 | Kinderwerkstatt": {
   "de": "Kinder basteln, malen, erfinden und werken unter Anleitung erfahrener Künstlerinnen und Künstler.",
@@ -5403,6 +4999,24 @@
    10
   ],
   "sha": "a60a921f59eb18af"
+ },
+ "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/77564 | Bilk Bastelt": {
+  "de": "Offener Kreativ-Treff, bei dem Teilnehmende eigene kreative Projekte mitbringen oder an den Angeboten teilnehmen.",
+  "en": "An open creative meetup where participants bring their own craft projects or join the activities offered.",
+  "zh": "开放式创意聚会，参与者可带来自己的手工项目，也可参加提供的活动。",
+  "sha": "b96a724db57ef158"
+ },
+ "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/77565 | Bilker Bollerwagen": {
+  "de": "Kinder spielen auf dem Spielplatz im Florapark und der Spielanlage hinter den Düsseldorf Arcaden.",
+  "en": "Children play on the playground in Florapark and the play area behind Düsseldorf Arcaden.",
+  "zh": "孩子们在Florapark公园的游乐场和Düsseldorf Arcaden购物中心后的游乐区玩耍。",
+  "sha": "b6499d0c17eb687a"
+ },
+ "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/77567 | Sing‘ in Bilk": {
+  "de": "Menschen jeden Alters singen gemeinsam.",
+  "en": "People of all ages sing together.",
+  "zh": "各个年龄段的人一起唱歌。",
+  "sha": "655d04e21a076b0f"
  },
  "https://www.fruehehilfen-online.nrw.de/fhiangebot/details/id/78823 | Kreativworkshop- bunte Farben": {
   "de": "Kinder und Jugendliche malen, basteln und beschäftigen sich mit verschiedenen künstlerischen Handarbeiten.",
@@ -5443,10 +5057,10 @@
   "zh": "儿童与成人通过感官探索Tropen-Aquarium，观察展品并了解各种动物知识。"
  },
  "https://www.hamburger-kunsthalle.de/de/termin/ausverkauft-winterzauber-weihnachtswunder-zusatztermin | Ausverkauft! »Winterzauber & Weihnachtswunder« - Zusatztermin": {
-  "de": "Eltern besichtigen mit ihren Babys die Sammlung der Kunsthalle bei einer Führung.",
-  "en": "Parents tour the museum collection with their babies in a guided visit.",
-  "zh": "父母带着婴儿参加导览, 参观馆藏作品。",
-  "sha": "4ca538e06b9782fa"
+  "de": "Führung durch die Sammlung der Kunsthalle für Eltern mit ihren Babys.",
+  "en": "A guided tour of the collection in the Kunsthalle for parents with their babies.",
+  "zh": "Hamburger Kunsthalle 的导览，面向带婴儿的父母。",
+  "sha": "b414c7bdc5cf9b8a"
  },
  "https://www.hamburger-kunsthalle.de/de/termin/familienzeit-21 | Familienzeit": {
   "de": "Familien mit Kindern gehen gemeinsam auf eine kreative Reise durch 700 Jahre Kunstgeschichte und setzen das Erlebte danach im Atelier um.",
@@ -5594,10 +5208,6 @@
   "none": true,
   "read": 1
  },
- "https://www.koeln.de/event/brings-das-weihnachtskonzert-3-0-2/ | Brings – Das Weihnachtskonzert 3.0": {
-  "none": true,
-  "read": 1
- },
  "https://www.koeln.de/event/brings-das-weihnachtskonzert-3-0-3/ | Brings – Das Weihnachtskonzert 3.0": {
   "de": "Die Kölner Band Brings spielt kölsche Weihnachtslieder und Stücke aus ihrem Repertoire.",
   "en": "The Cologne band Brings plays Cologne-dialect Christmas songs and pieces from its own repertoire.",
@@ -5633,11 +5243,6 @@
  "https://www.koeln.de/event/cat-ballou-weihnachtskonzerte-2026/ | Cat Ballou – Weihnachtskonzerte 2026": {
   "none": true,
   "read": 1
- },
- "https://www.koeln.de/event/china-lights-im-koelner-zoo/2026-12-14/ | China Lights im Kölner Zoo": {
-  "de": "Im Kölner Zoo leuchten am Abend rund 60 Lichtensembles mit Tier- und Fantasiefiguren sowie beleuchteten Bauwerken auf dem Gelände.",
-  "en": "Light displays of animal and fantasy figures and illuminated landmarks cover the Kölner Zoo grounds in the evening.",
-  "zh": "夜间，Kölner Zoo 园区内有约60组动物和幻想造型灯光装置及亮灯建筑。"
  },
  "https://www.koeln.de/event/china-lights-im-koelner-zoo/2026-12-15/ | China Lights im Kölner Zoo": {
   "de": "Im Kölner Zoo führt ein abendlicher Lichterparcours vorbei an beleuchteten Tier- und Fantasiefiguren im asiatischen Stil.",
@@ -5699,6 +5304,11 @@
   "en": "At Cologne Zoo, illuminated animal and fantasy figures and famous buildings line a light trail in Asian style.",
   "zh": "Kölner Zoo内，亚洲风格的发光动物和幻想人物以及著名建筑沿灯光路线陈列。"
  },
+ "https://www.koeln.de/event/china-lights-im-koelner-zoo/2026-12-28/ | China Lights im Kölner Zoo": {
+  "de": "Ein Lichterparcours im asiatischen Stil mit beleuchteten Tier- und Fantasiefiguren sowie bekannten Bauwerken.",
+  "en": "A light trail in Asian style through the Cologne Zoo with illuminated animal and fantasy figures and famous buildings.",
+  "zh": "Kölner Zoo 中有亚洲风格灯光步道，展示动物与幻想造型灯饰。"
+ },
  "https://www.koeln.de/event/christoph-sietzen-mahan-esfahani/ | Christoph Sietzen & Mahan Esfahani": {
   "none": true,
   "read": 1
@@ -5757,6 +5367,10 @@
   "read": 1,
   "sha": "1b860a7fc4c6c7e5"
  },
+ "https://www.koeln.de/event/die-vier-jahreszeiten-hans-christian-aavik-wuerttembergisches-kammero/ | »Die vier Jahreszeiten« Hans Christian Aavik | Württembergisches Kammero": {
+  "none": true,
+  "read": 1
+ },
  "https://www.koeln.de/event/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-2/ | Die Weihnachtsgeschichte erzählt vom Engel und vom Esel": {
   "de": "Der freche Esel Fridolin und ein vergesslicher Engel erzählen die Weihnachtsgeschichte und singen gemeinsam Weihnachtslieder.",
   "en": "The naughty donkey Fridolin and a forgetful angel retell the Christmas story and sing Christmas songs together.",
@@ -5785,16 +5399,16 @@
   ]
  },
  "https://www.koeln.de/event/die-zauberfloete-2/ | Die Zauberflöte": {
-  "de": "Mozarts Oper in zwei Aufzügen, auf Deutsch gesungen mit Übertiteln, von Solisten, Chor und Orchester aufgeführt.",
-  "en": "Mozart's opera in two acts, sung in German with surtitles, performed by soloists, chorus and orchestra.",
-  "zh": "莫扎特的两幕歌剧，以德语演唱并配有字幕，由独唱演员、合唱团和管弦乐团演出。",
-  "sha": "3b73b4ff15b6b128"
+  "de": "Mozarts Oper in zwei Aufzügen wird von Solisten, Chor und Orchester auf der Bühne gespielt, auf Deutsch mit Übertiteln.",
+  "en": "Mozart's opera in two acts is performed on stage by soloists, chorus and orchestra, in German with surtitles.",
+  "zh": "莫扎特的两幕歌剧由独唱演员、合唱团和管弦乐团在舞台上演出，德语演唱并配有字幕。",
+  "sha": "ad348f967b6e8541"
  },
  "https://www.koeln.de/event/die-zauberfloete-3/ | Die Zauberflöte": {
-  "de": "Mozarts Oper in zwei Aufzügen wird von Solisten, Chor und Orchester gesungen, auf Deutsch mit Übertiteln.",
-  "en": "Mozart's two-act opera is sung by soloists, chorus and orchestra, in German with surtitles.",
-  "zh": "莫扎特的两幕歌剧由独唱演员、合唱团和管弦乐团演出，德语演唱并配有字幕。",
-  "sha": "d211b7347c8fe333"
+  "de": "Mozarts Oper wird von Solisten, Chor und Orchester auf Deutsch mit Übertiteln gesungen und gespielt.",
+  "en": "Mozart's opera is performed by soloists, choir and orchestra, sung in German with surtitles.",
+  "zh": "莫扎特歌剧《魔笛》由独唱演员、合唱团和乐团演出，德语演唱并配有字幕。",
+  "sha": "46ed1356d527566d"
  },
  "https://www.koeln.de/event/die-zauberfloete-4/ | Die Zauberflöte": {
   "de": "Mozarts Oper wird von Solisten, Chor und Orchester auf der Bühne aufgeführt, mit deutschen Übertiteln.",
@@ -5919,10 +5533,6 @@
   "none": true,
   "read": 1
  },
- "https://www.koeln.de/event/pinocchio-14/ | Pinocchio": {
-  "none": true,
-  "read": 1
- },
  "https://www.koeln.de/event/pinocchio-15/ | Pinocchio": {
   "none": true,
   "read": 1
@@ -5989,6 +5599,11 @@
   "en": "Visitors explore the Arctic and Antarctic with animal replicas, a research camp and a 360° projection room with polar bears.",
   "zh": "参观者探索北极与南极，看动物模型、科考营地和360°投影空间，欣赏北极熊与极光。"
  },
+ "https://www.koeln.de/event/polarwelten-koeln-zeitfenstertickets-26/ | POLARWELTEN – Die Immersive Ausstellung I Zeitfenstertickets": {
+  "de": "Eine Ausstellung über Arktis und Antarktis mit Forschungscamp, Tierwelt und einem 360°-Erlebnisraum mit Eisbären, Pinguinen und Walen.",
+  "en": "Exhibition on the Arctic and Antarctic with a research camp and a 360° room showing polar bears, penguins and whales.",
+  "zh": "展示北极与南极，有科考营地复景，以及播放北极熊、企鹅和鲸鱼的360°空间。"
+ },
  "https://www.koeln.de/event/premierenfabrik-its-my-musical-jeder-abend-eine-weltpremiere-4/ | PremierenFabrik – It’s my musical – Jeder Abend eine Weltpremiere!": {
   "none": true,
   "read": 1
@@ -6002,15 +5617,11 @@
   "none": true,
   "read": 1
  },
- "https://www.koeln.de/event/simon-trpceski-staatskapelle-weimar-ivan-repusiae/ | Simon Trpčeski | Staatskapelle Weimar | Ivan Repušiæ": {
-  "none": true,
-  "read": 1
- },
  "https://www.koeln.de/event/troedelmarkt-bei-ikea-in-godorf/2026-12-27/ | Trödelmarkt bei Ikea in Godorf": {
-  "de": "Verkauft werden gebrauchter Krimskrams, alte Schätzchen und Neuwaren für den täglichen Gebrauch.",
-  "en": "The flea market sells used bric-a-brac, old treasures and new everyday goods.",
-  "zh": "市场上出售二手杂物、旧物件和日常用的新商品。",
-  "sha": "1ece1b025d704e73"
+  "de": "Flohmarkt mit gebrauchten Sachen, alten Schätzchen und Neuwaren für den täglichen Gebrauch.",
+  "en": "A flea market selling second-hand items, old treasures and new everyday goods.",
+  "zh": "跳蚤市场，出售二手物品、旧物件和日常新品。",
+  "sha": "9ed7f3c67dfa0b04"
  },
  "https://www.koeln.de/event/wdr-big-band-yellowjackets-wdr-big-band-looking-back-and-ahead/ | WDR Big Band | Yellowjackets & WDR Big Band – Looking Back and Ahead": {
   "none": true,
@@ -6019,6 +5630,11 @@
  "https://www.koeln.de/event/wdr-funkhausorchester-christmas-at-the-movies/ | WDR Funkhausorchester | Christmas At The Movies": {
   "none": true,
   "read": 1
+ },
+ "https://www.koeln.de/event/weihnachtscircus-3/ | Weihnachtscircus": {
+  "de": "Künstler aus aller Welt zeigen im Zirkuszelt Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
+  "en": "Artists from around the world perform acrobatics, artistry, ballet, music and classic circus acts in a circus tent.",
+  "zh": "来自各地的艺术家在 Schanzenviertel 区的马戏帐篷里表演杂技、艺术技巧、芭蕾、音乐和经典马戏节目。"
  },
  "https://www.koeln.de/event/weihnachtscircus-4/2026-12-16/ | Weihnachtscircus": {
   "de": "Internationale Künstler zeigen im Zirkuszelt Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
@@ -6055,11 +5671,6 @@
   "en": "Artists from around the world perform acrobatics, circus arts, ballet, music and classic circus acts in a circus tent.",
   "zh": "来自世界各地的艺术家在马戏帐篷里表演杂技、艺术表演、芭蕾、音乐和经典马戏节目。"
  },
- "https://www.koeln.de/event/weihnachtscircus-4/2026-12-25/ | Weihnachtscircus": {
-  "de": "Künstler aus aller Welt zeigen im Zirkuszelt Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
-  "en": "Artists from around the world perform acrobatics, circus arts, ballet, music and classic circus acts in a circus tent.",
-  "zh": "来自世界各地的艺术家在马戏帐篷里表演杂技、空中技巧、芭蕾、音乐和经典马戏节目。"
- },
  "https://www.koeln.de/event/weihnachtscircus-4/2026-12-26/ | Weihnachtscircus": {
   "de": "Künstler aus aller Welt zeigen im Zirkuszelt Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
   "en": "Artists from around the world perform acrobatics, circus arts, ballet, music and classic circus acts in a circus tent.",
@@ -6069,11 +5680,6 @@
   "de": "Künstler aus aller Welt zeigen im Zirkuszelt im Schanzenviertel Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
   "en": "Artists from around the world perform acrobatics, circus skills, ballet, music and classic circus acts in a tent.",
   "zh": "艺术家在Schanzenviertel街区的马戏帐篷中表演杂技、芭蕾、音乐和经典马戏。"
- },
- "https://www.koeln.de/event/weihnachtscircus/2026-12-14/ | Weihnachtscircus": {
-  "de": "Künstler aus aller Welt zeigen im Zirkuszelt Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
-  "en": "Artists from around the world perform acrobatics, circus arts, ballet, music and classic circus acts in a circus tent.",
-  "zh": "来自世界各地的艺术家在马戏帐篷中表演杂技、空中技艺、芭蕾、音乐和经典马戏节目。"
  },
  "https://www.koeln.de/event/weihnachtscircus/2026-12-15/ | Weihnachtscircus": {
   "de": "Künstler aus aller Welt zeigen im Zirkuszelt Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
@@ -6089,6 +5695,11 @@
   "de": "Artisten aus aller Welt zeigen Akrobatik, Ballett, Musik und klassische Zirkusnummern im Zirkuszelt.",
   "en": "Artists from around the world perform acrobatics, ballet, music and classic circus acts in a circus tent.",
   "zh": "来自世界各地的艺人在马戏帐篷里表演杂技、芭蕾、音乐和经典马戏节目。"
+ },
+ "https://www.koeln.de/event/weihnachtscircus/2026-12-28/ | Weihnachtscircus": {
+  "de": "Künstler aus aller Welt zeigen Akrobatik, Artistik, Ballett, Musik und klassische Zirkusnummern.",
+  "en": "Artists from around the world perform acrobatics, circus artistry, ballet, music and classic circus numbers.",
+  "zh": "来自世界各地的艺术家表演杂技、马戏技艺、芭蕾、音乐和经典马戏节目。"
  },
  "https://www.koeln.de/event/weihnachtsmaerchen-e-leech-zom-chressfess-33/ | Weihnachtsmärchen: E Leech zom Chressfess": {
   "de": "Im Weihnachtsmärchen helfen Hänneschen und Bärbelchen dem Manes, der behauptet, Tiere könnten singen, und gehen in den dunklen Wald.",
@@ -6114,11 +5725,6 @@
   "de": "Hänneschen und Bärbelchen wollen Manes helfen, dessen Tierchor Lampenfieber hat, und gehen dafür in einen finsteren Wald.",
   "en": "Hänneschen and Bärbelchen set out to help Manes, whose animal choir has stage fright, and walk into a dark forest.",
   "zh": "Hänneschen和Bärbelchen帮助Manes，走进黑暗的森林。"
- },
- "https://www.koeln.de/event/weihnachtszigg-2026-das-adventsprogramm-der-volksbuehne/ | Weihnachtszigg 2026 – Das Adventsprogramm der Volksbühne": {
-  "de": "Ein kölsches Weihnachtsprogramm mit Musik, Lesungen und Kabarett von Kölner Künstlerinnen und Künstlern.",
-  "en": "A Cologne-dialect Christmas programme with music, readings and cabaret by local performers.",
-  "zh": "一场科隆方言的圣诞节目，包括音乐、朗读和讽刺喜剧表演。"
  },
  "https://www.koeln.de/event/wir-warten-aufs-christkind/ | Wir warten aufs Christkind": {
   "none": true,
@@ -6213,10 +5819,10 @@
   "sha": "45b2171d60acc86b"
  },
  "https://www.kunstpalast.de/de/event/open-studio-im-advent/?date=27.12.2026&time=13:00 | Open Studio im Advent": {
-  "de": "Kinder gestalten ein Bild für den Wichtel.",
-  "en": "Children make a picture for the Wichtel.",
-  "zh": "孩子们为小精灵制作一幅画。",
-  "sha": "e51a1721151ea23f"
+  "de": "Kinder bemalen kleine Bilderrahmen für eine Wichtelwohnung und suchen den Wichtel in der Ausstellung.",
+  "en": "Children paint small picture frames for a gnome's apartment and search the exhibition for the gnome and his friends.",
+  "zh": "孩子们在小相框上涂色装饰小精灵的住所，并在展览中寻找它和它的朋友。",
+  "sha": "09132ce39f571eab"
  },
  "https://www.kunstpalast.de/de/event/open-studio-niki-de-saint-phalle/?date=19.12.2026&time=12:00 | Open Studio": {
   "de": "Alle sind eingeladen, ein eigenes Mosaik-Teil aus spiegelnden und silberfarbenen Materialien zu gestalten, das zu einem gemeinsamen Wandkunstwerk wird.",
@@ -6237,9 +5843,10 @@
   "sha": "1a532095526e4521"
  },
  "https://www.kunstpalast.de/de/event/open-studio-niki-de-saint-phalle/?date=27.12.2026&time=12:00 | Open Studio": {
-  "none": true,
-  "read": 1,
-  "sha": "814eadd7ad939dcb"
+  "de": "Alle können ein eigenes Mosaikteil aus spiegelnden und silberfarbenen Materialien gestalten, das Teil eines gemeinsamen Wandkunstwerks wird.",
+  "en": "Everyone can make their own mosaic piece from mirrored and silver materials, which becomes part of a shared wall artwork.",
+  "zh": "大家可以用镜面和银色材料制作自己的马赛克小块，拼成一幅共同的墙面作品。",
+  "sha": "1a532095526e4521"
  },
  "https://www.kunstsammlung.de/de/events/familienfuehrung-franz-marc-animal-prints | Familienführung: Franz Marc. Animal Prints": {
   "de": "Familien entdecken die Tierwelt in der Franz-Marc-Ausstellung und gestalten im Werkraum eigene Stempel.",
@@ -6421,6 +6028,21 @@
   "en": "Interactive stations illustrate circular economy: visitors design sustainable sneakers, test waste sorting, and explore a circular future.",
   "zh": "互动展位展示循环经济：观众可以设计环保运动鞋、体验垃圾分类并探索循环未来。"
  },
+ "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | 28.12.2026, Bratäpfelbacken am Bio-Bauernhof, Winterreise 2, 7-10 Jahre": {
+  "none": true,
+  "read": 1,
+  "sha": "40e5d3605b3ff3b0"
+ },
+ "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | 28.12.2026, Der gestiefelte Kater und Rodeln/Wandern, Winterreise 1, 5-9 Jahre": {
+  "none": true,
+  "read": 1,
+  "sha": "53a225aa9f7ec94e"
+ },
+ "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | 28.12.2026, Kamele in Bayern, Winterreise 3, 10-15 Jahre": {
+  "none": true,
+  "read": 1,
+  "sha": "962afe40ed21e95d"
+ },
  "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | Adalbert, der 8. Zwerg": {
   "none": true,
   "read": 1,
@@ -6449,7 +6071,7 @@
  "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | Eine kleine Weihnachtsgeschichte": {
   "none": true,
   "read": 1,
-  "sha": "c7e2f88bd7acf549"
+  "sha": "3a8e85ac5aea7fbb"
  },
  "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | Frau Holle": {
   "none": true,
@@ -6469,12 +6091,12 @@
  "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | Peter Pan": {
   "none": true,
   "read": 1,
-  "sha": "2ad88ad3f5ab3d25"
+  "sha": "ebc4a17d67c2af11"
  },
  "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | Pettersson feiert Weihnachten": {
   "none": true,
   "read": 1,
-  "sha": "4ffa6d8573fb1b97"
+  "sha": "b56ac2f7e6fd2773"
  },
  "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=0 | Tannhäuser, der singende Ritter": {
   "none": true,
@@ -6490,6 +6112,16 @@
   "none": true,
   "read": 1,
   "sha": "ee88b8f49c3e4b53"
+ },
+ "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-auf-dem-viktualienmarkt | Winterzauber auf dem Viktualienmarkt": {
+  "none": true,
+  "read": 1,
+  "sha": "fd48f40bd4fa9972"
+ },
+ "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-gans-am-wasser | Winterzauber Gans am Wasser": {
+  "none": true,
+  "read": 1,
+  "sha": "cee430fc65b7b855"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/auf-die-plaetze-fertig-los-45712 | Auf die Plätze, fertig, los!": {
   "de": "Kinder nehmen an einem Spielturnier mit Mario, Yoshi & Co. teil.",
@@ -6514,14 +6146,14 @@
   "sha": "05162fbb5e6dafb6"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-46170 | Bilderbuchkino": {
-  "de": "Kinder sehen die Illustrationen beliebter Bilderbücher groß auf einer Leinwand, während vorgelesen wird; danach wird gebastelt.",
-  "en": "Children see the pictures of popular picture books on a large screen while the stories are read aloud, then craft together.",
-  "zh": "孩子们在大屏幕上看到热门绘本的插图，听人朗读故事，之后一起手工制作。",
+  "de": "Bilderbücher werden vorgelesen, während die Illustrationen groß auf einer Leinwand zu sehen sind; danach wird gebastelt.",
+  "en": "Picture books are read aloud while the illustrations are shown large on a screen, followed by craft activities.",
+  "zh": "朗读图画书，同时在大屏幕上展示插图，之后一起手工制作。",
   "ages": [
    3,
    18
   ],
-  "sha": "7f422ee1e9b9192e"
+  "sha": "c46bfc49ffb4ec60"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchzeit-43480 | BilderBuchZeit": {
   "de": "Bilderbücher werden vorgelesen, die Kinder machen interaktiv mit und können danach malen oder basteln.",
@@ -6532,16 +6164,6 @@
    18
   ],
   "sha": "665b9d5deb45dbbe"
- },
- "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchzeit-44391 | BilderBuchZeit": {
-  "de": "Aus Bilderbüchern wird vorgelesen, und die Kinder werden interaktiv in die Geschichte eingebunden.",
-  "en": "Picture books are read aloud, and the children are drawn interactively into the story.",
-  "zh": "朗读绘本，孩子们互动式地参与故事。",
-  "ages": [
-   3,
-   6
-  ],
-  "sha": "d13f3665501bfb29"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchzeit-44526 | BilderBuchZeit": {
   "de": "Es werden Bilderbücher vorgelesen, und die Kinder werden interaktiv in die Geschichte eingebunden.",
@@ -6560,14 +6182,14 @@
   "sha": "77ab71adca306ed9"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchzeit-46660 | BilderBuchZeit": {
-  "de": "Beim Vorlesen aus Bilderbüchern werden Kinder interaktiv in die Geschichte eingebunden und malen oder basteln danach.",
-  "en": "Children hear picture books read aloud, join in the story interactively, then paint or craft.",
-  "zh": "孩子们聆听绘本朗读，互动参与故事，之后可以绘画或手工制作。",
+  "de": "Die Kinder hören Bilderbücher vor, machen bei der Geschichte mit und können danach malen oder basteln.",
+  "en": "Children hear picture books read aloud, join in the story, and can then paint or craft.",
+  "zh": "孩子们听朗读绘本并参与故事互动，之后可以画画或手工制作。",
   "ages": [
    4,
    18
   ],
-  "sha": "2edddaef340bb26e"
+  "sha": "15ff75b00b8ead8c"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/buecherzwerge-44709 | Bücherzwerge": {
   "de": "Kinder hören Geschichten und machen Fingerspiele und Lieder mit.",
@@ -6591,16 +6213,6 @@
   "none": true,
   "read": 1,
   "sha": "c275f49b8e0157b3"
- },
- "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/gaming-monday-45671 | Gaming Monday": {
-  "de": "Kinder können an Konsolen oder Gaming-Laptops allein oder mit Freunden spielen und verschiedene Games ausprobieren.",
-  "en": "Children can play games alone or with friends on consoles or gaming laptops and try out various games.",
-  "zh": "孩子们可以独自或与朋友一起在游戏机或游戏笔记本电脑上玩游戏并尝试各种游戏。",
-  "ages": [
-   6,
-   18
-  ],
-  "sha": "c4ee950425e0c621"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/kamishibai-47067 | Kamishibai": {
   "de": "Kinder tauchen in großformatige Bilder eines Erzähltheaters ein, während Bücher vorgelesen werden.",
@@ -6723,11 +6335,6 @@
   "zh": "参与者手工制作圣诞礼物。",
   "sha": "1cc0c02e79e9ac4b"
  },
- "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/weihnachtsmaerchen-mit-harfe-und-drehleier-46757 | Weihnachtsmärchen mit Harfe und Drehleier": {
-  "none": true,
-  "read": 1,
-  "sha": "af2b880e72f32953"
- },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/weihnachtssingen-46166 | Weihnachtssingen": {
   "de": "Alle singen gemeinsam Weihnachtslieder.",
   "en": "Everyone sings Christmas songs together.",
@@ -6765,14 +6372,14 @@
   "sha": "46a72cb7433c6f92"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/weltkinder-45971 | Weltkinder": {
-  "de": "Ehrenamtliche Vorleser*innen lesen Kindern Bilderbücher auf Türkisch vor, im spielerischen Dialog.",
-  "en": "Volunteers read picture books aloud in Turkish, with children taking part in a playful dialogue.",
-  "zh": "志愿者用土耳其语为孩子朗读绘本，孩子们通过互动对话参与故事。",
+  "de": "Ehrenamtliche Vorleser lesen Bilderbücher auf Türkisch vor, und die Kinder erleben die Geschichte spielerisch im Dialog.",
+  "en": "Volunteer readers read picture books aloud in Turkish, and children experience the story playfully through dialogue.",
+  "zh": "志愿朗读者用土耳其语朗读绘本，孩子们在对话中以游戏方式体验故事。",
   "ages": [
    3,
    6
   ],
-  "sha": "002aab86ba5f4a1d"
+  "sha": "0e49a250c1bfca3c"
  },
  "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/weltkinder-46152 | Weltkinder": {
   "de": "Es werden Bilderbücher auf Türkisch vorgelesen, und die Kinder erleben die Geschichte spielerisch im Dialog.",
@@ -6817,12 +6424,6 @@
   "en": "Children solve search tasks in the exhibition, discover portraits and photos of Cologne, and then create something themselves.",
   "zh": "孩子们在展览中完成寻找任务，观看August Sander的照片，然后动手创作。",
   "sha": "e39744e920115860"
- },
- "https://www.museen.koeln/besuchen/veranstaltungen | ELTERNZEIT": {
-  "de": "Führung für Eltern mit Babys durch die aktuelle Ausstellung, mit Zeit zum Stillen, Weinen und Wickeln.",
-  "en": "A guided tour of the current exhibition for parents with babies, with time for nursing, crying and changing.",
-  "zh": "为带婴儿的父母举办的导览，参观当前展览，有时间哺乳、安抚哭闹和换尿布。",
-  "sha": "92a5cc9ec8b70332"
  },
  "https://www.museen.koeln/besuchen/veranstaltungen | Familienfilm MALI NANA – OMAS HAUS": {
   "de": "Drei Enkelkinder besuchen ihre Großeltern, machen allerlei Streiche und sorgen für turbulente, humorvolle Momente.",
@@ -6939,9 +6540,10 @@
   "sha": "63ff92d39c3a9c93"
  },
  "https://www.museum-folkwang.de/de/fuehrung/familien-sprechen-ueber-kunst-nach-damaskus-3 | Familien sprechen über Kunst – Nach Damaskus ...": {
-  "none": true,
-  "read": 1,
-  "sha": "f21573a352d542ee"
+  "de": "60-minütiger Rundgang durch die Ausstellung über Karl Ernst Osthaus und die islamischen Künste.",
+  "en": "A 60-minute guided tour of the exhibition on Karl Ernst Osthaus and Islamic arts.",
+  "zh": "60分钟导览，参观展览《Nach Damaskus …》，介绍伊斯兰艺术。",
+  "sha": "a5d2982a5a03bb57"
  },
  "https://www.museum-folkwang.de/de/veranstaltung/art-side-offener-workshop-fuer-alle-ab-5-jahren-4 | ART ON THE SIDE – Offener Workshop für alle (ab 5 Jahren)": {
   "de": "Kinder gestalten im großen Raum der Ausstellung eigene kleine Werke, inspiriert von Objekten und Ideen der Ausstellung.",
@@ -6968,6 +6570,12 @@
    18
   ],
   "sha": "eeeb7b4558fbcd7c"
+ },
+ "https://www.museumfuernaturkunde.berlin/programm/veranstaltungen/detail/familienfuehrung-dinosaurier-1/#2026-12-20T13:00:00Z | Familienführung \"DINOSAURIER!\"": {
+  "de": "Eine Führung durch die Sonderausstellung zeigt Dinosaurier aus drei Erdzeitaltern, darunter einen T. rex, Giraffatitan und Archaeopteryx.",
+  "en": "A guided tour of the special exhibition shows dinosaurs from three geological eras, including a T. rex, Giraffatitan and Archaeopteryx.",
+  "zh": "导览带领参观者了解特展中三个地质时代的恐龙，包括T. rex、长颈巨龙和始祖鸟。",
+  "sha": "e02d454318c89e2b"
  },
  "https://www.museumfuernaturkunde.berlin/programm/veranstaltungen/detail/offenes-museumsatelier-im-mikroskopierzentrum/#2026-12-16T11:30:00Z | Offenes Museumsatelier im Mikroskopierzentrum": {
   "de": "Besucherinnen und Besucher betrachten Schmetterlinge, Vogelflügel und Fossilien unter dem Mikroskop und zeichnen sie mit dem Bleistift.",
@@ -7001,10 +6609,10 @@
   ]
  },
  "https://www.oper.koeln/produktion/ein-ort-vier-buehnen | Ein Ort - Vier Bühnen!": {
-  "de": "Eine Führung durch das Gebäude der Theater am Offenbachplatz.",
-  "en": "A guided tour through the building of the theatres at Offenbachplatz.",
-  "zh": "由导游带领参观 Offenbachplatz 剧院大楼。",
-  "sha": "5961f662fee9b70a"
+  "de": "Eine Gebäudeführung durch die Theater am Offenbachplatz.",
+  "en": "A guided tour through the theatre buildings at Offenbachplatz.",
+  "zh": "由导览员带领参观 Offenbachplatz 广场上的剧院建筑。",
+  "sha": "93b3c62cb9c7c03a"
  },
  "https://www.oper.koeln/produktion/fuehrung-mit-allen-sinnen | Führung mit allen Sinnen": {
   "de": "Teilnehmende entdecken das Opernhaus mit Hören, Riechen, Sehen, Anfassen und Schmecken, etwa hinter der Bühne und an Kostümen.",
@@ -7025,15 +6633,6 @@
    18
   ],
   "sha": "c66f15e57aa37f51"
- },
- "https://www.parkaue.de/spielplan/ | Antigones Vermächtnis": {
-  "none": true,
-  "ages": [
-   14,
-   18
-  ],
-  "read": 1,
-  "sha": "25971b24f9249826"
  },
  "https://www.parkaue.de/spielplan/ | Der satanarchäolügenialkohöllische Wunschpunsch": {
   "none": true,
@@ -7071,17 +6670,23 @@
  },
  "https://www.parkaue.de/spielplan/ | Wolf": {
   "none": true,
-  "ages": [
-   10,
-   18
-  ],
   "read": 1,
-  "sha": "2701b1a7e26ee7d7"
+  "sha": "31915c7b66adb1db"
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/cosmic-opera | Cosmic Opera": {
   "none": true,
   "read": 1,
   "sha": "23b0845997531ca9"
+ },
+ "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/das-geheimnis-der-papierrakete | Das Geheimnis der Papierrakete": {
+  "de": "Zwei Kinder bauen aus einem Karton eine Rakete und fliegen mit einem Astronomiebuch zu Sonne, Mond und Planeten.",
+  "en": "Two children build a cardboard rocket and fly with an astronomy book past the Sun, Moon and planets.",
+  "zh": "两个孩子用纸箱造火箭，带着天文书飞往太阳、月球和各个行星。",
+  "ages": [
+   6,
+   18
+  ],
+  "sha": "9df0196894f9f94f"
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/der-kleine-lord-theater-ex-libris | Der kleine Lord – Theater ex libris": {
   "none": true,
@@ -7092,6 +6697,16 @@
   "none": true,
   "read": 1,
   "sha": "9ffcb004e6011a57"
+ },
+ "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/der-kleine-tag | Der kleine Tag": {
+  "de": "Ein kleiner Tag reist auf einem Lichtstrahl zur Erde und erlebt Musik und Staunen unter der Sternenkuppel.",
+  "en": "A little day travels on a beam of light to Earth, with songs and wonder under the planetarium dome.",
+  "zh": "小小的一天乘光束飞到地球，在Planetarium星空穹顶下欣赏音乐与奇妙的灯光效果。",
+  "ages": [
+   6,
+   18
+  ],
+  "sha": "69567bf60b3b3e7e"
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/der-stern-von-bethlehem | Der Stern von Bethlehem": {
   "none": true,
@@ -7116,6 +6731,11 @@
    18
   ]
  },
+ "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/die-drei-und-das-grab-der-maya | Die drei ??? und das Grab der Maya": {
+  "none": true,
+  "read": 1,
+  "sha": "a26ce81829e64ae2"
+ },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/die-drei-und-die-salztote | Die drei ??? und die Salztote": {
   "none": true,
   "read": 1,
@@ -7136,14 +6756,19 @@
   ]
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/die-sternenfee-und-der-mondritter | Die Sternenfee und der Mondritter": {
-  "de": "Sternenfee Astrella und Ritter Konrad zaubern singend Sonne, Mond und Regenbogen ans Himmelszelt und erzählen von Himmelskörpern.",
-  "en": "Fairy Astrella and knight Konrad sing and conjure the sun, moon and rainbow onto the dome, telling about celestial bodies.",
-  "zh": "星星仙女与骑士一边唱歌一边把太阳、月亮和彩虹变上天空，并讲述天体。",
+  "de": "Sternenfee Astrella zaubert singend Sonne, Mond und Regenbogen ans Firmament, unterstützt vom musikalischen Ritter Konrad.",
+  "en": "Star fairy Astrella sings and conjures the sun, moon and rainbow into the sky, helped by knight Konrad.",
+  "zh": "星仙子Astrella边唱歌边把太阳、月亮和彩虹变到天空中，音乐骑士Konrad帮忙。",
   "ages": [
    3,
    18
   ],
-  "sha": "b15bdeb67f3a9d22"
+  "sha": "f08c562dc82325b7"
+ },
+ "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/die-zukunft-des-universums | Die Zukunft des Universums": {
+  "none": true,
+  "read": 1,
+  "sha": "b6572558a953bded"
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/eddie-will-ins-all-ein-hamster-hebt-ab | Eddie will ins All – Ein Hamster hebt ab": {
   "de": "Kinder erleben das Weltraumabenteuer von Hamster Eddie und erfahren spielerisch, wie Flugzeuge und Raketen funktionieren.",
@@ -7160,14 +6785,14 @@
   "sha": "4f027b45303f7a2d"
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/himmelskinder-weihnacht | Die Himmelskinder-Weihnacht": {
-  "de": "Zwei Weihnachtsengel landen auf einem Müllplatz und suchen ihre Erinnerung, begleitet von Weihnachtsliedern, in einer animierten Planetariumsshow.",
-  "en": "Two Christmas angels land on a rubbish site and search for their memories through Christmas songs in an animated planetarium show.",
-  "zh": "两位圣诞天使降落在垃圾场，在圣诞歌曲中寻回记忆，这是一场动画天象馆演出。",
+  "de": "Zwei Weihnachtsengel landen auf einem Weihnachtsmarkt und erleben ihre Abenteuer in einer animierten Kuppelshow mit Musik.",
+  "en": "Two Christmas angels land at a Christmas market and have adventures, shown as an animated dome show with music.",
+  "zh": "两位圣诞天使降落在圣诞市场，经历冒险，以全景穹顶动画和音乐呈现。",
   "ages": [
    5,
    18
   ],
-  "sha": "d42b264873f82603"
+  "sha": "bcff9a6be74c90d2"
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/imagine-dragons-dimensional-voyager | Imagine Dragons – Dimensional Voyager": {
   "de": "Eine Planetariumsshow verbindet Hits von Imagine Dragons mit 360-Grad-Visuals, Raumklang und Lasertechnik.",
@@ -7215,6 +6840,11 @@
   "none": true,
   "read": 1,
   "sha": "33c76e562fe08c1d"
+ },
+ "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/sternbilder-und-ihre-legenden | Sternbilder und ihre Legenden": {
+  "none": true,
+  "read": 1,
+  "sha": "bd43d5551ca1d4ab"
  },
  "https://www.planetarium-hamburg.de/de/veranstaltungen-tickets/details/sternenhimmel-ueber-hamburg-live | Sternenhimmel über Hamburg live": {
   "de": "An der Sternenkuppel werden aktuelle Sternbilder, Planeten sowie der Lauf von Sonne und Mond im Zeitraffer gezeigt.",
@@ -7333,6 +6963,16 @@
   "none": true,
   "read": 1,
   "sha": "6e16ea985bbea4b8"
+ },
+ "https://www.planetarium.berlin/kino/die-unglaubliche-geschichte-von-der-riesenbirne | Die unglaubliche Geschichte von der Riesenbirne": {
+  "de": "Kater Mika und Elefant Sebastian reisen in einer riesigen Birne los, um ihren verschwundenen Bürgermeister zu retten.",
+  "en": "Cat Mika and elephant Sebastian travel in a giant pear to rescue their missing mayor, facing pirates and sea monsters.",
+  "zh": "猫咪米卡和大象塞巴斯蒂安乘大梨出发营救失踪的市长，途中遇海盗和海怪。",
+  "ages": [
+   5,
+   18
+  ],
+  "sha": "408b66b8634f4c73"
  },
  "https://www.planetarium.berlin/kino/dinosaurier-3d | Dinosaurier (3D) – Im Reich der Giganten": {
   "none": true,
@@ -7549,6 +7189,11 @@
    18
   ]
  },
+ "https://www.planetarium.berlin/veranstaltungen/encounters-milky-way | Encounters in the Milky Way": {
+  "none": true,
+  "read": 1,
+  "sha": "d247fd8876296df3"
+ },
  "https://www.planetarium.berlin/veranstaltungen/fuehrung-archenhold-sternwarte | Führung durch die Archenhold-Sternwarte": {
   "de": "Besuchende erkunden astronomische Themen, ertasten einen echten Meteoriten und besichtigen das historische Linsenfernrohr sowie den Einstein-Saal.",
   "en": "Visitors explore astronomical topics, touch a real meteorite, and see the giant refracting telescope and the Einstein-Saal.",
@@ -7631,14 +7276,14 @@
   ]
  },
  "https://www.planetarium.berlin/veranstaltungen/momo | Momo": {
-  "de": "Ein Kinderfilm, in dem das Waisenmädchen Momo mit Meister Hora gegen die Zeitdiebe kämpft.",
-  "en": "A children's film in which orphan girl Momo and Master Hora fight the thieves who steal people's time.",
-  "zh": "儿童电影讲述孤女Momo与Hora大师一起对抗偷走人们时间的窃贼。",
+  "de": "Im Kinofilm lebt das Waisenmädchen Momo in einem römischen Amphitheater und stellt sich den Zeitdieben entgegen.",
+  "en": "In this film, orphan Momo lives in a Roman amphitheatre and sets out with a turtle to stop the time thieves.",
+  "zh": "电影中，孤儿女孩Momo住在罗马圆形剧场废墟中，与时间小偷展开较量。",
   "ages": [
    10,
    18
   ],
-  "sha": "8a9ba3e414e13672"
+  "sha": "6a1891539b2f22fa"
  },
  "https://www.planetarium.berlin/veranstaltungen/nacht-auf-der-sternwarte | Nacht auf der Sternwarte": {
   "de": "Mit einem Spiegelteleskop beobachten die Teilnehmenden Planeten, den Mond sowie Deep-Sky-Objekte und stellen Fachleuten Fragen.",
@@ -7956,15 +7601,22 @@
   "sha": "6cb176b519b6767f"
  },
  "https://www.schloss-benrath.de/veranstaltungs-detail/v/6578 | DIE LEUCHTENDEN GÄRTEN": {
-  "none": true,
-  "read": 1,
-  "sha": "d390ce0f94bbac51"
+  "de": "Abends führen leuchtende Pfade durch die illuminierten Schlossgärten, zwischen Baumkronen und Alleen.",
+  "en": "In the evening, illuminated paths lead through the castle gardens of Schloss Benrath park, among the tree crowns and avenues.",
+  "zh": "夜晚，Schloss Benrath 公园花园中亮起灯光小径，穿过树冠与林荫道。",
+  "sha": "287c59776ed5f9e2"
  },
  "https://www.schloss-benrath.de/veranstaltungs-detail/v/6603 | DIE LEUCHTENDEN GÄRTEN": {
   "de": "Im Schlosspark führen abends beleuchtete Pfade durch Alleen zwischen alten Baumkronen.",
   "en": "In the evening, illuminated paths lead through avenues between old treetops in the Schlosspark.",
   "zh": "晚上，灯光小径穿过 Schlosspark 公园内的林荫道和古老树冠。",
   "sha": "7c77ac3380ff64e8"
+ },
+ "https://www.schloss-benrath.de/veranstaltungs-detail/v/6606 | DIE LEUCHTENDEN GÄRTEN": {
+  "de": "Beleuchtete Pfade führen durch Alleen und zwischen alten Baumkronen des Schlossparks.",
+  "en": "Illuminated paths lead through avenues and between old tree crowns in the palace park.",
+  "zh": "发光的小径穿过 Schlosspark 的林荫道和古老树冠，园林被灯光装饰。",
+  "sha": "0e3fc5277bc723ce"
  },
  "https://www.shmh.de/veranstaltungen/die-nachrichtenredaktion-stop-motion-experimente/6212/20261220-1500 | Die Nachrichtenredaktion. Stop-Motion-Experimente.": {
   "de": "Kinder entwickeln eigene Nachrichten, erwecken sie mit Stop-Motion zum Leben und sprechen sie danach selbst ein.",
@@ -7983,9 +7635,14 @@
   "sha": "4bbcf5bf57eaa82e"
  },
  "https://www.shmh.de/veranstaltungen/museumsmacherinnen/6161/20261227-1400 | Museumsmacher*innen": {
-  "none": true,
-  "read": 1,
-  "sha": "6addc5def668bd27"
+  "de": "Kinder basteln, falten und zeichnen kleine Kunstwerke zu wechselnden Themen, die sie mit nach Hause nehmen können.",
+  "en": "Children craft, fold and draw small artworks on changing themes to take home.",
+  "zh": "孩子们进行手工、折纸和绘画，制作不同主题的小艺术品带回家。",
+  "ages": [
+   6,
+   18
+  ],
+  "sha": "32837fc6b0ec3e52"
  },
  "https://www.shmh.de/veranstaltungen/parkomania-unerzaehlte-geschichten-aus-dem-jenischpark-oeffentliche-fuehrung/6079/20261220-1400 | Parkomania. Unerzählte Geschichten aus dem Jenischpark (Öffentliche Führung)": {
   "de": "Die Führung zeigt die Geschichte des Jenischparks, von einem Mustergut zum Gartenkunstwerk, und seine koloniale Verflechtungen.",
@@ -7994,10 +7651,10 @@
   "sha": "4598920167b4419f"
  },
  "https://www.shmh.de/veranstaltungen/parkomania-unerzaehlte-geschichten-aus-dem-jenischpark-oeffentliche-fuehrung/6079/20261227-1400 | Parkomania. Unerzählte Geschichten aus dem Jenischpark (Öffentliche Führung)": {
-  "de": "Eine öffentliche Führung erkundet die Geschichte des Jenischparks und die Ausstellung „Parkomania“.",
-  "en": "A public guided tour explores the history of Jenischpark and the exhibition \"Parkomania\".",
-  "zh": "公开导览带领参观者了解Jenischpark公园的历史，并参观“Parkomania”展览。",
-  "sha": "440c5e733a42de2f"
+  "de": "Die Führung zeigt die Geschichte des Jenischparks, vom landwirtschaftlichen Mustergut bis zum Gartenkunstwerk, samt kolonialer Verflechtungen.",
+  "en": "The tour traces the history of Jenischpark, from a model farm estate to a garden artwork, including its colonial links.",
+  "zh": "导览讲述 Jenischpark 公园从农业示范庄园到园林艺术作品的历史及殖民关联。",
+  "sha": "2d9df2f3010364fb"
  },
  "https://www.shmh.de/veranstaltungen/sonntagskinder-faszination-hafen-dioramen/20261220-1400 | Sonntagskinder": {
   "de": "Die Kinder überlegen sich selbst, wie ihre kleine Hafenwelt aussehen soll, und gestalten sie.",
@@ -8010,10 +7667,14 @@
   "sha": "fcb92120fac39213"
  },
  "https://www.shmh.de/veranstaltungen/sonntagskinder-faszination-hafen-leuchttuerme/20261227-1400 | Sonntagskinder": {
-  "de": "Kinder bemalen und gestalten Leuchttürme aus Karton und Papier.",
-  "en": "Children paint and decorate lighthouses made from cardboard and paper.",
-  "zh": "孩子们用卡纸和纸张制作并彩绘灯塔。",
-  "sha": "2da41477fd77d97e"
+  "de": "Kinder bauen aus Karton und Papier Leuchttürme, die sie anschließend anmalen und gestalten können.",
+  "en": "Children build lighthouses from cardboard and paper, then paint and decorate them.",
+  "zh": "孩子们用纸板和纸制作灯塔，然后进行涂色和装饰。",
+  "ages": [
+   6,
+   10
+  ],
+  "sha": "b9d71b38d8a7a839"
  },
  "https://www.shmh.de/veranstaltungen/trickkiste/6162/20261220-1400 | TRICKKISTE": {
   "de": "Kinder gestalten Papierfiguren mit Farben und erzählen ihre eigene Geschichte in einem selbst gemachten Papiertheater.",
@@ -8045,12 +7706,6 @@
   "de": "Bei der Führung entdecken die Teilnehmenden eine Vielfalt zeitgenössischer Außenskulpturen im Park.",
   "en": "During the tour, participants discover a variety of contemporary outdoor sculptures in the park.",
   "zh": "在导览中，参与者可以探索公园内多样的当代户外雕塑作品。"
- },
- "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40418/index.html | Weihnachtskonzert der Regionalschule Ehrenfeld": {
-  "de": "Die Regionalschule Ehrenfeld präsentiert ihr jährliches Weihnachtskonzert.",
-  "en": "The Regionalschule Ehrenfeld presents its annual Christmas concert.",
-  "zh": "Regionalschule Ehrenfeld（Ehrenfeld 区）学校举办一年一度的圣诞音乐会。",
-  "sha": "d729b33f0b8799e2"
  },
  "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40463/index.html | MINT-Vorlesen am Samstag": {
   "de": "Vorschulkinder und Grundschüler hören eine Lesung zum MINT-Thema und können danach manchmal ein kleines Experiment oder eine Bastelei machen.",
@@ -8367,16 +8022,6 @@
   ],
   "sha": "488980346419c89a"
  },
- "https://www.theater-essen.de/programm/kalender/dornroeschen/4636/ | Dornröschen": {
-  "de": "Eine modernisierte Fassung des Grimm-Märchens: Prinz Owain muss einen Fluch brechen, um die schlafende Prinzessin Rose zu retten.",
-  "en": "A modernised version of the Grimm fairy tale: Prince Owain must break a curse to save the sleeping princess Rose.",
-  "zh": "格林童话的现代改编剧：王子欧文必须打破咒语，拯救沉睡的公主罗泽。",
-  "ages": [
-   6,
-   18
-  ],
-  "sha": "059387e41434cd47"
- },
  "https://www.theater-essen.de/programm/kalender/fuehrung-aalto-theater/3882/ | Öffentliche Theaterführung": {
   "de": "Zweistündiger Rundgang durch das Aalto-Theater mit Blick hinter die Kulissen.",
   "en": "A two-hour public tour of the Aalto Theatre with a look behind the scenes.",
@@ -8450,12 +8095,6 @@
   "none": true,
   "read": 1,
   "sha": "3cb51e0c705f3724"
- },
- "https://www.theateraachen.de/de/spielplan/produktionen/2kammerkonzert-2.html?ID_Vorstellung=1470&m=13 | 2. Kammerkonzert": {
-  "de": "Ein Kammerkonzert mit Werken von Lowell Lieberman, Jean Françaix, Clarice Assad und Maurice Ravel.",
-  "en": "A chamber concert featuring works by Lowell Lieberman, Jean Françaix, Clarice Assad and Maurice Ravel.",
-  "zh": "室内乐音乐会，演奏Lowell Lieberman、Jean Françaix、Clarice Assad和Maurice Ravel的作品。",
-  "sha": "75e2e46de4bb6b99"
  },
  "https://www.theateraachen.de/de/spielplan/produktionen/aachens-got-talent.html?ID_Vorstellung=1676&m=13 | Aachen's Got Talent": {
   "de": "Offene Bühne, auf der Talente aus Aachen auftreten können.",
@@ -8540,45 +8179,25 @@
   ],
   "sha": "e10c99bbd8af0264"
  },
- "https://www.theaterhaus-frankfurt.de/event/die-weihnachtsgans-auguste/2026-12-14/2/ | Die Weihnachtsgans Auguste": {
-  "de": "Ein Puppenspiel, in dem Peter eine Gans namens Auguste als Haustier aufnimmt, bevor sie zum Weihnachtsbraten werden soll.",
-  "en": "A puppet play in which Peter befriends a goose named Auguste before she is due to become the Christmas roast.",
-  "zh": "一出木偶戏：彼得与名为奥古斯特的鹅成为朋友，而它原本注定要做圣诞烤肉。",
-  "ages": [
-   4,
-   18
-  ],
-  "sha": "fe33e8eaeb410474"
- },
- "https://www.theaterhaus-frankfurt.de/event/ox-und-esel/2026-12-14/1/ | Ox und Esel": {
-  "de": "Ox und Esel finden in Bethlehem ein schreiendes Kind im Stall und beschützen es wie gute Eltern.",
-  "en": "Ox and Donkey find a crying baby in the stable in Bethlehem and protect it like good parents.",
-  "zh": "牛和驴在伯利恒的马厩里发现一个哭闹的婴儿，并像好父母一样保护他。",
-  "ages": [
-   6,
-   18
-  ],
-  "sha": "276429cfe4aa36ab"
- },
  "https://www.theaterhaus-frankfurt.de/event/ox-und-esel/2026-12-15/1/ | Ox und Esel": {
-  "de": "Ochs und Esel finden in ihrem Stall ein schreiendes Kind in der Krippe und beschützen es wie gute Eltern.",
-  "en": "Ox and donkey find a crying baby in their stable manger and protect it like caring parents.",
-  "zh": "牛和驴在马厩里发现一个哭泣的婴儿，像好父母一样照顾并保护他。",
+  "de": "Ox und Esel finden in Bethlehem ein kleines Kind in ihrem Stall und kümmern sich tapfer um es.",
+  "en": "Ox and Donkey find a baby crying in their stable in Bethlehem and bravely look after it.",
+  "zh": "牛和驴在伯利恒的马厩里发现一个哭泣的婴儿，并勇敢地照顾他。",
   "ages": [
    6,
    18
   ],
-  "sha": "db1a247a8a54360e"
+  "sha": "fbcec9a9c6c55430"
  },
  "https://www.theaterhaus-frankfurt.de/event/ox-und-esel/2026-12-16/2/ | Ox und Esel": {
-  "de": "Ox und Esel finden in ihrem Stall in Bethlehem ein schreiendes Kind und beschützen es.",
-  "en": "Ox and Donkey find a crying baby in their stable in Bethlehem and protect it.",
-  "zh": "Ox和Esel在伯利恒的马厩里发现一个哭泣的婴儿，并保护他。",
+  "de": "Ox und Esel finden in Bethlehem ein schreiendes Kind in der Krippe und beschützen es vor allen Gefahren.",
+  "en": "Ox and Donkey find a crying baby in the manger in Bethlehem and protect him from all dangers.",
+  "zh": "牛和驴在伯利恒的马槽里发现一个啼哭的婴儿，并保护他免受各种危险。",
   "ages": [
    6,
    18
   ],
-  "sha": "8adf146f1b380d44"
+  "sha": "fbcec9a9c6c55430"
  },
  "https://www.theaterhaus-frankfurt.de/event/ox-und-esel/2026-12-18/1/ | Ox und Esel": {
   "de": "Ox und Esel finden in einem Stall in Bethlehem ein schreiendes Baby und kümmern sich um es.",
@@ -8638,16 +8257,6 @@
   "none": true,
   "read": 1
  },
- "https://www.tonhalle.de/veranstaltung/fuehrungenguided-tours/21864-stars | To the Stars": {
-  "none": true,
-  "read": 1
- },
- "https://www.tonhalle.de/veranstaltung/fuehrungenguided-tours/21884-von-sternen-zu-stars | Von Sternen zu Stars": {
-  "de": "Die Veranstaltung erklärt, wie aus einem Planetarium ein Konzerthaus wurde und welche Kunstwerke zu entdecken sind.",
-  "en": "The event explains how a planetarium became a concert hall and which artworks can be seen in the Tonhalle.",
-  "zh": "介绍Tonhalle Düsseldorf音乐厅由天文馆改建而来的历史及其中的艺术品。",
-  "sha": "8ec41b9225f90b26"
- },
  "https://www.tonhalle.de/veranstaltung/komet/19505-hoehner | Höhner": {
   "none": true,
   "read": 1
@@ -8663,10 +8272,6 @@
   "read": 1
  },
  "https://www.tonhalle.de/veranstaltung/sternstunden/21504-weihnachtsoratorium | Weihnachtsoratorium": {
-  "none": true,
-  "read": 1
- },
- "https://www.tonhalle.de/veranstaltung/sternzeichen/20794-der-nussknacker | Der Nussknacker": {
   "none": true,
   "read": 1
  },
@@ -8761,6 +8366,11 @@
   "read": 1,
   "sha": "a55a9e5778b0de56"
  },
+ "https://www.visitduesseldorf.de/redirect/event/01a07fd0-b74e-7322-a5db-83ca494a74ee/de | Eishockey: Düsseldorfer EG - EV Landshut": {
+  "none": true,
+  "read": 1,
+  "sha": "a55a9e5778b0de56"
+ },
  "https://www.visitduesseldorf.de/redirect/event/01a08a1b-1cec-7325-8eef-53b3e561792e/de | La traviata": {
   "de": "Die Oper erzählt die Geschichte von Violetta Valéry, einer Edelkurtisane, die unheilbar krank ist.",
   "en": "The opera tells the story of Violetta Valéry, a courtesan who is incurably ill.",
@@ -8790,6 +8400,12 @@
   "en": "The exhibition shows works by artist Oğulcan Kuş at Galerie Anna Laudel.",
   "zh": "展览展出艺术家Oğulcan Kuş的作品，地点为Galerie Anna Laudel画廊。",
   "sha": "854f679caf803e24"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/01a0d210-fb75-72dd-a5ae-48e24fd7cf00/de | Eisstockschießen am Blumengroßmarkt Düsseldorf": {
+  "de": "Ein beheiztes Zelt neben dem Blumengroßmarkt bietet vier Eisstockbahnen für winterlichen Spaß mit Freunden.",
+  "en": "A heated tent beside the Blumengroßmarkt has four Eisstock lanes for winter fun with friends.",
+  "zh": "Blumengroßmarkt 花卉市场旁的加热帐篷里有四条冰凳滑道，供朋友冬季娱乐。",
+  "sha": "6cdeddca92800a97"
  },
  "https://www.visitduesseldorf.de/redirect/event/01a12005-92c8-73f3-b566-405104f42006/de | Der Wunschpunsch": {
   "none": true,
@@ -8849,12 +8465,6 @@
   "en": "Santa Claus sits at the Kö-Bogen Markt and welcomes the small guests.",
   "zh": "圣诞老人坐在Kö-Bogen Markt市集上，欢迎小朋友们。",
   "sha": "0468da550d3dc482"
- },
- "https://www.visitduesseldorf.de/redirect/event/01a18270-62fc-73a4-ae1b-92da2130306a/de | Sternzeichen: Der Nussknacker": {
-  "de": "Die Düsseldorfer Symphoniker spielen Tschaikowskys Nussknacker-Suite, Nielsens Flötenkonzert und eine Serenade von Ethel Smyth.",
-  "en": "The Düsseldorf Symphony Orchestra plays Tchaikovsky's Nutcracker suite, Nielsen's flute concerto and a serenade by Ethel Smyth.",
-  "zh": "乐团演奏柴可夫斯基《胡桃夹子》组曲、尼尔森长笛协奏曲等作品。",
-  "sha": "f61c148e1b544282"
  },
  "https://www.visitduesseldorf.de/redirect/event/01a18713-5ab4-721c-a3d8-a9c4464507c8/de | Julia Reisinger. Iniusta iustitia": {
   "none": true,
@@ -8992,6 +8602,12 @@
   "zh": "展出约120件迈森瓷器，主要是约1750年的人物瓷像，还有18世纪的家具和绘画。",
   "sha": "67791104ac65efdb"
  },
+ "https://www.visitduesseldorf.de/redirect/event/01a2620a-a0e0-72dd-880f-ac916136a7e2/de | Kampfsport: Next Wrestling League 02": {
+  "de": "Die Next Wrestling League veranstaltet in der Arena Castello einen Wrestling-Abend.",
+  "en": "The Next Wrestling League holds a wrestling evening at Arena Castello.",
+  "zh": "Next Wrestling League 第二轮在 Arena Castello 场馆举办摔跤之夜。",
+  "sha": "178c80205cd8aa7e"
+ },
  "https://www.visitduesseldorf.de/redirect/event/01a263fc-50b3-7ffb-9055-6bfc40fd92d8/de | Weihnachtscircus Düsseldorf 2026": {
   "de": "Kinder sehen eine Zirkusshow mit Magie, Spannung und Emotionen.",
   "en": "Children watch a circus show with magic, suspense and emotion.",
@@ -9008,6 +8624,18 @@
   "en": "A one-hour guided tour through the Old Town, past Königsallee and Kö-Bogen, to the Rhine promenade.",
   "zh": "参观老城区、Königsallee购物街和Kö-Bogen建筑群，并沿莱茵河畔步行。"
  },
+ "https://www.visitduesseldorf.de/redirect/event/41761c86-e4ad-4f4e-bb42-0b0a8aa55552/de | Weihnachtsmarkt Schloss Benrath": {
+  "de": "Der Weihnachtsmarkt auf dem Benrather Schlossvorplatz bietet festliche Atmosphäre und Ideen für ausgefallene Geschenke.",
+  "en": "The Christmas market on the Benrath Castle forecourt offers a festive atmosphere and ideas for unusual gifts.",
+  "zh": "Schloss Benrath 前广场的圣诞市场营造节日氛围，并提供新奇的礼物创意。",
+  "sha": "548be3b9d6c37a88"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/4a0d4607-270d-47d8-8ec3-3b0e3022593f/de | Märchen-Markt": {
+  "de": "Auf den Hütten zeigen Schattenrisse bekannte Märchen, und manche Figuren bewegen sich im Lichtspiel.",
+  "en": "Shadow silhouettes on the market huts retell well-known fairy tales, and some figures move in the lights.",
+  "zh": "市场小屋上的剪影讲述著名童话，部分人物在灯光中轻轻移动。",
+  "sha": "7eae14ae366067c3"
+ },
  "https://www.visitduesseldorf.de/redirect/event/4eae4032-b1d4-4354-9b10-0f5fc5b0eb2e/de | Düsseldorfs kulinarische Seele": {
   "de": "Kulinarischer Streifzug durch die Altstadt mit Kostproben lokaler Spezialitäten auf dem Carlsplatz und einem Crashkurs in einer Hausbrauerei.",
   "en": "A food walk through the Old Town with local specialities tasted at the Carlsplatz market and a crash course in a brewhouse.",
@@ -9019,11 +8647,33 @@
   "zh": "乘坐电动敞篷双层观光巴士游览杜塞尔多夫约1.5小时，可在七个站点下车。",
   "sha": "531c1f31db38a7db"
  },
+ "https://www.visitduesseldorf.de/redirect/event/6a7c5642-6d9d-43a8-a3ed-2e6a1c1510e4/de | Weihnachtsmarkt Bilk": {
+  "de": "Mehrere Stände laden zum Weihnachtsmarkt vor den Düsseldorf Arcaden in Bilk ein.",
+  "en": "Several stalls invite visitors to a Christmas market in front of the Düsseldorf Arcaden shopping centre in Bilk.",
+  "zh": "多个摊位在 Bilk 区 Düsseldorf Arcaden 购物中心前举办圣诞市场。",
+  "sha": "48b0076d44b96f07"
+ },
  "https://www.visitduesseldorf.de/redirect/event/6bb7ab58-320b-11ef-a74a-00163e2945d0/de | Raus ins Museum! Rein in Deine Sammlung": {
   "de": "Die Kunstsammlung Nordrhein-Westfalen zeigt im K20 ihre Sammlung neu, mit Werken von Etel Adnan bis Andy Warhol.",
   "en": "The Kunstsammlung Nordrhein-Westfalen presents its collection anew at K20, with works from Etel Adnan to Andy Warhol.",
   "zh": "Kunstsammlung Nordrhein-Westfalen 在K20重新展出藏品，包括埃特尔·阿德南至安迪·沃霍尔的作品。",
   "sha": "f70fb06edae75227"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/86e16c5d-7fc4-44db-9d5e-294ca29e88e0/de | Altstadt-Markt": {
+  "none": true,
+  "read": 1,
+  "sha": "029bb247a63d4b23"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/8f25c8a4-f5b8-46b6-9c06-bbde8db99253/de | Nachtwächter-Führung": {
+  "de": "Ein Nachtwächter in historischem Gewand führt abends durch die Altstadt und erzählt Geschichten über Lambertuskirche und Burgplatz.",
+  "en": "A night watchman in historical costume leads an evening walk through the Old Town and tells stories about Lambertuskirche.",
+  "zh": "夜间守卫带领漫步老城，讲述Lambertuskirche的故事。"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/905f9191-84de-4970-bebf-076367736f8a/de | Schadow-Markt": {
+  "de": "Ein Markt auf einer großen Einkaufsstraße in Düsseldorf, der Weihnachtsstimmung mit Shopping verbindet.",
+  "en": "A market on a major shopping street in Düsseldorf that combines Christmas atmosphere with shopping.",
+  "zh": "Schadow-Markt 市集位于杜塞尔多夫购物街上，结合圣诞氛围与购物。",
+  "sha": "bab74a0d3208318a"
  },
  "https://www.visitduesseldorf.de/redirect/event/9cc32f86-c54d-4f4e-a372-013fcdd151e1/de | Hänsel und Gretel": {
   "de": "Hänsel und Gretel spielen lieber, statt im Haushalt zu helfen, und zerschlagen dabei die Milchkanne.",
@@ -9042,6 +8692,30 @@
   "en": "Guildo Horn and Die Orthopädischen Strümpfe celebrate Christmas in their own style.",
   "zh": "Guildo Horn和Die Orthopädischen Strümpfe以自己的方式庆祝圣诞。",
   "sha": "47e54be4f84a5e8d"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/9d7e4e37-fe24-4383-8124-a3000003cd0d/de | Weihnachtszeit Nordstraße": {
+  "de": "Die Weihnachtszeit beginnt auf der Nordstraße in Pempelfort mit lebendiger Atmosphäre und Vielfalt.",
+  "en": "The Christmas season begins on Nordstraße in Pempelfort, with a lively atmosphere and variety.",
+  "zh": "Nordstraße 街的圣诞节活动拉开帷幕，氛围热闹，内容丰富多样。",
+  "sha": "0757cd9a047914fb"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/9d7e7260-faba-442b-8f40-0f9d3f393608/de | Weihnachtszauber Areal Böhler": {
+  "de": "Der Weihnachtsmarkt bietet Live-Musik, Mitmachaktionen, Kinderschminken und eine Puppenbühne; der Weihnachtsmann schaut vorbei.",
+  "en": "The Christmas market offers live music, hands-on activities, face painting and a puppet stage; Santa Claus also visits.",
+  "zh": "Areal Böhler 圣诞市场有现场音乐、互动活动、儿童彩绘和木偶剧场。",
+  "sha": "eab250c050a3b677"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/9d84607f-10e3-4f31-8872-cd14e796da7a/de | Benrather Weihnachtsdörfchen": {
+  "de": "Auf dem Weihnachtsdörfchen in Benrath stöbern Besucher in weihnachtlichen Hütten.",
+  "en": "Visitors browse in Christmas huts at the Benrath Christmas village.",
+  "zh": "游客在 Benrath 区的圣诞小村木屋中逛街选购。",
+  "sha": "adcc7e22303c3dba"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/9d96d473-93cd-49b1-a2b0-2c1414a636ec/de | DEG Winterwelt „Kö on Ice“": {
+  "de": "Auf der Königsallee gibt es eine Eisbahn mit Eislaufen, Eisstockschießen und einer gemütlichen Hütte.",
+  "en": "On Königsallee there is an ice rink with skating, ice stock sport and a cosy hut.",
+  "zh": "Königsallee 大街上有滑冰场、冰上掷冰壶游戏和温馨的小木屋。",
+  "sha": "7a8dc0f4b0d3a7ad"
  },
  "https://www.visitduesseldorf.de/redirect/event/9e77eebd-c242-4379-9d18-86659b6c85bc/de | Volksgarten parkrun Düsseldorf": {
   "de": "Ein ehrenamtlich organisierter Gemeinschaftslauf im Volksgarten, bei dem alle in ihrem eigenen Tempo mitlaufen können; kein Rennen.",
@@ -9089,6 +8763,12 @@
   "en": "A Kasperle puppet show is performed weekly on the stage at Gustaf-Gründgens-Platz.",
   "zh": "Gustaf-Gründgens-Platz 广场舞台每周上演 Kasperle 木偶剧。",
   "sha": "340d464d12d080cb"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/a048934a-4c75-40fe-bd58-63f011fc4018/de | The Winter Village": {
+  "de": "Entlang der Königsallee gibt es einen Weihnachtsmarkt mit traditionellen und modernen Designelementen in winterlicher Landschaft.",
+  "en": "Along Königsallee street, there is a Christmas market combining traditional and contemporary design in a winter setting.",
+  "zh": "沿着 Königsallee 大道有一个圣诞市场，融合传统与当代设计，营造冬季景致。",
+  "sha": "cbbffb5c94f63520"
  },
  "https://www.visitduesseldorf.de/redirect/event/a04af3ce-20ab-4aa2-9cf2-e098430aa5ec/de | Kunst im Untergrund - die Wehrhahn-Linie": {
   "de": "Die Führung besucht die sechs U-Bahn-Stationen der Wehrhahn-Linie, die von sechs Künstler*innen gestaltet wurden.",
@@ -9171,6 +8851,12 @@
   "zh": "芝加哥黑鹰队和渥太华参议员队在杜塞尔多夫进行一场NHL冰球比赛。",
   "sha": "16f8b983d217f80d"
  },
+ "https://www.visitduesseldorf.de/redirect/event/a1b6d60d-8d13-4f23-812a-26f21f5beaa0/de | Düsseldorfer Weihnachtsmarkt": {
+  "de": "Auf dem Weihnachtsmarkt riecht es nach gebrannten Mandeln und weihnachtlichen Gewürzen.",
+  "en": "The Christmas market smells of roasted almonds and Christmas spices.",
+  "zh": "圣诞市场上弥漫着烤杏仁和圣诞香料的气味。",
+  "sha": "8120e3847a5c27da"
+ },
  "https://www.visitduesseldorf.de/redirect/event/a1c3ba28-e036-4150-950f-6c4b159e1e18/de | Märchen im Grand-Hotel": {
   "de": "Eine Operette über die Tochter eines Filmproduzenten in einem südfranzösischen Grand-Hotel, mit Jazz, Tango und Walzer.",
   "en": "An operetta about a film producer's daughter at a southern French Grand Hotel, with jazz, tango and waltz music.",
@@ -9247,6 +8933,18 @@
   "de": "Die Führung zeigt die Architektur des MedienHafens am Rheinhafen, mit Bauten internationaler Stararchitekten.",
   "en": "The guided tour shows the architecture of the MedienHafen harbour district on the Rhine, with buildings by international star architects.",
   "zh": "导览介绍 MedienHafen 港区的建筑，包括国际明星建筑师设计的楼房。"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/bf03a18f-de9b-470e-9dc8-b956d798a492/de | Kö-Bogen-Markt": {
+  "de": "Ein moderner Weihnachtsmarkt zwischen Schauspielhaus und Kö-Bogen II.",
+  "en": "A modern Christmas market between the Schauspielhaus theatre and the Kö-Bogen II building.",
+  "zh": "位于Schauspielhaus与Kö-Bogen II之间的现代圣诞市场",
+  "sha": "f7ed33e3c6ee72a2"
+ },
+ "https://www.visitduesseldorf.de/redirect/event/e29a45c2-87ad-11ee-a30e-00163e2945d0/de | Weihnachtspromenade": {
+  "de": "Auf der Rheinuferpromenade zwischen Burgplatz und Altem Hafen gibt es einen Weihnachtsmarkt, der in Zusammenarbeit mit dem Circus-Theater Roncalli entsteht.",
+  "en": "A Christmas market on the Rhine promenade between Burgplatz and Altem Hafen, created together with the Roncalli circus theatre.",
+  "zh": "Rheinuferpromenade 滨河步道上的圣诞市场，位于 Burgplatz 与 Altem Hafen 之间。",
+  "sha": "660f3e87235c5acc"
  },
  "https://www.visitduesseldorf.de/redirect/event/e5c561b6-3981-455f-bdf3-eafafeff5b42/de | Panoramafahrt auf dem Rhein (KD Düsseldorf)": {
   "de": "Eine einstündige Rundfahrt auf dem Rhein zeigt die Sehenswürdigkeiten Düsseldorfs zwischen Altstadt und MedienHafen.",
