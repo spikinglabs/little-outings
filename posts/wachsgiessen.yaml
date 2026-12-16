@@ -1,0 +1,63 @@
+# A Rednote (小红书) festival explainer + discussion: Bleigießen, the German New Year's Eve game of pouring melted
+# metal into cold water and reading the shape, is banned since 2018; today's sets are tin or wax, and wax is the one
+# for children. Ends on a public question about how families spend Silvester (never about the kids).
+# Source (read 2026-12-16): test.de/Bleigiessen-Besser-bleifrei-ins-Neue-Jahr-4484000-0/ (Stiftung Warentest):
+# "Seit 2018 ist das beliebte Bleigießen verboten − denn Blei ist gesundheitsschädlich"; heating gives "giftige
+# Bleidämpfe"; "Bei den meisten Angeboten, die unter „Bleigießen“ firmieren, handelt es sich inzwischen um Sets mit
+# Zinn oder Wachs"; wax recommended for children. Lucky charms and "Dinner for One" left out: no source could be read.
+# History (find a post by its code: grep -l "code: WG3S" posts/):
+# - 2026-12-16 weekly topic post (Kunla AL-8): spoken voice, one ～ at most, no off-platform hints, @点点 for questions.
+#   Only one post this week, since L has not looked at CK8W and WZ4N yet.
+code: WG3S
+label: 跨年倒蜡 · 一起聊聊
+title: 德国跨年倒铅块？现在改倒蜡了
+until: 2026-12-31
+caption: |
+  在德国过跨年，可能听人说起 Bleigießen，倒铅块。
+
+  玩法挺简单：把一小块金属在勺子里化开，倒进冷水里，它一下子凝成一个怪形状，大家就看这个形状猜新一年的运气。
+
+  不过这个现在已经不能用铅了。从 2018 年起，带铅的套装就不让卖了，因为铅加热会冒出有毒的烟。
+
+  现在店里写着 Bleigießen 的，基本都是锡或者蜡做的。带娃玩的话，蜡的更合适一点。
+
+  有疑问评论区 @点点。
+
+  你家跨年一般怎么过？玩过倒蜡吗，倒出来过什么好玩的形状？评论区聊聊～
+tags: [德国跨年, Silvester, 德国习俗, 德国节日, 跨年, 德国带娃, 德国生活, 德国妈妈, 德国爸爸]
+cards:
+  - tone: gold
+    tag: 12-31 · 德国跨年
+    title: "德国跨年\n倒铅块？\n现在改倒蜡了"
+    big: true
+    lines:
+      - 一个老习俗的新玩法。
+    foot: 德国带娃 · 跨年
+  - tone: paper
+    tag: Bleigießen
+    title: 这是个啥玩法？
+    lines:
+      - 把一小块金属在勺子里化开。
+      - 倒进冷水，一下子凝成个怪形状。
+      - 大家看形状，猜新一年的运气。
+  - tone: red
+    tag: 2018 年起
+    title: 铅的不让卖了
+    lines:
+      - 铅加热会冒出有毒的烟。
+      - 所以带铅的套装从 2018 年起就不让卖了。
+  - tone: green
+    tag: 现在店里的
+    title: 换成了锡和蜡
+    lines:
+      - 写着 Bleigießen 的，基本都是锡或者蜡做的。
+      - 带娃玩的话，蜡的更合适一点。
+  - tone: ink
+    title: 你家跨年怎么过？
+    lines:
+      - 玩过倒蜡吗？倒出过啥好玩的形状？
+    rows:
+      - { when: "A", name: 倒蜡猜运气 }
+      - { when: "B", name: 出门看烟花 }
+      - { when: "C", name: 在家吃顿好的 }
+      - { when: "D", name: 早早睡觉 }
