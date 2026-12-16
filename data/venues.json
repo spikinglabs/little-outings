@@ -391,14 +391,6 @@
   },
   "read": 3
  },
- "https://suermondt-ludwig-museum.de/event/suermondt-museumsclub-12-2-2/2026-12-15/": {
-  "venue": null,
-  "guess": {
-   "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event title, website domain, and mention of Café Wunderkammer indicate it takes place at the Suermondt-Ludwig-Museum."
-  },
-  "read": 3
- },
  "https://suermondt-ludwig-museum.de/event/von-niedlich-bis-verrufen-tiere-in-der-kunst-2/": {
   "venue": null,
   "guess": {
@@ -753,14 +745,6 @@
  },
  "https://www.mfk-frankfurt.de/mc-events/vorfuehrung-der-historischen-briefsortieranlage/?mc_id=4328": {
   "venue": "Museum für Kommunikation Frankfurt"
- },
- "https://www.schauburg.net/de/programm/monster-lab": {
-  "venue": "Schauburg Labor in Ramersdorf",
-  "street": "Rosenheimer Straße 192"
- },
- "https://www.schauburg.net/de/programm/rache-der-boesewichte": {
-  "venue": "Schauburg Labor in Ramersdorf",
-  "street": "Rosenheimer Straße 192"
  },
  "https://www.visitduesseldorf.de/redirect/event/01a1a54c-6944-7127-8f69-192a5b63354e/de": {
   "venue": "Schloss Eller"
