@@ -317,10 +317,6 @@
   "guess": null,
   "read": 3
  },
- "https://ludwigforum.de/event/lufonauten-museumsclub-fuer-kinder/": {
-  "venue": "Kunstwerkstatt des Ludwig Forum",
-  "street": "Jülicher Straße 97–109"
- },
  "https://ludwigforum.de/event/sonntagsmalerei-2027-01-10/": {
   "venue": "Ludwig Forum Aachen",
   "street": "Jülicher Straße 97–109"
@@ -377,9 +373,6 @@
   "venue": "Suermondt-Ludwig-Museum"
  },
  "https://suermondt-ludwig-museum.de/event/kunst-croissants-und-konfituere-5-2-2-2/": {
-  "venue": "Suermondt-Ludwig-Museum"
- },
- "https://suermondt-ludwig-museum.de/event/kunst-croissants-und-konfituere-5-2-2/": {
   "venue": "Suermondt-Ludwig-Museum"
  },
  "https://suermondt-ludwig-museum.de/event/kuratorinnenfuehrung-finderlohn/": {
@@ -575,6 +568,75 @@
   "venue": "Stadtbücherei Düren",
   "street": "Stefan-Schwer-Straße 4-6"
  },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": null,
+  "guess": null,
+  "read": 3
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
+ "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/groer-buecherflohmarkt-des-foerdervereins-fuer-die-stadtbuecherei-24-01-2026_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_copy_cop": {
+  "venue": "Stadtbücherei Düren",
+  "street": "Stefan-Schwer-Straße 4-6"
+ },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/hase-und-igel": {
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
@@ -719,10 +781,6 @@
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/weihnachtliches-konzert-der-musikschule-dueren-in-der-marienkirche-16-12-2026": {
-  "venue": "Kath. Kirche St. Marien",
-  "street": "Franziskanerstraße"
- },
  "https://www.juedischesmuseum.de/besuch/detail/die-nazis-der-rabbi-und-die-kamera-fuehrung-dokumentarfilm-und-gespraech-2-1": {
   "venue": "DFF – Deutsches Filminstitut & Filmmuseum",
   "street": "Schaumainkai 41"
@@ -748,9 +806,6 @@
  },
  "https://www.visitduesseldorf.de/redirect/event/01a1a54c-6944-7127-8f69-192a5b63354e/de": {
   "venue": "Schloss Eller"
- },
- "https://www.visitduesseldorf.de/redirect/event/01a1edc4-2b68-73b2-aaae-673396a07a43/de": {
-  "venue": "Düsseldorfer Weihnachtsmarkt"
  },
  "https://www.visitduesseldorf.de/redirect/event/01a23103-25cb-7662-8069-6d87b369c48e/de": {
   "venue": "St. Mariä Empfängnis Kirche",
