@@ -14,12 +14,13 @@
 # - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
 # - 2026-12-18 L: "我感觉模式千篇一律，跟别人的很相似". Rewritten so each of the 5 posts has its own shape (here: hearsay vs what the draft says), cover with a number or question instead of a headline, and its own opening and ending.
 # - 2026-12-18 L: "风格也要有些区别于别人做的帖子风格，来点复杂度". Cards redrawn as info graphics in a paper-file look (grid paper, serif headlines, mono German labels): day squares, before/after flow, birth-year chart, law progress tracker, age bands.
+# - 2026-12-18 L: "如果是 draft那帖子应该说清楚". Every card of EG4M and SM9K now carries a red "草案/欧盟提议 · 还没…，现在照旧" bar, titles and first lines say draft/proposal; KG3W says the Kindergeld raise is only a draft.
 code: EG4M
-label: Elterngeld 改了吗 · 听说 vs 实际
-title: Elterngeld 改了吗？听说和实际
+label: Elterngeld 草案 · 还没通过
+title: Elterngeld 草案：听说和实际
 until: 2027-03-31
 caption: |
-  最近总看到有人说 Elterngeld 已经改了。其实还没有。
+  先说清楚：这篇讲的是草案，还没通过，现在 Elterngeld 照旧。最近总看到有人说已经改了，其实还没有。
 
   现在只有一份 Bundesregierung 的 Gesetzentwurf。Bundestag 原本 12 月 17 日一读（erste Lesung），结果从议程上撤下来了，新日期还没定。通过之前，一切照现在的规则。
 

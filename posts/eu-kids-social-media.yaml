@@ -12,12 +12,15 @@
 # - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
 # - 2026-12-18 L: "我感觉模式千篇一律，跟别人的很相似". Rewritten so each of the 5 posts has its own shape (here: question first, facts after), cover with a number or question instead of a headline, and its own opening and ending.
 # - 2026-12-18 L: "风格也要有些区别于别人做的帖子风格，来点复杂度". Cards redrawn as info graphics in a paper-file look (grid paper, serif headlines, mono German labels): day squares, before/after flow, birth-year chart, law progress tracker, age bands.
+# - 2026-12-18 L: "如果是 draft那帖子应该说清楚". Every card of EG4M and SM9K now carries a red "草案/欧盟提议 · 还没…，现在照旧" bar, titles and first lines say draft/proposal; KG3W says the Kindergeld raise is only a draft.
 code: SM9K
-label: 你家娃几岁有了自己的账号
-title: 你家娃几岁有了自己的社交账号？
+label: 欧盟提议 · 娃几岁能有社交账号
+title: 欧盟提议：娃几岁能有社交账号？
 until: 2027-03-31
 caption: |
-  想先问个问题：你家娃几岁有了自己的社交账号？
+  先说清楚：下面说的是欧盟的提议，还没定，现在一切照旧。
+
+  想问个问题：你家娃几岁有了自己的社交账号？
 
   问这个是因为欧盟在讨论一个数：15 岁。EU-Kommission 提了个法案叫 EU KIDS ACT，Bundesrat 11 月表态了，整体支持。还只是提议，什么时候落地不知道。
 
