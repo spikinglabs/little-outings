@@ -1,0 +1,65 @@
+# A Rednote (小红书) discussion post: the Elterngeld reform is only a cabinet draft; Bundestag first reading was taken
+# off the agenda on 17.12.2026. Told as "planned", with today's rules still in force.
+# Sources (read 2026-12-18):
+# - bundesregierung.de "Kabinett: Reform Elterngeld und Mutterschutz" (13.11.2026): 14 months Basiselterngeld,
+#   "je vier Monate pro Elternteil reserviert", six months shared freely; 80 Prozent Einkommensersatz in the reserved
+#   months, then 50 Prozent; minimum 300 → 330, maximum 1.800 → 1.900 Euro; both parents may again draw it at the same
+#   time without limit; "zum 1. November 2027 in Kraft treten"; single parents up to 14 months.
+# - bundestag.de Textarchiv kw51 "Abgesetzt: Erste Lesung zur Reform von Elterngeld und Mutterschutz": taken off the
+#   agenda of Thursday 17.12.2026, no new date (Drucksache 21/9748).
+# - Today's rate 65–67 % is BEEG § 2 (gesetze-im-internet.de/beeg/__2.html).
+# History (find a post by its code: grep -l "code: EG4M" posts/):
+# - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
+code: EG4M
+label: Elterngeld 要改 · 还只是草案
+title: Elterngeld 要大改？还只是草案
+until: 2027-03-31
+caption: |
+  最近好多人在说 Elterngeld 要改，先说清楚：现在还只是联邦政府的草案。联邦议院原本 12 月 17 日一读，结果从议程上撤下来了，新日期还没定。在通过之前，一切照现在的规则。
+
+  草案里大概是这样：一共还是 14 个月，爸妈各有 4 个月是专门留给自己的，剩下 6 个月两个人随便分。
+
+  自己那 4 个月按以前收入的 80% 补，其他月份按 50%。现在一般是 65% 到 67%。最低从 300 欧涨到 330 欧，最高从 1800 欧涨到 1900 欧。两个人也可以同时领，不再限制。
+
+  计划是 2027 年 11 月 1 日生效。
+
+  说实话这个对明年准备要娃的家庭影响挺大的。你觉得这样改是更好了还是更差了？你家当时是怎么分的？有疑问评论区 @点点～
+tags: [Elterngeld, 德国带娃, 德国育儿, 德国生娃, 育儿假, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: rose
+    tag: 先说清楚
+    title: "Elterngeld\n要大改？\n还只是草案"
+    big: true
+    lines:
+      - 议会一读被撤下，新日期没定。
+    foot: 准备要娃的看一眼
+  - tone: paper
+    tag: 草案里
+    title: 14 个月怎么分
+    rows:
+      - { when: "妈妈", name: 4 个月留给自己 }
+      - { when: "爸爸", name: 4 个月留给自己 }
+      - { when: "剩下", name: 6 个月两人随便分 }
+  - tone: gold
+    tag: 草案里
+    title: 补多少
+    rows:
+      - { when: "自己那 4 个月", name: 收入的 80% }
+      - { when: "其他月份", name: 收入的 50% }
+      - { when: "最低 · 最高", name: 330 欧 · 1900 欧 }
+    note: 现在一般是 65% 到 67%，300 到 1800 欧。
+  - tone: sky
+    tag: 时间
+    title: 计划 2027 年 11 月
+    lines:
+      - 还要议会通过才算数。
+      - 在那之前，照现在的规则。
+  - tone: ink
+    title: 你觉得怎么样？
+    lines:
+      - 你家当时怎么分的？评论区聊聊。
+    rows:
+      - { when: "A", name: 改得更好了 }
+      - { when: "B", name: 改得更差了 }
+      - { when: "C", name: 有好有坏 }
+      - { when: "D", name: 跟我家没关系了 }

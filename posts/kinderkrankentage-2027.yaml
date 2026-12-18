@@ -1,0 +1,68 @@
+# A Rednote (小红书) explainer: from 1 Jan 2027 the days of Kinderkrankengeld (paid leave to care for a sick child) go
+# back from 15 to 10 per child and parent, because the higher number in the law is written for 2026 only.
+# Sources (read 2026-12-18):
+# - gesetze-im-internet.de/sgb_5/__45.html, SGB V § 45 Abs. 2: "in jedem Kalenderjahr für jedes Kind längstens für
+#   10 Arbeitstage, für alleinerziehende Versicherte längstens für 20 Arbeitstage ... nicht mehr als 25 Arbeitstage,
+#   für alleinerziehende Versicherte für nicht mehr als 50"; 90 Prozent des ausgefallenen Nettoarbeitsentgelts.
+#   Abs. 2a: "in dem Kalenderjahr 2026 für jedes Kind längstens für 15 Arbeitstage, ... 30 ... 35 ... 70".
+#   Abs. 1: nach ärztlichem Zeugnis; Kind unter 12 (or disabled and dependent on help); the child is insured.
+# - bundesrat.de BundesratKOMPAKT 1071 (18.12.2026): the Pflegereform is on today's agenda; the post does not claim
+#   anything about it, only what the law says now, so a late change would make the post outdated, not wrong today.
+# History (find a post by its code: grep -l "code: KB7R" posts/):
+# - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
+code: KB7R
+label: 娃生病请假 · 2027 变回 10 天
+title: 明年起，娃生病能请的假变少了
+until: 2027-01-31
+caption: |
+  上班的爸妈注意一下，娃生病在家陪护的天数，明年要变少了。
+
+  德国这个叫 Kinderkrankentage，娃病了有医生证明，就可以请假在家照顾，医保按净工资的 90% 补。娃要在 12 岁以下，而且是法定医保。
+
+  今年是每个娃、每个家长 15 天，单亲 30 天。但法律里这个 15 天只写了 2026 这一年。
+
+  按现在的法条，从 2027 年 1 月起又回到每个娃每个家长 10 天，单亲 20 天。家里几个娃的，一个家长一年最多 25 天，单亲最多 50 天。今年这两个数是 35 和 70。
+
+  出处是社会法典第五卷（SGB V）第 45 条，原文写得挺清楚。
+
+  冬天娃一病就是好几天，你家今年的 15 天够用吗？明年少了 5 天打算怎么排？有疑问评论区 @点点，经验也欢迎分享～
+tags: [德国带娃, 德国育儿, 孩子生病, 德国医保, 德国上班, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: red
+    tag: 2027 年 1 月起
+    title: "娃生病请假\n明年变少了"
+    big: true
+    lines:
+      - 每个娃每个家长，15 天变回 10 天。
+    foot: 上班的爸妈看一眼
+  - tone: paper
+    tag: 先说是啥
+    title: Kinderkrankentage
+    lines:
+      - 娃病了，有医生证明，可以请假在家照顾。
+      - 医保按净工资的 90% 补。
+      - 娃 12 岁以下，法定医保。
+  - tone: gold
+    tag: 每个娃 · 每个家长
+    title: 今年和明年
+    rows:
+      - { when: "2026", name: "15 天，单亲 30 天" }
+      - { when: "2027", name: "10 天，单亲 20 天" }
+    note: 15 天在法律里只写了 2026 这一年。
+  - tone: sky
+    tag: 家里几个娃
+    title: 一年最多几天
+    rows:
+      - { when: "2026", name: "35 天，单亲 70 天" }
+      - { when: "2027", name: "25 天，单亲 50 天" }
+    note: 出处：社会法典第五卷（SGB V）第 45 条。
+  - tone: ink
+    title: 你家今年够用吗？
+    lines:
+      - 明年少了 5 天，打算怎么排？
+      - 评论区聊聊。
+    rows:
+      - { when: "A", name: 今年 15 天都用完了 }
+      - { when: "B", name: 用了一半左右 }
+      - { when: "C", name: 基本没用上 }
+      - { when: "D", name: 家里有人帮忙带 }

@@ -1,0 +1,70 @@
+# A Rednote (小红书) explainer: the Frühstartrente, 10 euros a month from the state for each child from age 6 to 18,
+# starts in 2027 with children born in 2020.
+# Sources (read 2026-12-18):
+# - bundesrat.de BundesratKOMPAKT 1070, TOP 4 (20.11.2026): "Bundesrat stimmt Frühstartrente zu"; "Beginnend mit dem
+#   Geburtsjahrgang 2020 erhalten Kinder vom vollendeten 6. Lebensjahr bis zum 18. Geburtstag eine staatliche
+#   Einzahlung von monatlich zehn Euro"; 1.440 Euro in all; by the ZfA; "Ein gesonderter Antrag ist dabei nicht
+#   erforderlich"; parents may open "einen individuellen Vertrag für ein zertifiziertes Standarddepot" and add "bis zu
+#   6.840 Euro pro Kalenderjahr"; without one "legt der Bund die Mittel kollektiv am Kapitalmarkt an" (Bundesbank);
+#   "Ausgezahlt wird die Rente erst nach Vollendung des 65. Lebensjahres"; in force mostly 1.1.2027, "gilt aber bereits
+#   für Kinder, die im Kalenderjahr 2026 ... das sechste Lebensjahr vollendet haben".
+# - deutsche-rentenversicherung.de Frühstart-Rente FAQ (Stand 19.10.2026): first cohorts 2020 and 2021, each year the
+#   children then turning six; first residence in Germany.
+# No provider or bank names (brand rule).
+# History (find a post by its code: grep -l "code: FS6R" posts/):
+# - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
+code: FS6R
+label: Frühstartrente · 每月 10 欧
+title: 2020年生的娃，国家每月存10欧
+until: 2027-06-30
+caption: |
+  家里有 2020 年出生的娃的，这个可以了解一下。
+
+  德国新出了个 Frühstartrente，可以理解成国家帮娃从小存养老钱。联邦参议院 11 月已经通过，大部分 2027 年 1 月 1 日生效。
+
+  规则挺简单：娃满 6 岁起，国家每个月往娃的养老账户里放 10 欧，一直放到 18 岁，加起来一共 1440 欧。2020 年出生的最先轮到，之后每年满 6 岁的那批接着进来。娃要在德国有第一住所。
+
+  不用申请。家长要是啥也不做，这笔钱由国家统一拿去投资，联邦银行管着。家长也可以自己给娃开一个认证过的标准账户，每年最多再往里加 6840 欧。
+
+  注意这是养老钱，65 岁之后才能取出来，中途不能当零花钱用。
+
+  你会自己给娃开账户往里加钱，还是就让国家统一投？有疑问评论区 @点点～
+tags: [德国带娃, 德国育儿, 德国养老, 给孩子存钱, 德国生活, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: mint
+    tag: 2027 年起
+    title: "国家每月\n给娃存 10 欧"
+    big: true
+    lines:
+      - 2020 年出生的娃最先轮到。
+    foot: Frühstartrente
+  - tone: paper
+    tag: 规则
+    title: 6 岁到 18 岁
+    rows:
+      - { when: "每月", name: 10 欧 }
+      - { when: "12 年", name: 一共 1440 欧 }
+      - { when: "谁先", name: 2020 年出生的，之后每年满 6 岁的 }
+    note: 联邦参议院 11 月已通过。
+  - tone: gold
+    tag: 家长要做啥
+    title: 不用申请
+    lines:
+      - 啥也不做，国家统一投资，联邦银行管。
+      - 也可以自己给娃开认证账户。
+      - 自己开的，每年最多再加 6840 欧。
+  - tone: rose
+    tag: 注意
+    title: 这是养老钱
+    lines:
+      - 65 岁之后才能取出来。
+      - 中途不能拿来花。
+  - tone: ink
+    title: 你会怎么选？
+    lines:
+      - 评论区聊聊。
+    rows:
+      - { when: "A", name: 自己开账户，还往里加 }
+      - { when: "B", name: 自己开，只放国家的 10 欧 }
+      - { when: "C", name: 就让国家统一投 }
+      - { when: "D", name: 还没想好 }

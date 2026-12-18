@@ -1,0 +1,72 @@
+# A Rednote (小红书) explainer: from 2027 Kindergeld is paid without an application, in two steps (further children
+# first, first-born children later in 2027). The 2027 amount is left out on purpose: the raise to 267 euros is only a
+# draft (Einkommensteuerreformgesetz 2027) and is not on the Bundesrat's agenda of 18.12.2026, so 259 euros stays.
+# Sources (read 2026-12-18):
+# - bundesrat.de BundesratKOMPAKT 1068, TOP 4 (25.09.2026): "Bundesrat stimmt zu: Antragsloses Kindergeld kommt 2027";
+#   paid once the child has a Steuer-ID and the Familienkasse knows all facts, "insbesondere die Kontoverbindung";
+#   step 1: "für jedes weitere Kind ... an die Person ausgezahlt ..., die bislang das Kindergeld erhält"; step 2
+#   first-born children, "nur, wenn mindestens ein Elternteil gemeinsam mit dem Kind in Deutschland wohnt, die
+#   Bankverbindung bekannt ist und mindestens ein Elternteil in Deutschland arbeitet"; otherwise the Begrüßungsschreiben
+#   as now; "Es tritt am 1. Januar 2027 in Kraft."
+# - bundesregierung.de Leichte Sprache "Kinder-Geld bald ohne Antrag" (20.03.2026): from spring 2027 for families who
+#   already get Kindergeld, from autumn 2027 for all.
+# - bundesrat.de BundesratKOMPAKT 1069 (16.10.2026) + 1071 agenda (18.12.2026): the 267-euro raise is still a draft.
+# History (find a post by its code: grep -l "code: KG3W" posts/):
+# - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
+code: KG3W
+label: Kindergeld 不用申请了
+title: 明年起 Kindergeld 不用申请了
+until: 2027-12-31
+caption: |
+  生过娃的都知道，德国生完娃要办一堆手续，Kindergeld 申请就是其中一个。明年开始这个能省了。
+
+  联邦参议院 9 月已经通过，2027 年 1 月 1 日生效：只要娃有了税号，家庭局（Familienkasse）手里信息齐，特别是知道你的银行账户，就直接打钱，不用再申请。
+
+  分两步走。第一步是二胎、三胎，钱直接打给现在领 Kindergeld 的那位家长，按联邦政府的说法是 2027 年春天开始。第二步才是头胎，说的是 2027 年秋天。
+
+  头胎有条件：至少一个家长和娃一起住在德国，至少一个家长在德国工作，银行账户也得是已知的。不满足的话，还是跟现在一样，生完会收到一封欢迎信，照着办就行。
+
+  另外说一句，明年 Kindergeld 涨不涨、涨多少，法律还没走完，我们等定了再说。
+
+  你家当时申请 Kindergeld 顺利吗？等了多久？有疑问评论区 @点点～
+tags: [德国带娃, Kindergeld, 德国育儿, 德国生娃, 新手爸妈, 德国生活, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: green
+    tag: 2027 年起
+    title: "Kindergeld\n不用再填申请了"
+    big: true
+    lines:
+      - 联邦参议院 9 月已通过，1 月 1 日生效。
+    foot: 生娃的看一眼
+  - tone: paper
+    tag: 怎么拿到钱
+    title: 家庭局直接打钱
+    lines:
+      - 娃有了税号。
+      - 家庭局知道你的银行账户，信息齐全。
+      - 不用再单独申请。
+  - tone: gold
+    tag: 分两步
+    title: "先二胎\n再头胎"
+    rows:
+      - { when: "2027 春", name: 二胎、三胎，打给现在领钱的家长 }
+      - { when: "2027 秋", name: 头胎也一样 }
+    note: 时间是联邦政府给的说法。
+  - tone: sky
+    tag: 头胎的条件
+    title: 这几条都要满足
+    lines:
+      - 至少一个家长和娃住在德国。
+      - 至少一个家长在德国工作。
+      - 银行账户是已知的。
+    note: 不满足就跟现在一样，照欢迎信办。
+  - tone: ink
+    title: 你家当时顺利吗？
+    lines:
+      - 金额涨不涨还没定，定了再说。
+      - 评论区聊聊。
+    rows:
+      - { when: "A", name: 很快就到账了 }
+      - { when: "B", name: 等了一两个月 }
+      - { when: "C", name: 来回补材料 }
+      - { when: "D", name: 还没申请过 }

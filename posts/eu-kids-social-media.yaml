@@ -1,0 +1,58 @@
+# A Rednote (小红书) discussion post: the EU KIDS ACT proposal (social media only from 15, parent-linked mini accounts
+# at 13–14, none of their own under 13). Only a proposal: the Bundesrat gave its opinion, nothing is decided.
+# Source (read 2026-12-18): bundesrat.de BundesratKOMPAKT 1070, TOP 45 (20.11.2026) "EU-Pläne zum Schutz von
+#   Jugendlichen in sozialen Medien": "Jugendliche erst ab 15 Jahren eigenständige Konten"; "Für 13- und 14-Jährige
+#   sollen Eltern Mini-Konten einrichten dürfen, die mit ihren eigenen Konten verbunden sind"; "Kinder im Alter von drei
+#   bis unter 13 Jahren hingegen sollen keinen eigenen Zugang"; kids' video services via parent accounts, limit "auf eine
+#   Stunde täglich"; ban on "endloses Scrollen", push messages at night, contact by strangers; age checks; the Bundesrat
+#   "sieht die Pläne aus Brüssel überwiegend positiv"; the federal government takes the opinion into its Council position.
+# History (find a post by its code: grep -l "code: SM9K" posts/):
+# - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
+code: SM9K
+label: 15 岁前不能自己玩社交媒体？
+title: 欧盟想让娃 15 岁才能自己玩社交媒体
+until: 2027-03-31
+caption: |
+  这个还只是欧盟的提议，没定，但挺值得聊聊。
+
+  欧盟委员会提了个法案，叫 EU KIDS ACT。按德国联邦参议院 11 月的介绍，大概是这样：15 岁起才能自己开社交媒体账号。13、14 岁的，家长可以给开一个跟自己账号连着的小号。13 岁以下就不能有自己的账号了，只能用家长管着的账号看专门给小孩的视频，家长还能设成一天最多一小时。
+
+  还有几条是管平台的：不让给未成年人无限下滑刷，晚上睡觉时间不推送，陌生人不能随便来私信，开账号要核实年龄。
+
+  联邦参议院整体是支持的。接下来还要欧盟层面谈，啥时候能落地还不知道。
+
+  你家娃几岁开始有自己的账号的？你觉得 15 岁合适吗？有疑问评论区 @点点～
+tags: [德国带娃, 德国育儿, 孩子用手机, 社交媒体, 德国生活, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: sky
+    tag: 欧盟提议 · 还没定
+    title: "15 岁才能\n自己玩\n社交媒体？"
+    big: true
+    lines:
+      - EU KIDS ACT，联邦参议院整体支持。
+    foot: 有娃的聊聊
+  - tone: paper
+    tag: 提议里
+    title: 按年龄分
+    rows:
+      - { when: "15 岁起", name: 自己开账号 }
+      - { when: "13、14 岁", name: 家长开的小号，连着家长账号 }
+      - { when: "13 岁以下", name: 没有自己的账号 }
+    note: 小孩可用家长账号看儿童视频，可限一天一小时。
+  - tone: gold
+    tag: 提议里
+    title: 平台要做到
+    lines:
+      - 不让无限下滑刷。
+      - 晚上睡觉时间不推送。
+      - 陌生人不能随便私信。
+      - 开账号要核实年龄。
+  - tone: ink
+    title: 你觉得 15 岁合适吗？
+    lines:
+      - 你家娃几岁有自己的账号？评论区聊聊。
+    rows:
+      - { when: "A", name: 合适，早该管了 }
+      - { when: "B", name: 太晚了，12 岁差不多 }
+      - { when: "C", name: 家长自己管就行 }
+      - { when: "D", name: 还没想过这事 }
