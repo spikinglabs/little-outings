@@ -13,6 +13,7 @@
 # No provider or bank names (brand rule).
 # History (find a post by its code: grep -l "code: FS6R" posts/):
 # - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
+# - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
 code: FS6R
 label: Frühstartrente · 每月 10 欧
 title: 2020年生的娃，国家每月存10欧
@@ -20,11 +21,11 @@ until: 2027-06-30
 caption: |
   家里有 2020 年出生的娃的，这个可以了解一下。
 
-  德国新出了个 Frühstartrente，可以理解成国家帮娃从小存养老钱。联邦参议院 11 月已经通过，大部分 2027 年 1 月 1 日生效。
+  德国新出了个 Frühstartrente，可以理解成国家帮娃从小存养老钱。Bundesrat 11 月已经通过，大部分 2027 年 1 月 1 日生效。
 
-  规则挺简单：娃满 6 岁起，国家每个月往娃的养老账户里放 10 欧，一直放到 18 岁，加起来一共 1440 欧。2020 年出生的最先轮到，之后每年满 6 岁的那批接着进来。娃要在德国有第一住所。
+  规则挺简单：娃满 6 岁起，国家每个月往娃的养老账户里放 10 欧，一直放到 18 岁，加起来一共 1440 欧。2020 年出生的最先轮到，之后每年满 6 岁的那批接着进来。娃要在德国有第一住所（Hauptwohnsitz）。
 
-  不用申请。家长要是啥也不做，这笔钱由国家统一拿去投资，联邦银行管着。家长也可以自己给娃开一个认证过的标准账户，每年最多再往里加 6840 欧。
+  不用申请。家长要是啥也不做，这笔钱由国家统一拿去投资，Bundesbank 管着，每月打钱的是 Zentrale Zulagenstelle für Altersvermögen（ZfA）。家长也可以自己给娃开一个认证过的标准账户（zertifiziertes Standarddepot），每年最多再往里加 6840 欧。
 
   注意这是养老钱，65 岁之后才能取出来，中途不能当零花钱用。
 
@@ -45,13 +46,13 @@ cards:
       - { when: "每月", name: 10 欧 }
       - { when: "12 年", name: 一共 1440 欧 }
       - { when: "谁先", name: 2020 年出生的，之后每年满 6 岁的 }
-    note: 联邦参议院 11 月已通过。
+    note: Bundesrat 11 月已通过。
   - tone: gold
     tag: 家长要做啥
     title: 不用申请
     lines:
-      - 啥也不做，国家统一投资，联邦银行管。
-      - 也可以自己给娃开认证账户。
+      - 啥也不做，国家统一投资，Bundesbank 管。
+      - 也可以自己开 zertifiziertes Standarddepot。
       - 自己开的，每年最多再加 6840 欧。
   - tone: rose
     tag: 注意

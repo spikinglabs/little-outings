@@ -13,6 +13,7 @@
 # - bundesrat.de BundesratKOMPAKT 1069 (16.10.2026) + 1071 agenda (18.12.2026): the 267-euro raise is still a draft.
 # History (find a post by its code: grep -l "code: KG3W" posts/):
 # - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
+# - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
 code: KG3W
 label: Kindergeld 不用申请了
 title: 明年起 Kindergeld 不用申请了
@@ -20,11 +21,11 @@ until: 2027-12-31
 caption: |
   生过娃的都知道，德国生完娃要办一堆手续，Kindergeld 申请就是其中一个。明年开始这个能省了。
 
-  联邦参议院 9 月已经通过，2027 年 1 月 1 日生效：只要娃有了税号，家庭局（Familienkasse）手里信息齐，特别是知道你的银行账户，就直接打钱，不用再申请。
+  Bundesrat 9 月已经通过，2027 年 1 月 1 日生效：只要娃有了税号（Steuer-ID），Familienkasse 手里信息齐，特别是知道你的银行账户，就直接打钱，不用再交 Antrag。
 
-  分两步走。第一步是二胎、三胎，钱直接打给现在领 Kindergeld 的那位家长，按联邦政府的说法是 2027 年春天开始。第二步才是头胎，说的是 2027 年秋天。
+  分两步走。第一步是二胎、三胎，钱直接打给现在领 Kindergeld 的那位家长，按联邦政府（Bundesregierung）的说法是 2027 年春天开始。第二步才是头胎，说的是 2027 年秋天。
 
-  头胎有条件：至少一个家长和娃一起住在德国，至少一个家长在德国工作，银行账户也得是已知的。不满足的话，还是跟现在一样，生完会收到一封欢迎信，照着办就行。
+  头胎有条件：至少一个家长和娃一起住在德国，至少一个家长在德国工作，银行账户也得是已知的。不满足的话，还是跟现在一样，生完会收到 Familienkasse 的欢迎信（Begrüßungsschreiben），照着办就行。
 
   另外说一句，明年 Kindergeld 涨不涨、涨多少，法律还没走完，我们等定了再说。
 
@@ -36,22 +37,22 @@ cards:
     title: "Kindergeld\n不用再填申请了"
     big: true
     lines:
-      - 联邦参议院 9 月已通过，1 月 1 日生效。
+      - Bundesrat 9 月已通过，1 月 1 日生效。
     foot: 生娃的看一眼
   - tone: paper
     tag: 怎么拿到钱
-    title: 家庭局直接打钱
+    title: Familienkasse 直接打钱
     lines:
-      - 娃有了税号。
-      - 家庭局知道你的银行账户，信息齐全。
-      - 不用再单独申请。
+      - 娃有了税号（Steuer-ID）。
+      - Familienkasse 知道你的银行账户，信息齐全。
+      - 不用再单独交 Antrag。
   - tone: gold
     tag: 分两步
     title: "先二胎\n再头胎"
     rows:
       - { when: "2027 春", name: 二胎、三胎，打给现在领钱的家长 }
       - { when: "2027 秋", name: 头胎也一样 }
-    note: 时间是联邦政府给的说法。
+    note: 时间是 Bundesregierung 给的说法。
   - tone: sky
     tag: 头胎的条件
     title: 这几条都要满足
@@ -59,7 +60,7 @@ cards:
       - 至少一个家长和娃住在德国。
       - 至少一个家长在德国工作。
       - 银行账户是已知的。
-    note: 不满足就跟现在一样，照欢迎信办。
+    note: 不满足就跟现在一样，照 Begrüßungsschreiben 办。
   - tone: ink
     title: 你家当时顺利吗？
     lines:
