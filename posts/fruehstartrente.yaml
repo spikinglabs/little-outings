@@ -11,61 +11,42 @@
 # - deutsche-rentenversicherung.de Frühstart-Rente FAQ (Stand 19.10.2026): first cohorts 2020 and 2021, each year the
 #   children then turning six; first residence in Germany.
 # No provider or bank names (brand rule).
+# Cards are ready-made pictures (posts/pictures/fs6r-*.png), drawn from HTML (sources in project files rednote-sets/family-rules-2027/cards-src/).
 # History (find a post by its code: grep -l "code: FS6R" posts/):
 # - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
 # - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
+# - 2026-12-18 L: "我感觉模式千篇一律，跟别人的很相似". Rewritten so each of the 5 posts has its own shape (here: look up by birth year), cover with a number or question instead of a headline, and its own opening and ending.
+# - 2026-12-18 L: "风格也要有些区别于别人做的帖子风格，来点复杂度". Cards redrawn as info graphics in a paper-file look (grid paper, serif headlines, mono German labels): day squares, before/after flow, birth-year chart, law progress tracker, age bands.
 code: FS6R
-label: Frühstartrente · 每月 10 欧
-title: 2020年生的娃，国家每月存10欧
+label: Frühstartrente · 按出生年份对一下
+title: 娃哪年生的？对一下这笔 1440 欧
 until: 2027-06-30
 caption: |
-  家里有 2020 年出生的娃的，这个可以了解一下。
+  先看娃是哪年生的，再往下看。
 
-  德国新出了个 Frühstartrente，可以理解成国家帮娃从小存养老钱。Bundesrat 11 月已经通过，大部分 2027 年 1 月 1 日生效。
+  德国新出的 Frühstartrente，是国家帮娃从小存养老钱。Bundesrat 11 月已经通过，大部分 2027 年 1 月 1 日生效。
 
-  规则挺简单：娃满 6 岁起，国家每个月往娃的养老账户里放 10 欧，一直放到 18 岁，加起来一共 1440 欧。2020 年出生的最先轮到，之后每年满 6 岁的那批接着进来。娃要在德国有第一住所（Hauptwohnsitz）。
+  2020 年生的，2026 年满 6 岁，最先轮到。2021 年生的，2027 年满 6 岁后开始。之后每年满 6 岁的那批接着进来。2019 年和更早出生的就没有了。娃要在德国有 Hauptwohnsitz。
 
-  不用申请。家长要是啥也不做，这笔钱由国家统一拿去投资，Bundesbank 管着，每月打钱的是 Zentrale Zulagenstelle für Altersvermögen（ZfA）。家长也可以自己给娃开一个认证过的标准账户（zertifiziertes Standarddepot），每年最多再往里加 6840 欧。
+  满 6 岁起每月 10 欧，放到 18 岁，12 年一共 1440 欧。不用申请。65 岁之后才能取，中途动不了。
 
-  注意这是养老钱，65 岁之后才能取出来，中途不能当零花钱用。
+  家长有两个选择。啥也不做，钱由国家统一投资，Bundesbank 管。或者自己给娃开一个 zertifiziertes Standarddepot，每年最多再往里加 6840 欧。
 
-  你会自己给娃开账户往里加钱，还是就让国家统一投？有疑问评论区 @点点～
+  你家娃是哪年的？会自己开账户往里加钱吗？
 tags: [德国带娃, 德国育儿, 德国养老, 给孩子存钱, 德国生活, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
 cards:
-  - tone: mint
-    tag: 2027 年起
-    title: "国家每月\n给娃存 10 欧"
-    big: true
-    lines:
-      - 2020 年出生的娃最先轮到。
-    foot: Frühstartrente
   - tone: paper
-    tag: 规则
-    title: 6 岁到 18 岁
-    rows:
-      - { when: "每月", name: 10 欧 }
-      - { when: "12 年", name: 一共 1440 欧 }
-      - { when: "谁先", name: 2020 年出生的，之后每年满 6 岁的 }
-    note: Bundesrat 11 月已通过。
-  - tone: gold
-    tag: 家长要做啥
-    title: 不用申请
-    lines:
-      - 啥也不做，国家统一投资，Bundesbank 管。
-      - 也可以自己开 zertifiziertes Standarddepot。
-      - 自己开的，每年最多再加 6840 欧。
-  - tone: rose
-    tag: 注意
-    title: 这是养老钱
-    lines:
-      - 65 岁之后才能取出来。
-      - 中途不能拿来花。
-  - tone: ink
-    title: 你会怎么选？
-    lines:
-      - 评论区聊聊。
-    rows:
-      - { when: "A", name: 自己开账户，还往里加 }
-      - { when: "B", name: 自己开，只放国家的 10 欧 }
-      - { when: "C", name: 就让国家统一投 }
-      - { when: "D", name: 还没想好 }
+    picture: fs6r-1.png
+    title: 1440 欧
+  - tone: paper
+    picture: fs6r-2.png
+    title: 你家娃轮到没
+  - tone: paper
+    picture: fs6r-3.png
+    title: 144 个月乘 10 欧
+  - tone: paper
+    picture: fs6r-4.png
+    title: 交给国家还是自己开
+  - tone: paper
+    picture: fs6r-5.png
+    title: 你会往里加钱吗

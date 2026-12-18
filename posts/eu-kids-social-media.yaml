@@ -6,54 +6,37 @@
 #   bis unter 13 Jahren hingegen sollen keinen eigenen Zugang"; kids' video services via parent accounts, limit "auf eine
 #   Stunde täglich"; ban on "endloses Scrollen", push messages at night, contact by strangers; age checks; the Bundesrat
 #   "sieht die Pläne aus Brüssel überwiegend positiv"; the federal government takes the opinion into its Council position.
+# Cards are ready-made pictures (posts/pictures/sm9k-*.png), drawn from HTML (sources in project files rednote-sets/family-rules-2027/cards-src/).
 # History (find a post by its code: grep -l "code: SM9K" posts/):
 # - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
 # - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
+# - 2026-12-18 L: "我感觉模式千篇一律，跟别人的很相似". Rewritten so each of the 5 posts has its own shape (here: question first, facts after), cover with a number or question instead of a headline, and its own opening and ending.
+# - 2026-12-18 L: "风格也要有些区别于别人做的帖子风格，来点复杂度". Cards redrawn as info graphics in a paper-file look (grid paper, serif headlines, mono German labels): day squares, before/after flow, birth-year chart, law progress tracker, age bands.
 code: SM9K
-label: 15 岁前不能自己玩社交媒体？
-title: 欧盟想让娃 15 岁才能自己玩社交媒体
+label: 你家娃几岁有了自己的账号
+title: 你家娃几岁有了自己的社交账号？
 until: 2027-03-31
 caption: |
-  这个还只是欧盟的提议，没定，但挺值得聊聊。
+  想先问个问题：你家娃几岁有了自己的社交账号？
 
-  EU-Kommission 提了个法案，叫 EU KIDS ACT。按 Bundesrat 11 月的介绍，大概是这样：15 岁起才能自己开社交媒体账号。13、14 岁的，家长可以给开一个跟自己账号连着的小号。13 岁以下就不能有自己的账号了，只能用家长管着的账号看专门给小孩的视频，家长还能设成一天最多一小时。
+  问这个是因为欧盟在讨论一个数：15 岁。EU-Kommission 提了个法案叫 EU KIDS ACT，Bundesrat 11 月表态了，整体支持。还只是提议，什么时候落地不知道。
 
-  还有几条是管平台的：不让给未成年人无限下滑刷，晚上睡觉时间不推送，陌生人不能随便来私信，开账号要核实年龄（Altersfeststellung）。
+  按 Bundesrat 的介绍，15 岁起才能自己开账号。13、14 岁的，家长可以开一个跟自己账号连着的小号。13 岁以下没有自己的账号，只能用家长管着的账号看专门给小孩的视频，家长还能设成一天最多一小时。
 
-  Bundesrat 整体是支持的。接下来还要欧盟层面谈，啥时候能落地还不知道。
+  平台那边也要管：不让给未成年人无限下滑刷，睡觉时间不推送，陌生人不能随便私信，开账号要做 Altersfeststellung。
 
-  你家娃几岁开始有自己的账号的？你觉得 15 岁合适吗？有疑问评论区 @点点～
+  评论区直接写个数字就行，你觉得几岁合适？
 tags: [德国带娃, 德国育儿, 孩子用手机, 社交媒体, 德国生活, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
 cards:
-  - tone: sky
-    tag: 欧盟提议 · 还没定
-    title: "15 岁才能\n自己玩\n社交媒体？"
-    big: true
-    lines:
-      - EU KIDS ACT，Bundesrat 整体支持。
-    foot: 有娃的聊聊
   - tone: paper
-    tag: 提议里
-    title: 按年龄分
-    rows:
-      - { when: "15 岁起", name: 自己开账号 }
-      - { when: "13、14 岁", name: 家长开的小号，连着家长账号 }
-      - { when: "13 岁以下", name: 没有自己的账号 }
-    note: 小孩可用家长账号看儿童视频，可限一天一小时。
-  - tone: gold
-    tag: 提议里
-    title: 平台要做到
-    lines:
-      - 不让无限下滑刷。
-      - 晚上睡觉时间不推送。
-      - 陌生人不能随便私信。
-      - 开账号要核实年龄。
-  - tone: ink
-    title: 你觉得 15 岁合适吗？
-    lines:
-      - 你家娃几岁有自己的账号？评论区聊聊。
-    rows:
-      - { when: "A", name: 合适，早该管了 }
-      - { when: "B", name: 太晚了，12 岁差不多 }
-      - { when: "C", name: 家长自己管就行 }
-      - { when: "D", name: 还没想过这事 }
+    picture: sm9k-1.png
+    title: 你家娃几岁有了自己的账号
+  - tone: paper
+    picture: sm9k-2.png
+    title: 几岁能干啥
+  - tone: paper
+    picture: sm9k-3.png
+    title: 这几样不让了
+  - tone: paper
+    picture: sm9k-4.png
+    title: 你觉得几岁合适

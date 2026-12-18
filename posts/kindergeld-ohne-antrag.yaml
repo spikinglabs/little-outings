@@ -11,63 +11,42 @@
 # - bundesregierung.de Leichte Sprache "Kinder-Geld bald ohne Antrag" (20.03.2026): from spring 2027 for families who
 #   already get Kindergeld, from autumn 2027 for all.
 # - bundesrat.de BundesratKOMPAKT 1069 (16.10.2026) + 1071 agenda (18.12.2026): the 267-euro raise is still a draft.
+# Cards are ready-made pictures (posts/pictures/kg3w-*.png), drawn from HTML (sources in project files rednote-sets/family-rules-2027/cards-src/).
 # History (find a post by its code: grep -l "code: KG3W" posts/):
 # - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
 # - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
+# - 2026-12-18 L: "我感觉模式千篇一律，跟别人的很相似". Rewritten so each of the 5 posts has its own shape (here: before and after), cover with a number or question instead of a headline, and its own opening and ending.
+# - 2026-12-18 L: "风格也要有些区别于别人做的帖子风格，来点复杂度". Cards redrawn as info graphics in a paper-file look (grid paper, serif headlines, mono German labels): day squares, before/after flow, birth-year chart, law progress tracker, age bands.
 code: KG3W
-label: Kindergeld 不用申请了
-title: 明年起 Kindergeld 不用申请了
+label: Kindergeld · 生完娃少一张表
+title: 生完娃少填一张 Kindergeld 表
 until: 2027-12-31
 caption: |
-  生过娃的都知道，德国生完娃要办一堆手续，Kindergeld 申请就是其中一个。明年开始这个能省了。
+  德国生完娃那一堆表里，Kindergeld 是其中一张。明年起这张多半不用填了。
 
-  Bundesrat 9 月已经通过，2027 年 1 月 1 日生效：只要娃有了税号（Steuer-ID），Familienkasse 手里信息齐，特别是知道你的银行账户，就直接打钱，不用再交 Antrag。
+  现在是这样：生完娃，Familienkasse 寄来一封 Begrüßungsschreiben，信里能打开一份填了一部分的 Antrag，你再补完交上去。
 
-  分两步走。第一步是二胎、三胎，钱直接打给现在领 Kindergeld 的那位家长，按联邦政府（Bundesregierung）的说法是 2027 年春天开始。第二步才是头胎，说的是 2027 年秋天。
+  以后是这样：娃有了 Steuer-ID，Familienkasse 手里信息齐，尤其知道你的银行账户，就直接打钱。Bundesrat 9 月已经通过，2027 年 1 月 1 日生效。
 
-  头胎有条件：至少一个家长和娃一起住在德国，至少一个家长在德国工作，银行账户也得是已知的。不满足的话，还是跟现在一样，生完会收到 Familienkasse 的欢迎信（Begrüßungsschreiben），照着办就行。
+  不过不是一下子全换。按 Bundesregierung 的说法，二胎、三胎 2027 年春天先开始，钱打给现在领 Kindergeld 的那位家长。头胎 2027 年秋天跟上，条件是至少一个家长和娃住在德国、至少一个家长在德国工作、银行账户已知。不满足的，还是照那封信办。
 
-  另外说一句，明年 Kindergeld 涨不涨、涨多少，法律还没走完，我们等定了再说。
+  明年 Kindergeld 涨不涨、涨多少，法律还没走完，定了再说。
 
-  你家当时申请 Kindergeld 顺利吗？等了多久？有疑问评论区 @点点～
+  当年那张表，你填了多久才到账？
 tags: [德国带娃, Kindergeld, 德国育儿, 德国生娃, 新手爸妈, 德国生活, 德国妈妈, 德国爸爸, 留德]
 cards:
-  - tone: green
-    tag: 2027 年起
-    title: "Kindergeld\n不用再填申请了"
-    big: true
-    lines:
-      - Bundesrat 9 月已通过，1 月 1 日生效。
-    foot: 生娃的看一眼
   - tone: paper
-    tag: 怎么拿到钱
-    title: Familienkasse 直接打钱
-    lines:
-      - 娃有了税号（Steuer-ID）。
-      - Familienkasse 知道你的银行账户，信息齐全。
-      - 不用再单独交 Antrag。
-  - tone: gold
-    tag: 分两步
-    title: "先二胎\n再头胎"
-    rows:
-      - { when: "2027 春", name: 二胎、三胎，打给现在领钱的家长 }
-      - { when: "2027 秋", name: 头胎也一样 }
-    note: 时间是 Bundesregierung 给的说法。
-  - tone: sky
-    tag: 头胎的条件
-    title: 这几条都要满足
-    lines:
-      - 至少一个家长和娃住在德国。
-      - 至少一个家长在德国工作。
-      - 银行账户是已知的。
-    note: 不满足就跟现在一样，照 Begrüßungsschreiben 办。
-  - tone: ink
-    title: 你家当时顺利吗？
-    lines:
-      - 金额涨不涨还没定，定了再说。
-      - 评论区聊聊。
-    rows:
-      - { when: "A", name: 很快就到账了 }
-      - { when: "B", name: 等了一两个月 }
-      - { when: "C", name: 来回补材料 }
-      - { when: "D", name: 还没申请过 }
+    picture: kg3w-1.png
+    title: 生完娃少填一张表
+  - tone: paper
+    picture: kg3w-2.png
+    title: 少的是哪一步
+  - tone: paper
+    picture: kg3w-3.png
+    title: 先二胎再头胎
+  - tone: paper
+    picture: kg3w-4.png
+    title: 头胎你家符合吗
+  - tone: paper
+    picture: kg3w-5.png
+    title: 当年等了多久才到账

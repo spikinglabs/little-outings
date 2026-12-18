@@ -8,62 +8,42 @@
 #   Abs. 1: nach ärztlichem Zeugnis; Kind unter 12 (or disabled and dependent on help); the child is insured.
 # - bundesrat.de BundesratKOMPAKT 1071 (18.12.2026): the Pflegereform is on today's agenda; the post does not claim
 #   anything about it, only what the law says now, so a late change would make the post outdated, not wrong today.
+# Cards are ready-made pictures (posts/pictures/kb7r-*.png), drawn from HTML (sources in project files rednote-sets/family-rules-2027/cards-src/).
 # History (find a post by its code: grep -l "code: KB7R" posts/):
 # - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
 # - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
+# - 2026-12-18 L: "我感觉模式千篇一律，跟别人的很相似". Rewritten so each of the 5 posts has its own shape (here: a worked example with two kids), cover with a number or question instead of a headline, and its own opening and ending.
+# - 2026-12-18 L: "风格也要有些区别于别人做的帖子风格，来点复杂度". Cards redrawn as info graphics in a paper-file look (grid paper, serif headlines, mono German labels): day squares, before/after flow, birth-year chart, law progress tracker, age bands.
 code: KB7R
-label: 娃生病请假 · 2027 变回 10 天
-title: 明年起，娃生病能请的假变少了
+label: 娃病了能请几天 · 15 变 10
+title: 娃生病能请的假，明年少了一截
 until: 2027-01-31
 caption: |
-  上班的爸妈注意一下，娃生病在家陪护的天数，明年要变少了。
+  算了一下才发现，明年娃生病能请的假少了不少。
 
-  德国这个叫 Kinderkrankentage，钱叫 Kinderkrankengeld。娃病了有医生证明（ärztliches Attest），就可以请假在家照顾，Krankenkasse 按净工资的 90% 补。娃要在 12 岁以下，而且是法定医保（gesetzliche Krankenversicherung）。
+  比如家里两个娃、爸妈都上班。今年每个娃每个家长 15 天，一个家长一年最多能请 30 天，两个人加起来 60 天。明年按现在的法条，每个娃变回 10 天，一个家长 20 天，两个人 40 天。一冬天少了 20 天。
 
-  今年是每个娃、每个家长 15 天，单亲（alleinerziehend）30 天。但法律里这个 15 天只写了 2026 这一年。
+  单亲的话，两个娃今年是 60 天，明年 40 天。三个娃以上有封顶：今年每个家长 35 天、单亲 70 天，明年 25 天、单亲 50 天。
 
-  按现在的法条，从 2027 年 1 月起又回到每个娃每个家长 10 天，单亲 20 天。家里几个娃的，一个家长一年最多 25 天，单亲最多 50 天。今年这两个数是 35 和 70。
+  原因是 SGB V § 45 里，15 天这条只写了 2026 这一年，现在也没看到延长。
 
-  出处是 SGB V § 45，原文写得挺清楚。
+  顺便说下这是啥：娃病了有 ärztliches Attest，就能请假在家照顾，Krankenkasse 按净工资的 90% 补，叫 Kinderkrankengeld。娃要在 12 岁以下，而且是法定医保（gesetzliche Krankenversicherung）。
 
-  冬天娃一病就是好几天，你家今年的 15 天够用吗？明年少了 5 天打算怎么排？有疑问评论区 @点点，经验也欢迎分享～
+  你家这个冬天已经请了几天了？
 tags: [德国带娃, 德国育儿, 孩子生病, 德国医保, 德国上班, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
 cards:
-  - tone: red
-    tag: 2027 年 1 月起
-    title: "娃生病请假\n明年变少了"
-    big: true
-    lines:
-      - 每个娃每个家长，15 天变回 10 天。
-    foot: 上班的爸妈看一眼
   - tone: paper
-    tag: 先说是啥
-    title: Kinderkrankentage
-    lines:
-      - 娃病了，有 ärztliches Attest，可以请假在家照顾。
-      - Krankenkasse 按净工资的 90% 补，叫 Kinderkrankengeld。
-      - 娃 12 岁以下，法定医保。
-  - tone: gold
-    tag: 每个娃 · 每个家长
-    title: 今年和明年
-    rows:
-      - { when: "2026", name: "15 天，单亲 30 天" }
-      - { when: "2027", name: "10 天，单亲 20 天" }
-    note: 15 天在法律里只写了 2026 这一年。
-  - tone: sky
-    tag: 家里几个娃
-    title: 一年最多几天
-    rows:
-      - { when: "2026", name: "35 天，单亲 70 天" }
-      - { when: "2027", name: "25 天，单亲 50 天" }
-    note: 出处：SGB V § 45。
-  - tone: ink
-    title: 你家今年够用吗？
-    lines:
-      - 明年少了 5 天，打算怎么排？
-      - 评论区聊聊。
-    rows:
-      - { when: "A", name: 今年 15 天都用完了 }
-      - { when: "B", name: 用了一半左右 }
-      - { when: "C", name: 基本没用上 }
-      - { when: "D", name: 家里有人帮忙带 }
+    picture: kb7r-1.png
+    title: 15 变 10
+  - tone: paper
+    picture: kb7r-2.png
+    title: 一个冬天少了 20 天
+  - tone: paper
+    picture: kb7r-3.png
+    title: 娃再多也有上限
+  - tone: paper
+    picture: kb7r-4.png
+    title: Kinderkrankengeld 怎么请
+  - tone: paper
+    picture: kb7r-5.png
+    title: 这个冬天你家请了几天

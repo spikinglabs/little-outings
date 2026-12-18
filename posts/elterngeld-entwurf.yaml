@@ -8,59 +8,44 @@
 # - bundestag.de Textarchiv kw51 "Abgesetzt: Erste Lesung zur Reform von Elterngeld und Mutterschutz": taken off the
 #   agenda of Thursday 17.12.2026, no new date (Drucksache 21/9748).
 # - Today's rate 65–67 % is BEEG § 2 (gesetze-im-internet.de/beeg/__2.html).
+# Cards are ready-made pictures (posts/pictures/eg4m-*.png), drawn from HTML (sources in project files rednote-sets/family-rules-2027/cards-src/).
 # History (find a post by its code: grep -l "code: EG4M" posts/):
 # - 2026-12-18 L asked for posts on new or coming German rules for families, officially checked, spoken voice.
 # - 2026-12-18 L: "保留里面的德语术语和办公室德语原名": German terms and office names (Bundesrat, Familienkasse, Krankenkasse …) kept in German.
+# - 2026-12-18 L: "我感觉模式千篇一律，跟别人的很相似". Rewritten so each of the 5 posts has its own shape (here: hearsay vs what the draft says), cover with a number or question instead of a headline, and its own opening and ending.
+# - 2026-12-18 L: "风格也要有些区别于别人做的帖子风格，来点复杂度". Cards redrawn as info graphics in a paper-file look (grid paper, serif headlines, mono German labels): day squares, before/after flow, birth-year chart, law progress tracker, age bands.
 code: EG4M
-label: Elterngeld 要改 · 还只是草案
-title: Elterngeld 要大改？还只是草案
+label: Elterngeld 改了吗 · 听说 vs 实际
+title: Elterngeld 改了吗？听说和实际
 until: 2027-03-31
 caption: |
-  最近好多人在说 Elterngeld 要改，先说清楚：现在还只是 Bundesregierung 的草案（Gesetzentwurf）。Bundestag 原本 12 月 17 日一读（erste Lesung），结果从议程上撤下来了，新日期还没定。在通过之前，一切照现在的规则。
+  最近总看到有人说 Elterngeld 已经改了。其实还没有。
 
-  草案里大概是这样：一共还是 14 个月 Basiselterngeld，爸妈各有 4 个月是专门留给自己的，剩下 6 个月两个人随便分。
+  现在只有一份 Bundesregierung 的 Gesetzentwurf。Bundestag 原本 12 月 17 日一读（erste Lesung），结果从议程上撤下来了，新日期还没定。通过之前，一切照现在的规则。
 
-  自己那 4 个月按以前收入的 80% 补，其他月份按 50%。现在一般是 65% 到 67%。最低从 300 欧涨到 330 欧，最高从 1800 欧涨到 1900 欧。两个人也可以同时领，不再限制。草案里还顺带改了 Mutterschutz，这篇先不展开。
+  有人说明年生娃就按新规。草案写的是计划 2027 年 11 月 1 日生效，还要 Bundestag 和 Bundesrat 都过了才算。
 
-  计划是 2027 年 11 月 1 日生效。
+  有人说以后爸妈各有 4 个月。草案里确实是这样：14 个月 Basiselterngeld，爸妈各留 4 个月，剩下 6 个月两人随便分，两人同时领也不再限制。
 
-  说实话这个对明年准备要娃的家庭影响挺大的。你觉得这样改是更好了还是更差了？你家当时是怎么分的？有疑问评论区 @点点～
+  有人说补得更多了。要看哪几个月：自己那 4 个月补以前收入的 80%，其他月份 50%。现在一般是 65% 到 67%。最低从 300 欧到 330 欧，最高从 1800 欧到 1900 欧。
+
+  草案里还顺带改了 Mutterschutz，这次先不展开。
+
+  你听到的是哪个版本？看完觉得是变好了还是变差了？
 tags: [Elterngeld, 德国带娃, 德国育儿, 德国生娃, 育儿假, 新手爸妈, 德国妈妈, 德国爸爸, 留德]
 cards:
-  - tone: rose
-    tag: 先说清楚
-    title: "Elterngeld\n要大改？\n还只是草案"
-    big: true
-    lines:
-      - Bundestag 一读被撤下，新日期没定。
-    foot: 准备要娃的看一眼
   - tone: paper
-    tag: 草案里
-    title: 14 个月 Basiselterngeld
-    rows:
-      - { when: "妈妈", name: 4 个月留给自己 }
-      - { when: "爸爸", name: 4 个月留给自己 }
-      - { when: "剩下", name: 6 个月两人随便分 }
-  - tone: gold
-    tag: 草案里
-    title: 补多少
-    rows:
-      - { when: "自己那 4 个月", name: 收入的 80% }
-      - { when: "其他月份", name: 收入的 50% }
-      - { when: "最低 · 最高", name: 330 欧 · 1900 欧 }
-    note: 现在一般是 65% 到 67%，300 到 1800 欧。
-  - tone: sky
-    tag: 时间
-    title: 计划 2027 年 11 月
-    lines:
-      - 还要 Bundestag 和 Bundesrat 通过才算数。
-      - 在那之前，照现在的规则。
-  - tone: ink
-    title: 你觉得怎么样？
-    lines:
-      - 你家当时怎么分的？评论区聊聊。
-    rows:
-      - { when: "A", name: 改得更好了 }
-      - { when: "B", name: 改得更差了 }
-      - { when: "C", name: 有好有坏 }
-      - { when: "D", name: 跟我家没关系了 }
+    picture: eg4m-1.png
+    title: Elterngeld 改了吗
+  - tone: paper
+    picture: eg4m-2.png
+    title: 走到哪一步了
+  - tone: paper
+    picture: eg4m-3.png
+    title: 爸妈各 4 个月
+  - tone: paper
+    picture: eg4m-4.png
+    title: 要看哪几个月
+  - tone: paper
+    picture: eg4m-5.png
+    title: 你听到的是哪个版本
