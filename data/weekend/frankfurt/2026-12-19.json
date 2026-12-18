@@ -5,20 +5,6 @@
   "week": 51,
   "published_at": "2026-12-14T16:31:02.763Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-19",
-      "code": 80,
-      "max": 8.1,
-      "rain": 47
-    },
-    {
-      "day": "2026-12-20",
-      "code": 61,
-      "max": 8,
-      "rain": 48
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-1697d79b1b8a5cbed2de",
@@ -171,6 +157,21 @@
         "en": "Indoor pool in Bornheim, open daily 9:00–22:00 – great for a swim trip in any weather.",
         "zh": "Bornheim 室内游泳池，每天 9:00–22:00 开放，无论天气如何都适合全家游泳。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-18T07:18:07.526Z",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 61,
+      "max": 10.1,
+      "rain": 98
+    },
+    {
+      "day": "2026-12-20",
+      "code": 3,
+      "max": 11.5,
+      "rain": 10
     }
   ]
 }

@@ -5,20 +5,6 @@
   "week": 51,
   "published_at": "2026-12-14T16:31:02.852Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-19",
-      "code": 53,
-      "max": 8.6,
-      "rain": 55
-    },
-    {
-      "day": "2026-12-20",
-      "code": 51,
-      "max": 9.7,
-      "rain": 43
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-a9d8120ade09a1f73fde",
@@ -159,6 +145,21 @@
         "en": "A green park in Burtscheid, ideal for a relaxed family outing this weekend.",
         "zh": "Burtscheid 的绿色公园，适合全家周末轻松游玩。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-18T07:18:07.605Z",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 51,
+      "max": 9.5,
+      "rain": 90
+    },
+    {
+      "day": "2026-12-20",
+      "code": 61,
+      "max": 8.9,
+      "rain": 57
     }
   ],
   "still": [

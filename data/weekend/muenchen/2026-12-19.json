@@ -5,20 +5,6 @@
   "week": 51,
   "published_at": "2026-12-14T16:31:02.733Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-19",
-      "code": 3,
-      "max": 7.3,
-      "rain": 5
-    },
-    {
-      "day": "2026-12-20",
-      "code": 3,
-      "max": 7.7,
-      "rain": 44
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-a4c5e793c2ed7535fa63",
@@ -166,6 +152,21 @@
         "en": "Free play in Maxvorstadt, a relaxed afternoon for the whole family this weekend.",
         "zh": "Maxvorstadt 免费游玩，适合全家周末轻松度过一个下午。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-18T07:18:07.501Z",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 61,
+      "max": 8,
+      "rain": 18
+    },
+    {
+      "day": "2026-12-20",
+      "code": 80,
+      "max": 7.8,
+      "rain": 50
     }
   ]
 }

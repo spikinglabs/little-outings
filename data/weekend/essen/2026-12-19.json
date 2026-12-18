@@ -5,20 +5,6 @@
   "week": 51,
   "published_at": "2026-12-14T16:31:02.822Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-19",
-      "code": 51,
-      "max": 8.4,
-      "rain": 61
-    },
-    {
-      "day": "2026-12-20",
-      "code": 51,
-      "max": 10.2,
-      "rain": 40
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-a2f10c45c03860cd966c",
@@ -149,6 +135,21 @@
         "en": "Sunday at 2 pm at Ruhr Museum, an exciting trip back to prehistoric times.",
         "zh": "周日14点在Ruhr Museum举行，带你回到史前时代，充满趣味。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-18T07:18:07.573Z",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 53,
+      "max": 8.9,
+      "rain": 100
+    },
+    {
+      "day": "2026-12-20",
+      "code": 51,
+      "max": 9.1,
+      "rain": 29
     }
   ]
 }

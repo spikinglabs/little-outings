@@ -5,20 +5,6 @@
   "week": 51,
   "published_at": "2026-12-14T16:31:02.703Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-19",
-      "code": 61,
-      "max": 6.9,
-      "rain": 14
-    },
-    {
-      "day": "2026-12-20",
-      "code": 45,
-      "max": 7.6,
-      "rain": 31
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-8e6d9c3cb5c4de476ea8",
@@ -172,6 +158,21 @@
         "en": "Open Saturdays 10:00–19:00 at Sachsendamm 47 in Schöneberg, indoors.",
         "zh": "周六10:00–19:00开放，位于Schöneberg区的Sachsendamm 47，室内场所。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-18T07:18:07.470Z",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 61,
+      "max": 6.7,
+      "rain": 28
+    },
+    {
+      "day": "2026-12-20",
+      "code": 61,
+      "max": 7.5,
+      "rain": 66
     }
   ]
 }

@@ -5,20 +5,6 @@
   "week": 51,
   "published_at": "2026-12-14T16:31:02.643Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-19",
-      "code": 80,
-      "max": 9,
-      "rain": 56
-    },
-    {
-      "day": "2026-12-20",
-      "code": 3,
-      "max": 10.4,
-      "rain": 39
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-f78e8b28b04ea26cd0c0",
@@ -105,6 +91,21 @@
       "district": "Bad Godesberg",
       "venue": "Herbert-Wehner-Platz",
       "days": []
+    }
+  ],
+  "refreshed_at": "2026-12-18T07:18:07.410Z",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 55,
+      "max": 9,
+      "rain": 88
+    },
+    {
+      "day": "2026-12-20",
+      "code": 53,
+      "max": 10.4,
+      "rain": 42
     }
   ]
 }

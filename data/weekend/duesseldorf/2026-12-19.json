@@ -5,20 +5,6 @@
   "week": 51,
   "published_at": "2026-12-14T16:31:02.673Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-19",
-      "code": 51,
-      "max": 8.9,
-      "rain": 61
-    },
-    {
-      "day": "2026-12-20",
-      "code": 51,
-      "max": 10.2,
-      "rain": 52
-    }
-  ],
   "picks": [
     {
       "id": "ck-evt-8931524f596920b6b0e0",
@@ -172,6 +158,21 @@
         "en": "Saturday and Sunday 8:00–20:00: family swimming at Familienbad Niederheid in Holthausen, indoors.",
         "zh": "周六和周日 8–20 点，在 Holthausen 的 Familienbad Niederheid 室内游泳，适合全家。"
       }
+    }
+  ],
+  "refreshed_at": "2026-12-18T07:18:07.444Z",
+  "weather": [
+    {
+      "day": "2026-12-19",
+      "code": 53,
+      "max": 9.1,
+      "rain": 100
+    },
+    {
+      "day": "2026-12-20",
+      "code": 53,
+      "max": 9.7,
+      "rain": 47
     }
   ],
   "still": [
