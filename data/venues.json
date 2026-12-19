@@ -61,11 +61,6 @@
  "https://couven-museum.de/event/zwischen-oeffentlichkeit-und-privatheit-portraits-im-couven-museum/": {
   "venue": "Couven-Museum"
  },
- "https://events.timely.fun/ewx8j2kb/event/78461331/20261202150000": {
-  "venue": null,
-  "guess": null,
-  "read": 3
- },
  "https://events.timely.fun/ewx8j2kb/event/78461332/20261205140000": {
   "venue": null,
   "guess": null,
@@ -452,10 +447,6 @@
   "venue": "Schloss Burgau",
   "street": "Von-Aue-Straße 1"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/bad-sign": {
-  "venue": "KOMM – Kulturzentrum Pleußmühle",
-  "street": "August-Klotz Straße 21"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/breakdance-und-hip-hop-workshop-fuer-kinder-von-5-7-j": {
   "venue": "Weinberghalle in Merzenich",
   "street": "Schulstraße 18"
@@ -781,7 +772,7 @@
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
  },
- "https://www.juedischesmuseum.de/besuch/detail/die-nazis-der-rabbi-und-die-kamera-fuehrung-dokumentarfilm-und-gespraech-2-1": {
+ "https://www.juedischesmuseum.de/besuch/detail/gisele-freund-ein-leben-fuer-die-fotografie-frz-omu": {
   "venue": "DFF – Deutsches Filminstitut & Filmmuseum",
   "street": "Schaumainkai 41"
  },
