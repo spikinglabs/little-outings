@@ -1,7 +1,9 @@
 import { KEYS, json } from "../../lib/store.js";
 
 // Rednote topic posts (posts/ in the site repository, drawn and uploaded by .github/workflows/posts.yml):
-// little-outings/posts/<code>/post.json plus its pictures and video. GET lists every post, newest first;
+// little-outings/posts/<code>/post.json plus its pictures and video, and posts/dates.json (each post's first day
+// by code, written on every run of that job). GET lists every post with `made` (that day, or the day it was last
+// drawn when dates.json doesn't know it yet), newest first;
 // ?pic=<code>/<file>.png (or .mp4) passes one picture or the video through, so the Posts panel's buttons can
 // hand the phone real files.
 const PICTURE = /^[A-HJKMNP-Z2-9]{4}\/[a-z0-9-]+\.(png|mp4)$/;
@@ -32,12 +34,21 @@ export async function onRequestGet({ env, request }) {
     keys.push(...page.objects.map((o) => o.key).filter((k) => k.endsWith("/post.json")));
     cursor = page.truncated ? page.cursor : undefined;
   } while (cursor);
-  const posts = (await Promise.all(keys.map(async (key) => {
+  const read = async (key) => {
     const object = await env.OUTINGS.get(key);
     return object ? object.json().catch(() => null) : null;
-  }))).filter(Boolean);
-  posts.sort((a, b) => String(b.updated).localeCompare(String(a.updated)));
+  };
+  const [dates, ...found] = await Promise.all([read(`${KEYS.posts}dates.json`), ...keys.map(read)]);
+  const posts = found.filter(Boolean).map((p) => ({ ...p, made: madeDay(p, dates) }));
+  posts.sort(newestFirst);
   // The panel's card box joins site + picture path: here the path is <code>/<file> and "site" the pass-through.
   const sets = posts.map((p) => ({ ...p, kind: "post", pictures: p.pictures.map((f) => `${p.code}/${f}`), ...(p.video ? { video: `${p.code}/${p.video}` } : {}) }));
   return json({ site: "/api/posts?pic=", sets });
 }
+
+/** The day a post was made: from dates.json, else the day it was last drawn. */
+export const madeDay = (p, dates) => (dates && typeof dates[p.code] === "string" ? dates[p.code] : String(p.updated ?? "").slice(0, 10));
+
+/** Newest made first; on the same day the one drawn last, then by code. */
+export const newestFirst = (a, b) =>
+  String(b.made).localeCompare(String(a.made)) || String(b.updated).localeCompare(String(a.updated)) || String(a.code).localeCompare(String(b.code));

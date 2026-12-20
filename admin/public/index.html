@@ -104,14 +104,21 @@
     <section class="panel" id="posts-panel">
       <div class="panel-head">
         <h2>Posts</h2>
-        <p>Rednote topic posts, beyond the weekly sets: Christmas markets, votes, explainers. Each has a four-character code that Claude gives you in the chat; a new one shows here a few minutes after Claude pushes it, without a site deploy. Search by code, a word of the title or a date (when it was made or its last day), then tap a result; an exact code opens straight away. With the box empty only the newest three show. "Post" hands its pictures to your phone's share menu (pick 小红书) and copies the title, then the caption; the Copy buttons copy either again. A running post also has a short video (9:16, about half a minute, no sound): "Post video" shares it the same way; pick the music in the Rednote app. No links or QR codes: Rednote punishes them.</p>
+        <p>Rednote topic posts, beyond the weekly sets: Christmas markets, votes, explainers. Each has a four-character code that Claude gives you in the chat; a new one shows here a few minutes after Claude pushes it, without a site deploy. The list shows every post, 20 to a page, newest first; Sort orders it another way (oldest, last changed, last day, name, code, most cards) and Show keeps only running or ended posts. Search narrows it by code, a word of the title or a date (when it was made or its last day); an exact code opens straight away. Tap a row to open the post below the list. "Post" hands its pictures to your phone's share menu (pick 小红书) and copies the title, then the caption; the Copy buttons copy either again. A running post also has a short video (9:16, about half a minute, no sound): "Post video" shares it the same way; pick the music in the Rednote app. No links or QR codes: Rednote punishes them.</p>
       </div>
       <div class="posts-search">
         <label for="posts-q">Search</label>
         <input id="posts-q" type="search" autocomplete="off" spellcheck="false" placeholder="Code, title or date, e.g. TK9C, 圣诞, 11-12">
+        <label>Sort <select id="posts-sort"></select></label>
+        <label>Show <select id="posts-show"></select></label>
         <span class="sub" id="posts-found" aria-live="polite"></span>
       </div>
       <div class="posts-list" id="posts-list"><p class="sub">Loading…</p></div>
+      <div class="posts-pager" id="posts-pager" hidden>
+        <button class="ghost" id="posts-prev">‹ Previous</button>
+        <span class="sub" id="posts-page"></span>
+        <button class="ghost" id="posts-next">Next ›</button>
+      </div>
       <div class="banner" id="posts-banner" hidden></div>
       <div id="posts"></div>
     </section>

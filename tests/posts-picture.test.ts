@@ -36,3 +36,12 @@ test("the house rules travel with the posts: hashtags, German names, video lengt
   const long = { ...p, video: { scenes: Array.from({ length: 12 }, () => ({ title: "x", seconds: 6 })) } };
   assert.match(checkContent(long).join(), /video runs/);
 });
+
+test("a post's first day is its earliest History line, or its first commit if earlier", async () => {
+  const { madeDay } = await import("../scripts/posts.mts");
+  const text = "# Sources (read 2019-04-26)\n# History (…):\n# - 2026-11-23 L asked\n# - 2026-12-08: moved\ncode: KS4D\n";
+  assert.equal(madeDay(text), "2026-11-23");
+  assert.equal(madeDay(text, "2026-12-08T11:08:51+00:00"), "2026-11-23");
+  assert.equal(madeDay("code: Z4HP\n", "2026-11-21T21:06:27+00:00"), "2026-11-21");
+  assert.equal(madeDay("code: Z4HP\n"), undefined);
+});

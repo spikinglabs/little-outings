@@ -1,23 +1,31 @@
 // Posts box: Rednote topic posts (Christmas markets, toy votes, St. Martin …), each with a four-character
 // code and the label after it (its admin name, e.g. "搞笑 带娃 · …"; the Rednote title when it has none). Claude
-// writes them in posts/ of the site repository and the posts job draws them here within minutes
-// of a push, without a site deploy (.github/workflows/posts.yml). One search box finds a post by its code,
-// a word of its label or title or a date (the day it was made or its last day, e.g. 11-12 or 2026-12): an exact code
-// opens it, anything else lists up to MAX matches to tap. With the box empty only the newest few show, so the
-// panel stays short however many posts there are. "Post" hands the pictures to the phone's share menu (pick
-// 小红书) and copies the title, then the caption; the Copy buttons copy either again. ?post=<code> opens one.
-// A running post also has a short video (9:16, no sound, made by the same job): "Post video" hands it to the
-// share menu the same way, or downloads it on a computer. Pick the music in the Rednote app.
+// writes them in posts/ of the rednote-posts branch and the posts job draws them here within minutes of a push,
+// without a site deploy (.github/workflows/posts.yml). The full list shows every post, 20 to a page, newest first
+// (by the day it was made); it can be sorted other ways (post-list.js) and narrowed to running or ended posts.
+// The search box narrows it by code, a word of the label or title or a date (e.g. 11-12 or 2026-12); an exact
+// code opens that post straight away. Tapping a row opens the post below the list. "Post" hands the pictures to
+// the phone's share menu (pick 小红书) and copies the title, then the caption; the Copy buttons copy either again.
+// ?post=<code> opens one. A running post also has a short video (9:16, no sound, made by the same job): "Post
+// video" hands it to the share menu the same way, or downloads it on a computer. Pick the music in the Rednote app.
+// The sort and show choices are kept in this browser.
 import { cardBox } from "./cards.js";
+import { ended, listPage, madeOf, SHOWS, SORTS } from "./post-list.js";
 const $ = (id) => document.getElementById(id);
 const esc = (value) =>
   String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-const MAX = 8, NEWEST = 3;
 const code = (v) => String(v ?? "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-const made = (s) => String(s.updated ?? "").slice(0, 10);
+const today = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Berlin" });
+const remembered = (key, list) => {
+  try { const v = localStorage.getItem(key); return list.some((x) => x.id === v) ? v : list[0].id; } catch { return list[0].id; }
+};
+const remember = (key, v) => { try { localStorage.setItem(key, v); } catch { /* private mode */ } };
 
 let open = code(new URLSearchParams(location.search).get("post")).slice(0, 4);
 let query = open;
+let sort = remembered("posts-sort", SORTS);
+let shown = remembered("posts-show", SHOWS);
+let page = 1;
 
 const box = cardBox({
   id: "posts", label: "post", type: "image/png", size: [135, 180], title: true,
@@ -36,13 +44,19 @@ const box = cardBox({
   onLoad: () => queueMicrotask(list),
 });
 
-/** Posts whose code, label, title or dates contain every word typed, newest first (the API's order). */
-function search(sets, q) {
-  const words = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  return sets.filter((s) => {
-    const hay = `${s.code} ${s.label ?? ""} ${s.title} ${made(s)} ${s.until ?? ""}`.toLowerCase();
-    return words.every((w) => hay.includes(w));
-  });
+/** One row of the list: code and name, then when it was made, its last day, cards and video. */
+function row(s, day) {
+  const meta = [
+    `made ${madeOf(s)}`,
+    s.until ? (ended(s, day) ? `ended ${s.until}` : `until ${s.until}`) : "",
+    `${s.pictures.length} cards`,
+    s.video ? "video" : "",
+  ].filter(Boolean).join(" · ");
+  return `<button class="posts-row${s.code === open ? " open" : ""}${ended(s, day) ? " ended" : ""}" data-post="${esc(s.code)}" aria-pressed="${s.code === open}">
+    <span class="posts-code">${esc(s.code)}</span>
+    <span class="posts-name">${esc(s.label || s.title)}</span>
+    <span class="sub posts-meta">${esc(meta)}</span>
+  </button>`;
 }
 
 function list() {
@@ -51,11 +65,18 @@ function list() {
   // An exact code opens its post straight away.
   const exact = sets.find((s) => s.code === code(q) && code(q).length === 4);
   if (exact) open = exact.code;
-  const hits = q ? search(sets, q) : sets.slice(0, NEWEST);
-  $("posts-list").innerHTML = (q ? "" : `<p class="sub">Newest:</p>`) + (hits.length
-    ? hits.slice(0, MAX).map((s) => `<button class="${s.code === open ? "primary" : "ghost"}" data-post="${esc(s.code)}">${esc(s.code)} · ${esc(s.label || s.title)} <span class="sub">${esc(made(s))}</span></button>`).join("")
-    : q ? `<p class="sub">No post matches “${esc(q)}”. A new one shows a few minutes after Claude pushes it.</p>` : `<p class="sub">No posts yet.</p>`);
-  $("posts-found").textContent = hits.length > MAX ? `${hits.length} matches, showing ${MAX}: type more to narrow.` : "";
+  const day = today();
+  const view = listPage(sets, { q, sort, show: shown, page, today: day });
+  page = view.page;
+  $("posts-list").innerHTML = view.total
+    ? view.rows.map((s) => row(s, day)).join("")
+    : q ? `<p class="sub">No post matches “${esc(q)}”. A new one shows a few minutes after Claude pushes it.</p>`
+    : sets.length ? `<p class="sub">No posts here. Pick “All posts”.</p>` : `<p class="sub">No posts yet.</p>`;
+  $("posts-found").textContent = `${view.total} of ${sets.length} posts`;
+  $("posts-pager").hidden = view.pages < 2;
+  $("posts-page").textContent = `Page ${view.page} of ${view.pages}`;
+  $("posts-prev").disabled = view.page <= 1;
+  $("posts-next").disabled = view.page >= view.pages;
   box.render();
 }
 
@@ -65,10 +86,20 @@ function show(c) {
   if (open) url.searchParams.set("post", open); else url.searchParams.delete("post");
   history.replaceState(null, "", url);
   list();
+  if (open) $("posts").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+const fill = (id, items, value) => {
+  $(id).innerHTML = items.map((x) => `<option value="${x.id}"${x.id === value ? " selected" : ""}>${esc(x.label)}</option>`).join("");
+};
+fill("posts-sort", SORTS, sort);
+fill("posts-show", SHOWS, shown);
+$("posts-sort").addEventListener("change", (ev) => { sort = ev.target.value; remember("posts-sort", sort); page = 1; list(); });
+$("posts-show").addEventListener("change", (ev) => { shown = ev.target.value; remember("posts-show", shown); page = 1; list(); });
+$("posts-prev").addEventListener("click", () => { page -= 1; list(); });
+$("posts-next").addEventListener("click", () => { page += 1; list(); });
 $("posts-q").value = query;
-$("posts-q").addEventListener("input", (ev) => { query = ev.target.value; list(); });
+$("posts-q").addEventListener("input", (ev) => { query = ev.target.value; page = 1; list(); });
 /** Hands the video to the phone's share menu (pick 小红书) and copies the title; a computer downloads it. */
 async function postVideo(btn) {
   const note = btn.parentElement.querySelector("[data-video-note]");
