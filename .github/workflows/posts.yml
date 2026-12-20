@@ -12,6 +12,9 @@
 # The Chinese font is cut here from Noto Sans SC with every character the posts use, so a post with new
 # characters needs no font commit. Needs the same bucket token as the nightly jobs: the secret R2_SORT_TOKEN
 # or CLOUDFLARE_API_TOKEN with "Workers R2 Storage: Edit", plus CLOUDFLARE_ACCOUNT_ID.
+# Every run also uploads posts/dates.json, each post's first day by code (History or first commit), so the admin's
+# full post list can sort by when a post was made without redrawing old posts. The --dates flag needs main's
+# scripts/posts.mts from little-outings PR "full post list" on: merge that before this file reaches rednote-posts.
 # Each running post also gets its short video (src/lib/video.ts, recorded by scripts/video.mjs), which needs
 # Chromium, ffmpeg and the emoji font: installed here only, so the site's own build stays as it was.
 name: Posts
@@ -110,3 +113,11 @@ jobs:
             npx wrangler r2 object put "$BUCKET/little-outings/posts/$f" --file "$f" --content-type application/json > /dev/null
             echo "::notice title=Post ready::$(dirname "$f") in the admin's Posts panel"
           done
+      - name: Post dates for the admin's full list
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.R2_SORT_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          mkdir -p .cache
+          node scripts/posts.mts --dates .posts > .cache/post-dates.json
+          npx wrangler r2 object put "$BUCKET/little-outings/posts/dates.json" --file .cache/post-dates.json --content-type application/json > /dev/null
