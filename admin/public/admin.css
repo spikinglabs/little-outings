@@ -197,8 +197,17 @@ dialog label { display: grid; gap: 2px; font-size: 13px; color: var(--ink-soft);
 .rednote-copy input, .rednote-copy textarea { flex: 1; min-width: 0; }
 .posts-search { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 4px 0 10px; }
 .posts-search input { flex: 1; min-width: 12em; }
-.posts-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
-.posts-list button { text-align: left; }
+.posts-search label:not([for]) { display: flex; gap: 6px; align-items: center; }
+.posts-list { display: flex; flex-direction: column; gap: 4px; margin: 0 0 10px; }
+.posts-row { display: grid; grid-template-columns: 4.2em 1fr; gap: 0 10px; text-align: left; width: 100%;
+  padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); color: var(--ink); cursor: pointer; }
+.posts-row:hover { background: var(--tint); }
+.posts-row.open { outline: 2px solid var(--ink); outline-offset: -1px; }
+.posts-row.ended .posts-name { opacity: .65; }
+.posts-code { font-family: ui-monospace, monospace; font-weight: 700; grid-row: span 2; align-self: center; }
+.posts-name { min-width: 0; overflow-wrap: anywhere; }
+.posts-meta { grid-column: 2; }
+.posts-pager { display: flex; gap: 10px; align-items: center; justify-content: center; margin: 0 0 14px; }
 .ig-status { margin: 0 0 4px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .ig-status.ok { color: var(--ink); font-weight: 600; }
 

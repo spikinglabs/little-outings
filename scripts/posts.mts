@@ -8,12 +8,15 @@
 //   node scripts/posts.mts [out dir] [posts/a.yaml …]   draw the named posts (default: all) into <out>/<code>/
 //   node scripts/posts.mts --check                     only check every post
 //   VIDEO=1 node scripts/posts.mts …                    also record each post's video (scripts/video.mjs)
+//   node scripts/posts.mts --dates [git dir]           print every post's first day as JSON {code: "YYYY-MM-DD"}
+//                                                      (the job uploads it as posts/dates.json for the panel's list)
 //
 // Each post becomes <code>/<id>-<n>.png per card and <code>/post.json (code, id, label, title, caption with its
 // hashtags, until, pictures, video, updated), written last so the panel never lists a post whose pictures are missing.
 // A card with `picture: <file>` is a ready-made 1080×1440 PNG in posts/pictures/ (e.g. a chart drawn elsewhere),
 // copied as it is; its title is still required and names it in the video made from the cards.
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 import { basename, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { load } from "js-yaml";
@@ -53,6 +56,35 @@ export function readPosts(dir = DIR): PostFile[] {
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((f) => f.endsWith(".yaml")).sort()
     .map((f) => ({ ...(load(readFileSync(join(dir, f), "utf8")) as SetFile), id: f.replace(/\.yaml$/, "") }));
+}
+
+/** The day a post was first made: the earliest "# - YYYY-MM-DD" line of its History comment, or the day its file
+ * was first committed if that is earlier or there is no History. Posts moved between branches keep their History,
+ * so it wins over a later commit day; posts without History fall back on the commit. */
+export function madeDay(text: string, committed?: string): string | undefined {
+  const days = [...text.matchAll(/^# - (\d{4}-\d{2}-\d{2})\b/gm)].map((m) => m[1]);
+  if (committed && /^\d{4}-\d{2}-\d{2}/.test(committed)) days.push(committed.slice(0, 10));
+  return days.sort()[0];
+}
+
+/** Every post's first day by code, for posts/dates.json (the admin's full post list sorts by it). */
+export function postDates(dir = DIR, gitDir?: string): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const p of readPosts(dir)) {
+    const file = join(dir, `${p.id}.yaml`);
+    let committed: string | undefined;
+    if (gitDir) {
+      try {
+        // The job copies the branch's posts/ next to main's code, so ask the branch checkout about its own copy.
+        committed = execFileSync("git", ["-C", gitDir, "log", "--diff-filter=A", "--follow", "--format=%aI", "--", `posts/${p.id}.yaml`],
+          { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })
+          .trim().split("\n").pop();
+      } catch { /* not a git checkout: History only */ }
+    }
+    const day = madeDay(readFileSync(file, "utf8"), committed);
+    if (day) out[String(p.code)] = day;
+  }
+  return out;
 }
 
 /** House rules for what a post says, checked here so the rednote-posts branch keeps them without main's tests. */
@@ -120,6 +152,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (problems.length) {
     console.error(problems.join("\n"));
     process.exit(1);
+  }
+  if (args[0] === "--dates") {
+    console.log(JSON.stringify(postDates(DIR, args[1]), null, 1));
+    process.exit(0);
   }
   if (args[0] === "--check") {
     console.log(`${posts.length} posts OK`);
