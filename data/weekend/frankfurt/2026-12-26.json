@@ -1,0 +1,174 @@
+{
+  "town": "Frankfurt am Main",
+  "slug": "frankfurt",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.831Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 3,
+      "max": 8,
+      "rain": 31
+    },
+    {
+      "day": "2026-12-27",
+      "code": 45,
+      "max": 9,
+      "rain": 34
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-b58ea75c998bdc862ad4",
+      "type": "event",
+      "title": "Familienführung",
+      "venue": "Städel Museum",
+      "days": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Familienführung im Städel Museum",
+        "en": "Family Tour at the Städel Museum",
+        "zh": "Städel Museum 家庭导览"
+      },
+      "why": {
+        "de": "Eine Familienführung durch die Kunst am Samstagnachmittag, für kleine Entdecker.",
+        "en": "A family-friendly art tour at the Städel on Saturday afternoon, made for little explorers.",
+        "zh": "周六下午的 Städel Museum 家庭艺术导览，适合小小探索者。"
+      }
+    },
+    {
+      "id": "ck-evt-311e813b904d43ae4705",
+      "type": "event",
+      "title": "Frau Holle",
+      "venue": "Papageno Musiktheater",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "14:30",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Frau Holle",
+        "en": "Mother Holle",
+        "zh": "赫勒大妈"
+      },
+      "why": {
+        "de": "Das bekannte Märchen im Musiktheater, auch für die Kleinsten geeignet.",
+        "en": "The well-known fairy tale at the music theatre, suitable for the youngest children too.",
+        "zh": "在音乐剧场演出的经典童话，连最小的孩子也能看。"
+      }
+    },
+    {
+      "id": "ck-evt-053d9d12d724463a1439",
+      "type": "event",
+      "title": "Aladdin & die Wunderlampe",
+      "venue": "Galli Theater Frankfurt",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Aladdin & die Wunderlampe",
+        "en": "Aladdin & the Magic Lamp",
+        "zh": "阿拉丁与神灯"
+      },
+      "why": {
+        "de": "Ein Theaterstück für Kinder am Samstagnachmittag, mit Zauber und Abenteuer.",
+        "en": "A children's theatre show on Saturday afternoon, full of magic and adventure.",
+        "zh": "周六下午的儿童剧，充满魔法与冒险，适合全家一起看。"
+      }
+    },
+    {
+      "id": "ck-evt-e34bca0736cf68a053e2",
+      "type": "event",
+      "title": "Masel und Broche – Alltag in der Judengasse",
+      "venue": "Museum Judengasse Frankfurt",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Masel und Broche – Judengasse",
+        "en": "Masel und Broche – Life in the Judengasse",
+        "zh": "Masel und Broche – Judengasse 日常生活"
+      },
+      "why": {
+        "de": "Am Sonntag erfahren Familien anschaulich, wie der Alltag in der Judengasse war.",
+        "en": "On Sunday, families learn vividly what daily life was like in the Judengasse.",
+        "zh": "周日在 Museum Judengasse 参观，通过生动的讲述了解当年的日常生活。"
+      }
+    },
+    {
+      "id": "ck-evt-f1eac9eb45ea9b7daa34",
+      "type": "event",
+      "title": "Offene Werkstatt Sonntag Papierschöpfen",
+      "venue": "Junges Museum Frankfurt",
+      "days": [
+        "2026-12-27"
+      ],
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Offene Werkstatt: Papierschöpfen",
+        "en": "Open Workshop: Paper Making",
+        "zh": "开放工坊：手工造纸"
+      },
+      "why": {
+        "de": "Zum Mitmachen am Sonntag, ganz ohne Deutschkenntnisse nötig.",
+        "en": "A hands-on paper-making session on Sunday, no German needed.",
+        "zh": "周日可以动手体验造纸，不需要懂德语。"
+      }
+    },
+    {
+      "id": "osm-relation-17770584",
+      "type": "place",
+      "title": "Friedrich-Ebert-Anlage",
+      "kind": "park",
+      "district": "Westend Süd",
+      "venue": "Friedrich-Ebert-Anlage",
+      "days": [],
+      "label": {
+        "de": "Friedrich-Ebert-Anlage",
+        "en": "Friedrich-Ebert-Anlage park",
+        "zh": "Friedrich-Ebert-Anlage 公园"
+      },
+      "why": {
+        "de": "Ein grüner Park im Westend Süd für einen entspannten Familienausflug am Wochenende.",
+        "en": "A green park in Westend Süd, perfect for a relaxed family outing this weekend.",
+        "zh": "Westend Süd的一座绿地公园，适合周末全家轻松散步游玩。"
+      }
+    }
+  ]
+}

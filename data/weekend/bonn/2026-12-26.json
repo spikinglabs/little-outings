@@ -1,0 +1,163 @@
+{
+  "town": "Bonn",
+  "slug": "bonn",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.748Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 53,
+      "max": 11.8,
+      "rain": 43
+    },
+    {
+      "day": "2026-12-27",
+      "code": 3,
+      "max": 9.1,
+      "rain": 61
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-4cee6b1a6ede43abab39",
+      "type": "event",
+      "title": "Sonderausstellung \"Lampen, Licht und Leben\"",
+      "venue": "Akademisches Kunstmuseum Bonn, Römerstr. 164",
+      "days": [
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Lampen, Licht und Leben",
+        "en": "Lamps, Light and Life",
+        "zh": "Lampen, Licht und Leben 展览"
+      },
+      "why": {
+        "de": "Sonderausstellung über Lampen und Licht im Akademischen Kunstmuseum, am Sonntag um 15 Uhr.",
+        "en": "Special exhibition on lamps and light at the Akademisches Kunstmuseum, Sunday at 15:00.",
+        "zh": "Akademisches Kunstmuseum Bonn 艺术博物馆的灯具与光线特展，周日15点，在室内。"
+      }
+    },
+    {
+      "id": "ck-evt-a765941dd84de3ded9d2",
+      "type": "event",
+      "title": "Beethoven by Warhol",
+      "venue": "Beethoven-Haus Bonn, Bonngasse 18-26",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Beethoven by Warhol",
+        "en": "Beethoven by Warhol",
+        "zh": "Beethoven by Warhol 展览"
+      },
+      "why": {
+        "de": "Bunte Pop-Art-Bilder im Beethoven-Haus, an beiden Tagen ab 10 Uhr, drinnen.",
+        "en": "Colourful pop-art pictures at the Beethoven-Haus, both days from 10:00, indoors.",
+        "zh": "Beethoven-Haus Bonn 贝多芬故居内的彩色波普艺术作品，两天上午10点起开放，在室内。"
+      }
+    },
+    {
+      "id": "ck-evt-b76e8090b512418fd4cd",
+      "type": "event",
+      "title": "Eine Goldmedaille für die Multiplikation - Léon Bollée (1870-1913) und seine Erfindungen",
+      "venue": "Arithmeum - rechnen einst und heute, Lennéstr. 2",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "11:00",
+      "tags": [],
+      "label": {
+        "de": "Arithmeum: Rechnen einst und heute",
+        "en": "Arithmeum: calculating then and now",
+        "zh": "Arithmeum 计算博物馆：古今计算"
+      },
+      "why": {
+        "de": "Rechenmaschinen zum Anschauen, an beiden Tagen und drinnen – gut bei winterlichem Wetter.",
+        "en": "Historic calculating machines to look at, open both days and indoors – good for winter weather.",
+        "zh": "可以观看各种古老计算机械，两天都开放，在室内，适合冬季天气。"
+      }
+    },
+    {
+      "id": "ck-evt-8538cfb0c4e76af58179",
+      "type": "event",
+      "title": "Fluchtpunkt Paris",
+      "venue": "LVR-Landesmuseum Bonn, Colmantstraße 14-16",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Fluchtpunkt Paris",
+        "en": "Fluchtpunkt Paris",
+        "zh": "Fluchtpunkt Paris 展览"
+      },
+      "why": {
+        "de": "Ausstellung im LVR-Landesmuseum, Samstag und Sonntag ab 11 Uhr, drinnen.",
+        "en": "Exhibition at the LVR-Landesmuseum, Saturday and Sunday from 11:00, indoors.",
+        "zh": "LVR-Landesmuseum Bonn 博物馆的展览，周六和周日11点起开放，在室内。"
+      }
+    },
+    {
+      "id": "ck-evt-89813314c7c6b66a06d8",
+      "type": "event",
+      "title": "Bonn zu Fuß entdecken",
+      "venue": "Bonn-Information, Windeckstraße 1",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "11:00",
+      "tags": [],
+      "label": {
+        "de": "Bonn zu Fuß entdecken",
+        "en": "Exploring Bonn on foot",
+        "zh": "步行探索波恩"
+      },
+      "why": {
+        "de": "Stadtrundgang ab der Bonn-Information am Samstag um 11 Uhr – frische Luft, wenn das Wetter mitspielt.",
+        "en": "City walk from the Bonn-Information on Saturday at 11:00 – fresh air, if the weather allows.",
+        "zh": "周六11点从 Bonn-Information 游客中心出发的城市步行游，如果天气允许就能呼吸新鲜空气。"
+      }
+    },
+    {
+      "id": "osm-way-4958803",
+      "type": "place",
+      "title": "Baumschulwäldchen",
+      "kind": "park",
+      "district": "Stadtbezirk Bonn",
+      "venue": "Wittelsbacherring",
+      "days": [],
+      "label": {
+        "de": "Baumschulwäldchen",
+        "en": "Baumschulwäldchen",
+        "zh": "Baumschulwäldchen 公园"
+      },
+      "why": {
+        "de": "Ein Park am Wittelsbacherring in Bonn, ideal für einen entspannten Familienspaziergang.",
+        "en": "A park on Wittelsbacherring in Bonn, perfect for a relaxed family stroll.",
+        "zh": "位于波恩 Wittelsbacherring 的公园，适合周末全家一起悠闲散步。"
+      }
+    }
+  ]
+}

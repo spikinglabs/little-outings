@@ -1,0 +1,186 @@
+{
+  "town": "Düsseldorf",
+  "slug": "duesseldorf",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.769Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 53,
+      "max": 11.6,
+      "rain": 59
+    },
+    {
+      "day": "2026-12-27",
+      "code": 3,
+      "max": 8.7,
+      "rain": 63
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-08757ee7895a3f77556d",
+      "type": "event",
+      "title": "Der Hobbit",
+      "venue": "Düsseldorfer Schauspielhaus, Gustaf-Gründgens-Platz 1",
+      "district": "Stadtmitte",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "14:30",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Der Hobbit",
+        "en": "The Hobbit (theatre)",
+        "zh": "《霍比特人》（剧场演出）"
+      },
+      "why": {
+        "de": "Theater im Trockenen am Samstag; die Vorstellung ist auf Deutsch.",
+        "en": "Indoor theatre on Saturday; the performance is in German.",
+        "zh": "周六室内剧场演出，演出语言为德语。"
+      }
+    },
+    {
+      "id": "ck-evt-47a7adf73c7899ec64f6",
+      "type": "event",
+      "title": "„Die Lichtmaschinerie!“ – Mitmach-Ausstellung für Familien",
+      "venue": "Akki – Aktion & Kultur mit Kindern, Siegburger Straße 25",
+      "district": "Wersten",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Die Lichtmaschinerie!",
+        "en": "Die Lichtmaschinerie! (hands-on show)",
+        "zh": "《Die Lichtmaschinerie!》（动手互动展）"
+      },
+      "why": {
+        "de": "Mitmach-Ausstellung für Familien drinnen, ganz ohne Deutschkenntnisse nötig.",
+        "en": "Indoor hands-on exhibition for families, no German needed.",
+        "zh": "室内亲子动手互动展，无需德语，人人都能参与。"
+      }
+    },
+    {
+      "id": "ck-evt-339b8a14adc1e8e61534",
+      "type": "event",
+      "title": "Open Studio im Advent",
+      "venue": "Kunstpalast, Ehrenhof 4-5",
+      "district": "Pempelfort",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "13:00",
+      "indoor": false,
+      "tags": [
+        "season"
+      ],
+      "label": {
+        "de": "Open Studio im Advent",
+        "en": "Open studio in Advent",
+        "zh": "降临期开放工作室"
+      },
+      "why": {
+        "de": "Kreatives Mitmachen im Advent – als Außenangebot gelistet, also Wetter prüfen.",
+        "en": "Creative advent activity, listed as outdoors, so check the weather first.",
+        "zh": "降临期创意活动，列为户外项目，出发前请留意天气。"
+      }
+    },
+    {
+      "id": "ck-evt-f964690a143d710a8753",
+      "type": "event",
+      "title": "Alles im Fluss",
+      "venue": "SchifffahrtMuseum im Schlossturm, Burgplatz 30",
+      "district": "Altstadt",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "15:00 Uhr",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Alles im Fluss",
+        "en": "Alles im Fluss (boat museum)",
+        "zh": "Alles im Fluss（航运博物馆）"
+      },
+      "why": {
+        "de": "Ein Museum rund um Schiffe und Wasser, drinnen – gut für einen regnerischen Sonntag.",
+        "en": "A museum about boats and water, indoors, a good choice for a rainy Sunday.",
+        "zh": "关于船只与水的室内博物馆，适合雨天的周日。"
+      }
+    },
+    {
+      "id": "ck-evt-d126abef190e6686bd2e",
+      "type": "event",
+      "title": "Die Tür",
+      "venue": "Central (Düsseldorfer Schauspielhaus), Worringer Straße 140",
+      "district": "Stadtmitte",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Die Tür",
+        "en": "Die Tür (theatre)",
+        "zh": "《Die Tür》（剧场演出）"
+      },
+      "why": {
+        "de": "Sonntags-Theater im Trockenen; die Vorstellung ist auf Deutsch.",
+        "en": "Indoor theatre on Sunday; the performance is in German.",
+        "zh": "周日室内剧场演出，演出语言为德语。"
+      }
+    },
+    {
+      "id": "osm-node-9048914502",
+      "type": "place",
+      "title": "Rheinblick 741",
+      "kind": "pool",
+      "hours": "Mo,Tu,Th,Fr 06:00-21:00; We 06:00-19:00; Sa,Su 09:00-17:00",
+      "indoor": true,
+      "district": "Oberkassel",
+      "venue": "Pariser Straße 41",
+      "days": [],
+      "label": {
+        "de": "Rheinblick 741 Schwimmbad",
+        "en": "Rheinblick 741 pool",
+        "zh": "Rheinblick 741 游泳池"
+      },
+      "why": {
+        "de": "Indoor-Bad in Oberkassel, samstags und sonntags von 9 bis 17 Uhr geöffnet.",
+        "en": "Indoor pool in Oberkassel, open Saturday and Sunday from 9:00 to 17:00.",
+        "zh": "位于 Oberkassel 的室内游泳池，周六和周日 9:00 至 17:00 开放。"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-8485220ef63c123836a9",
+      "title": "Turnlöwen (Kinder 2-3 Jahre)",
+      "venue": "Gerresheim, Im Heidewinkel 1e",
+      "end": "2026-12-29"
+    },
+    {
+      "id": "ck-evt-11ff2410e6078a74dd54",
+      "title": "Turnlöwen Mini (Kinder 1-2 Jahre)",
+      "venue": "Gerresheim, Im Heidewinkel 1e",
+      "end": "2026-12-29"
+    }
+  ]
+}

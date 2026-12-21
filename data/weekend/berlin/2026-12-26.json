@@ -1,0 +1,179 @@
+{
+  "town": "Berlin",
+  "slug": "berlin",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.790Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 3,
+      "max": 7,
+      "rain": 22
+    },
+    {
+      "day": "2026-12-27",
+      "code": 61,
+      "max": 8.9,
+      "rain": 30
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-ce262d3019534976d241",
+      "type": "event",
+      "title": "Familienführung",
+      "venue": "Deutsches Technikmuseum, Trebbiner Straße 9",
+      "district": "Friedrichshain-Kreuzberg",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "11:00–12:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Familienführung im Technikmuseum",
+        "en": "Family tour at Deutsches Technikmuseum",
+        "zh": "Deutsches Technikmuseum 家庭导览"
+      },
+      "why": {
+        "de": "Sa und So um 11 Uhr, eine Stunde drinnen. Die Führung ist überwiegend auf Deutsch.",
+        "en": "A one-hour indoor family tour, Saturday and Sunday at 11:00; mostly in German.",
+        "zh": "周六和周日11:00的室内家庭导览，时长一小时，主要用德语进行。"
+      }
+    },
+    {
+      "id": "ck-evt-1301303326d49d112761",
+      "type": "event",
+      "title": "Advents- & Weihnachtstour",
+      "venue": "Zoo Berlin, Hardenbergplatz 8",
+      "district": "Charlottenburg-Wilmersdorf",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "13:00–14:30",
+      "indoor": false,
+      "tags": [
+        "animals",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Advents- & Weihnachtstour",
+        "en": "Advent & Christmas tour",
+        "zh": "Zoo Berlin 圣诞导览"
+      },
+      "why": {
+        "de": "Sa und So von 13:00 bis 14:30 Uhr draußen, ganz ohne Deutschkenntnisse.",
+        "en": "Outdoor advent tour, Saturday and Sunday 13:00–14:30; no German needed.",
+        "zh": "周六和周日13:00–14:30的户外圣诞导览，无需懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-6721c7ac2121727cfdd1",
+      "type": "event",
+      "title": "Advents- und Weihnachtstour",
+      "venue": "Tierpark Berlin, Am Tierpark 125",
+      "district": "Lichtenberg",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "13:00–14:30",
+      "indoor": false,
+      "tags": [
+        "animals",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Advents- und Weihnachtstour",
+        "en": "Advent and Christmas tour",
+        "zh": "Tierpark Berlin 圣诞导览"
+      },
+      "why": {
+        "de": "Sa und So von 13:00 bis 14:30 Uhr draußen, ohne Deutschkenntnisse nötig.",
+        "en": "Outdoor advent tour, Saturday and Sunday 13:00–14:30; no German needed.",
+        "zh": "周六和周日13:00–14:30的户外圣诞导览，无需懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-37d708d975ef9da30040",
+      "type": "event",
+      "title": "Wir, das Orchester",
+      "venue": "Zeiss-Großplanetarium",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "11:20",
+      "indoor": true,
+      "tags": [
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Wir, das Orchester",
+        "en": "Wir, das Orchester",
+        "zh": "Wir, das Orchester 节目"
+      },
+      "why": {
+        "de": "So um 11:20 Uhr im Zeiss-Großplanetarium, drinnen und ohne Deutschkenntnisse.",
+        "en": "Sunday at 11:20 at the Zeiss-Großplanetarium, indoors, no German needed.",
+        "zh": "周日11:20在Zeiss-Großplanetarium天文馆室内举行，无需懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-038d5898fb223350fde7",
+      "type": "event",
+      "title": "Hänsel und Gretel",
+      "venue": "Großes Haus, Bismarckstraße 35",
+      "district": "Charlottenburg-Wilmersdorf",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Hänsel und Gretel",
+        "en": "Hänsel und Gretel",
+        "zh": "Hänsel und Gretel 节目"
+      },
+      "why": {
+        "de": "So um 14:00 Uhr im Großen Haus, drinnen: das Märchen zum gemeinsamen Miterleben.",
+        "en": "Sunday at 14:00 in the Großes Haus, indoors: the fairy tale to enjoy together.",
+        "zh": "周日14:00在Großes Haus室内上演，一起欣赏这个童话故事。"
+      }
+    },
+    {
+      "id": "osm-way-618229126",
+      "type": "place",
+      "title": "Weltacker",
+      "kind": "park",
+      "free": true,
+      "district": "Rosenthal",
+      "venue": "Heilkräuterweg",
+      "days": [],
+      "label": {
+        "de": "Weltacker",
+        "en": "Weltacker",
+        "zh": "Weltacker 公园"
+      },
+      "why": {
+        "de": "Kostenloser Parkbesuch am Heilkräuterweg in Rosenthal, mit Kräutern zum Entdecken.",
+        "en": "Free park visit along the Heilkräuterweg in Rosenthal, among healing herbs.",
+        "zh": "免费参观Rosenthal的Heilkräuterweg，沿草药小径散步，认识各种草药。"
+      }
+    }
+  ]
+}

@@ -2,9 +2,6 @@
  "https://aachenerkinder.de/veranstaltung/omas-vorratsschrank-kueche-und-haushalt-im-18-und-19-jahrhundert/": {
   "venue": "Couven Museum"
  },
- "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2026-12-20/": {
-  "venue": "Centre Charlemagne"
- },
  "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2026-12-27/": {
   "venue": "Centre Charlemagne"
  },
@@ -41,9 +38,6 @@
  "https://centre-charlemagne.eu/termin/geschichten-von-grenze-und-zoll/": {
   "venue": "Zollmuseum",
   "street": "Horbacher Straße 497"
- },
- "https://centre-charlemagne.eu/termin/karl-der-grosse-4/": {
-  "venue": "Centre Charlemagne"
  },
  "https://centre-charlemagne.eu/termin/rom-in-bronze-kaiserportraets-von-wil-van-der-laan-2/": {
   "venue": "Centre Charlemagne",
@@ -377,14 +371,6 @@
   },
   "read": 3
  },
- "https://suermondt-ludwig-museum.de/event/vorweihnachtszeit-fuer-familie-weihnachtskarten-und-geschenkanhaenger-2/": {
-  "venue": null,
-  "guess": {
-   "venue": "Suermondt-Ludwig-Museum",
-   "why": "The event is hosted on the Suermondt-Ludwig-Museum website and requires only museum admission."
-  },
-  "read": 3
- },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/arirang-echo-koeln-2026-winteredition-korea-und-tuerkiye-im-dialog-der-kulturen": {
   "venue": "Aula 2 und im Foyer Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
@@ -479,10 +465,6 @@
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/eiskaltes-herz-kuehler-kopf": {
   "venue": "Theater Düren im Haus der Stadt",
   "street": "Stefan-Schwer-Straße 4-6"
- },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/familienfuehrung-20-12-2026": {
-  "venue": "Papiermuseum Düren",
-  "street": "Wallstraße 2-8"
  },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/ffentliche-fuehrung-im-stadtmuseum": {
   "venue": "Stadtmuseum Düren",

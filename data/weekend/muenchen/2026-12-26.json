@@ -1,0 +1,182 @@
+{
+  "town": "München",
+  "slug": "muenchen",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.811Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 45,
+      "max": 6.2,
+      "rain": 28
+    },
+    {
+      "day": "2026-12-27",
+      "code": 61,
+      "max": 4.3,
+      "rain": 43
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-43ea73f7da442c6e9195",
+      "type": "event",
+      "title": "Weihnachtsrallye im Museum",
+      "venue": "Deutsches Museum, Museumsinsel 1",
+      "district": "Ludwigsvorstadt-Isarvorstadt",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "09:00–17:00",
+      "indoor": true,
+      "tags": [
+        "tour",
+        "season"
+      ],
+      "label": {
+        "de": "Weihnachtsrallye im Museum",
+        "en": "Christmas rally at the museum",
+        "zh": "Deutsches Museum 圣诞寻宝活动"
+      },
+      "why": {
+        "de": "Sa+So 9–17 Uhr: Weihnachtsrallye im Deutschen Museum, ideal für einen Familienausflug.",
+        "en": "Sat+Sun 9am–5pm: a Christmas rally at the Deutsches Museum, great for a family outing.",
+        "zh": "周六、周日9–17点，在Deutsches Museum参加圣诞寻宝活动，适合全家出游。"
+      }
+    },
+    {
+      "id": "ck-evt-ef07126d17cacc1de816",
+      "type": "event",
+      "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
+      "venue": "Museum Mensch und Natur",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "10:00–18:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
+        "en": "Now it’s turning – cycles instead of waste",
+        "zh": "Jetzt geht’s rund – 循环代替废弃（Museum Mensch und Natur 展览）"
+      },
+      "why": {
+        "de": "Sa+So 10–18 Uhr im Museum Mensch und Natur: spielerisch erfahren, wie Kreisläufe funktionieren.",
+        "en": "Sat+Sun 10am–6pm at Museum Mensch und Natur: a hands-on look at how cycles work.",
+        "zh": "周六、周日10–18点，在Museum Mensch und Natur了解循环如何代替废弃物。"
+      }
+    },
+    {
+      "id": "ck-evt-2ad6b98f6d932ddda6a2",
+      "type": "event",
+      "title": "Die Zauberflöte",
+      "venue": "Münchner Marionettentheater, Blumenstraße 32",
+      "district": "Altstadt-Lehel",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "19:30",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Die Zauberflöte",
+        "en": "Die Zauberflöte",
+        "zh": "Die Zauberflöte – Münchner Marionettentheater"
+      },
+      "why": {
+        "de": "Sa 19:30 Uhr im Münchner Marionettentheater; die Vorstellung ist überwiegend auf Deutsch.",
+        "en": "Sat 7:30pm at the Münchner Marionettentheater; the show is mostly in German.",
+        "zh": "周六19:30，在Münchner Marionettentheater演出；演出主要为德语。"
+      }
+    },
+    {
+      "id": "ck-evt-790d9a8e7ef992e4ac31",
+      "type": "event",
+      "title": "Zweiter Weihnachtsfeiertag. Geöffnet",
+      "venue": "Jüdisches Museum München, St.-Jakobs-Platz 16",
+      "district": "Altstadt-Lehel",
+      "days": [
+        "2026-12-26"
+      ],
+      "indoor": true,
+      "tags": [
+        "tour",
+        "fest",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Jüdisches Museum München",
+        "en": "Jüdisches Museum München",
+        "zh": "Jüdisches Museum München"
+      },
+      "why": {
+        "de": "Am Zweiten Weihnachtsfeiertag geöffnet; für den Besuch braucht es kein Deutsch.",
+        "en": "Open on the Second Christmas Day; no German is needed for the visit.",
+        "zh": "第二个圣诞节假日开放，参观无需懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-167d6858a194434fbd1a",
+      "type": "event",
+      "title": "Pettersson feiert Weihnachten",
+      "venue": "Münchner Theater für Kinder",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "10:00–12:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "fest",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Pettersson feiert Weihnachten",
+        "en": "Pettersson celebrates Christmas",
+        "zh": "Pettersson feiert Weihnachten（儿童剧）"
+      },
+      "why": {
+        "de": "So 10–12 Uhr im Münchner Theater für Kinder; die Vorstellung ist überwiegend auf Deutsch.",
+        "en": "Sun 10am–12pm at the Münchner Theater für Kinder; the show is mostly in German.",
+        "zh": "周日10–12点，在Münchner Theater für Kinder演出；演出主要为德语。"
+      }
+    },
+    {
+      "id": "osm-way-30915566",
+      "type": "place",
+      "title": "WichtelWERK",
+      "kind": "indoor",
+      "hours": "Tu,Th 09:00-19:00; We,Fr 13:00-19:00; Sa,Su,PH,SH 10:00-19:00; Mo off",
+      "free": false,
+      "indoor": true,
+      "district": "Freiham",
+      "venue": "Ria-Burkei-Straße",
+      "days": [],
+      "label": {
+        "de": "WichtelWERK",
+        "en": "WichtelWERK",
+        "zh": "WichtelWERK（室内场所）"
+      },
+      "why": {
+        "de": "Sa+So 10–19 Uhr in der Ria-Burkei-Straße, Freiham; montags geschlossen.",
+        "en": "Sat+Sun 10am–7pm at Ria-Burkei-Straße in Freiham; closed on Mondays.",
+        "zh": "周六、周日10–19点，位于Ria-Burkei-Straße的Freiham；周一闭馆。"
+      }
+    }
+  ]
+}

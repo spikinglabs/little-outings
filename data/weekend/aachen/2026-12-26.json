@@ -1,0 +1,169 @@
+{
+  "town": "Aachen",
+  "slug": "aachen",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.892Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 53,
+      "max": 10.6,
+      "rain": 58
+    },
+    {
+      "day": "2026-12-27",
+      "code": 3,
+      "max": 8.2,
+      "rain": 69
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-01e550571ef867bbd043",
+      "type": "event",
+      "title": "aachen tourist service e.v.: Stadtrundfahrt",
+      "venue": "Elisenbrunnen, Elisenbrunnen",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "14:30",
+      "tags": [],
+      "label": {
+        "de": "Stadtrundfahrt Aachen",
+        "en": "Aachen city tour",
+        "zh": "亚琛城市观光游览"
+      },
+      "why": {
+        "de": "Die Stadt kennenlernen, am Elisenbrunnen starten; wetterfeste Kleidung einpacken.",
+        "en": "Get to know the city, starting at the Elisenbrunnen; pack waterproof clothes.",
+        "zh": "在Elisenbrunnen 建筑处出发，认识这座城市；请带上防雨衣物。"
+      }
+    },
+    {
+      "id": "ck-evt-524a4b36e8ce6206092c",
+      "type": "event",
+      "title": "Tischlein deck dich!",
+      "venue": "Großes Haus, Theaterplatz 1",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "17:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Tischlein deck dich! im Theater",
+        "en": "Tischlein deck dich! at the theatre",
+        "zh": "Tischlein deck dich! 剧院演出"
+      },
+      "why": {
+        "de": "Ein Märchen auf der Bühne im Großen Haus, drinnen und ideal bei Regen.",
+        "en": "A fairy tale on stage at the Großes Haus, indoors and ideal in the rain.",
+        "zh": "在Großes Haus 剧院观看舞台童话，室内演出，雨天也很合适。"
+      }
+    },
+    {
+      "id": "ck-evt-e2087b56adc68df0f0b9",
+      "type": "event",
+      "title": "Abenteuer Wunderkammer",
+      "venue": "Suermondt-Ludwig-Museum, Wilhelmstraße 18, 52070 Aachen",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Abenteuer Wunderkammer",
+        "en": "Wunderkammer adventure",
+        "zh": "Abenteuer Wunderkammer 探险奇珍室"
+      },
+      "why": {
+        "de": "Ein Museumsabenteuer im Trockenen, perfekt bei Regen am Sonntagvormittag.",
+        "en": "An indoor museum adventure, perfect for a rainy Sunday morning.",
+        "zh": "在室内的博物馆探险，适合周日上午雨天去。"
+      }
+    },
+    {
+      "id": "ck-evt-0d8f2fe1abe61c72fe07",
+      "type": "event",
+      "title": "Aachens Vergangenheit – Gegenwart – Zukunft",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "12:00–13:00",
+      "tags": [],
+      "label": {
+        "de": "Aachen: Vergangenheit bis Zukunft",
+        "en": "Aachen: past, present, future",
+        "zh": "亚琛：过去、现在与未来"
+      },
+      "why": {
+        "de": "Ein Blick auf Aachens Geschichte am Sonntagmittag, eher für ältere Kinder.",
+        "en": "A look at Aachen's history on Sunday noon, better suited to older children.",
+        "zh": "周日中午了解亚琛的历史，更适合年龄较大的孩子。"
+      }
+    },
+    {
+      "id": "ck-evt-b26667f549aee92d8359",
+      "type": "event",
+      "title": "Regelmäßige Vorlesestunde",
+      "venue": "Stadtbibliothek – Kinderbibliothek",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "15:00–15:30",
+      "indoor": true,
+      "tags": [
+        "reading"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Vorlesestunde Kinderbibliothek",
+        "en": "Story time in the children's library",
+        "zh": "儿童图书馆故事时间"
+      },
+      "why": {
+        "de": "Gemütlich drinnen zuhören; etwas Deutsch nötig, aber die Bilder helfen.",
+        "en": "A cosy indoor story time; some German is needed, but the pictures help.",
+        "zh": "在室内舒适地听故事；需要一些德语，但图画能帮助理解。"
+      }
+    },
+    {
+      "id": "osm-way-203295733",
+      "type": "place",
+      "title": "Schwimmhalle Elisabethstraße",
+      "kind": "pool",
+      "hours": "Mo, Th 06:30-13:00; Tu, Fr 06:30-21:00; Sa 06:30-12:00",
+      "indoor": true,
+      "district": "Burtscheid",
+      "venue": "Elisabethstraße 10",
+      "days": [],
+      "label": {
+        "de": "Schwimmhalle Elisabethstraße",
+        "en": "Schwimmhalle Elisabethstraße",
+        "zh": "Schwimmhalle Elisabethstraße 游泳馆"
+      },
+      "why": {
+        "de": "Hallenbad in Burtscheid, Samstag bis 12 Uhr – ideal für einen Schwimmvormittag!",
+        "en": "Indoor pool in Burtscheid, open Saturdays till 12:00 – perfect for a family swim!",
+        "zh": "Burtscheid 的室内游泳池，周六营业至 12 点，适合全家一起上午游泳！"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-a1a5e0492dcc301c2869",
+      "title": "Aachen im Winterzauber – Deine Weihnachtsschatzsuche",
+      "venue": "Friedrich-Wilhelm-Platz Aachen, Friedrich-Wilhelm-Platz",
+      "end": "2027-01-12"
+    }
+  ]
+}

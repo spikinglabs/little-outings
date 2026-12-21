@@ -1,0 +1,156 @@
+{
+  "town": "Köln",
+  "slug": "koeln",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.727Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 51,
+      "max": 11.7,
+      "rain": 56
+    },
+    {
+      "day": "2026-12-27",
+      "code": 3,
+      "max": 9.1,
+      "rain": 67
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-f2534d858d4f31b26b2c",
+      "type": "event",
+      "title": "Pinocchio",
+      "venue": "Schauspiel Köln, Schanzenstrasse 6-20",
+      "days": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "time": "17:00",
+      "price": "13.50€",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Pinocchio im Schauspiel",
+        "en": "Pinocchio at Schauspiel Köln",
+        "zh": "Schauspiel Köln 的《匹诺曹》演出"
+      },
+      "why": {
+        "de": "Das bekannte Märchen als Theaterstück am Samstag, drinnen und im Warmen.",
+        "en": "The well-known fairy tale as a stage play on Saturday, indoors and warm.",
+        "zh": "周六在室内观看经典童话剧《匹诺曹》，温暖舒适，适合全家。"
+      }
+    },
+    {
+      "id": "ck-evt-c3da7139e5feb99f66f1",
+      "type": "event",
+      "title": "Film ab! 130 Jahre Kino und Film in Köln",
+      "venue": "Kölnisches Stadtmuseum, Minoritenstraße 13",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "10:00",
+      "free": true,
+      "price": "Kostenlos",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Film ab! 130 Jahre Kino",
+        "en": "Film ab! 130 Years of Cinema",
+        "zh": "Film ab! 130年电影史展（Kölnisches Stadtmuseum）"
+      },
+      "why": {
+        "de": "Kostenlos, an beiden Wochenendtagen und drinnen – ideal bei Regen.",
+        "en": "Free, open both weekend days and indoors – ideal in the rain.",
+        "zh": "免费开放，周末两天都有，室内参观，雨天也很合适。"
+      }
+    },
+    {
+      "id": "ck-evt-bae1db9fd210b4dfa81d",
+      "type": "event",
+      "title": "Jahresausklang: Eine Stunde Mittelalter",
+      "venue": "Museum Schnütgen",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Eine Stunde Mittelalter",
+        "en": "One Hour of the Middle Ages",
+        "zh": "一小时中世纪（Museum Schnütgen）"
+      },
+      "why": {
+        "de": "Eine kurze Zeitreise ins Mittelalter im Museum Schnütgen, drinnen am Samstag.",
+        "en": "A short trip back to the Middle Ages at Museum Schnütgen, indoors on Saturday.",
+        "zh": "周六在 Museum Schnütgen 室内体验一小时中世纪时光之旅。"
+      }
+    },
+    {
+      "id": "ck-evt-98c58404005531745abd",
+      "type": "event",
+      "title": "Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos)",
+      "venue": "Museum Ludwig",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Familienführung im Museum Ludwig",
+        "en": "Family Tour at Museum Ludwig",
+        "zh": "Museum Ludwig 亲子导览"
+      },
+      "why": {
+        "de": "Kostenlos und speziell für Familien mit Kindern ab 5 Jahren, drinnen.",
+        "en": "Free and made for families with children aged 5 and up, indoors.",
+        "zh": "免费的家庭导览，专为5岁以上儿童设计，在室内进行。"
+      }
+    },
+    {
+      "id": "ck-evt-6b1803a230c168766871",
+      "type": "event",
+      "title": "Pferde in den Künsten Ostasiens",
+      "venue": "Museum für Ostasiatische Kunst",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "12:00",
+      "indoor": true,
+      "tags": [
+        "animals",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Pferde in der ostasiatischen Kunst",
+        "en": "Horses in East Asian Art",
+        "zh": "东亚艺术中的马（Museum für Ostasiatische Kunst）"
+      },
+      "why": {
+        "de": "Pferde in Kunstwerken aus Ostasien, ganz ohne Deutschkenntnisse – am Sonntag drinnen.",
+        "en": "Horses in Asian artworks, needing no German – indoors on Sunday.",
+        "zh": "在室内欣赏东亚艺术中的马，无需德语，周日前往合适。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "town": "Hamburg",
+  "slug": "hamburg",
+  "weekend": "2026-12-26",
+  "week": 52,
+  "published_at": "2026-12-21T08:01:56.851Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 61,
+      "max": 11.1,
+      "rain": 44
+    },
+    {
+      "day": "2026-12-27",
+      "code": 61,
+      "max": 9.9,
+      "rain": 49
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-1a90b0d83e81b7ba613e",
+      "type": "event",
+      "title": "KUNST ENTDECKEN MIT DER GANZEN FAMILIE",
+      "venue": "Hamburger Kunsthalle, Glockengießerwall 5",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "10:45",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Kunst entdecken mit der Familie",
+        "en": "Explore art as a family",
+        "zh": "全家一起探索艺术 · Hamburger Kunsthalle 艺术馆"
+      },
+      "why": {
+        "de": "Familienangebot in der Kunsthalle am Samstagvormittag, drinnen – ideal bei Regen.",
+        "en": "Family art visit on Saturday morning, indoors – great if it rains.",
+        "zh": "周六上午在 Hamburger Kunsthalle 艺术馆的家庭艺术体验，室内进行，雨天也合适。"
+      }
+    },
+    {
+      "id": "ck-evt-0fe7c2b0a1e3ed40cdeb",
+      "type": "event",
+      "title": "Die Olchis – Aliens im Anflug!",
+      "venue": "Planetarium Hamburg, Linnering 1",
+      "district": "Winterhude",
+      "days": [
+        "2026-12-26"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Die Olchis im Planetarium",
+        "en": "The Olchis at the planetarium",
+        "zh": "Olchis 天文馆演出 · Planetarium Hamburg 天文馆"
+      },
+      "why": {
+        "de": "Die beliebten Olchis unter der Kuppel – Kinderspaß am Samstag um 15 Uhr.",
+        "en": "Beloved Olchis under the dome, Saturday 3pm – fun for kids.",
+        "zh": "深受孩子喜爱的 Olchis 在 Planetarium Hamburg 天文馆穹顶下演出，周六15点。"
+      }
+    },
+    {
+      "id": "ck-evt-63cc38f6fdf79bc15866",
+      "type": "event",
+      "title": "Der Froschkönig - Küssen verboten",
+      "venue": "Komödie Winterhuder Fährhaus, Hudtwalckerstraße 13",
+      "district": "Winterhude",
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Der Froschkönig",
+        "en": "The Frog Prince (theatre)",
+        "zh": "《青蛙王子》剧目 · Komödie Winterhuder Fährhaus 剧院"
+      },
+      "why": {
+        "de": "Märchen auf der Bühne, Samstag und Sonntag um 16 Uhr – eine warme Indoor-Option.",
+        "en": "Fairy tale on stage, Saturday and Sunday at 4pm – a cosy indoor option.",
+        "zh": "周六和周日16点上演的童话剧，室内观赏，适合全家。"
+      }
+    },
+    {
+      "id": "ck-evt-47f5bcd711819e80fce7",
+      "type": "event",
+      "title": "Museumsmacher*innen",
+      "venue": "Altonaer Museum",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Museumsmacher*innen",
+        "en": "Museum Makers",
+        "zh": "博物馆小创客 · Altonaer Museum 博物馆"
+      },
+      "why": {
+        "de": "Sonntag um 14 Uhr im Altonaer Museum, drinnen – ein schöner Museumsnachmittag.",
+        "en": "Sunday 2pm at the Altonaer Museum, indoors – a good museum afternoon.",
+        "zh": "周日14点在 Altonaer Museum 博物馆室内参观，适合一个博物馆下午。"
+      }
+    },
+    {
+      "id": "ck-evt-5d24044695d5b7ca78cc",
+      "type": "event",
+      "title": "Kinderkino am Sonntag",
+      "venue": "Zentralbibliothek",
+      "days": [
+        "2026-12-27"
+      ],
+      "time": "15:00–16:30",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Kinderkino am Sonntag",
+        "en": "Children's cinema on Sunday",
+        "zh": "周日儿童电影 · Zentralbibliothek 中央图书馆"
+      },
+      "why": {
+        "de": "Kinderfilm in der Zentralbibliothek, Sonntag 15 Uhr – gemütlich und drinnen.",
+        "en": "Kids' film at the Zentralbibliothek, Sunday 3pm – cosy and indoors.",
+        "zh": "周日15点在 Zentralbibliothek 中央图书馆放映儿童电影，室内舒适。"
+      }
+    },
+    {
+      "id": "osm-node-14269058801",
+      "type": "place",
+      "title": "LEGO Discovery Centre Hamburg",
+      "kind": "indoor",
+      "hours": "10:00-19:00",
+      "free": false,
+      "indoor": true,
+      "district": "HafenCity",
+      "days": [],
+      "label": {
+        "de": "LEGO Discovery Centre Hamburg",
+        "en": "LEGO Discovery Centre Hamburg",
+        "zh": "LEGO Discovery Centre Hamburg 乐高探索中心"
+      },
+      "why": {
+        "de": "Drinnen in der HafenCity, geöffnet von 10:00 bis 19:00 Uhr, passt gut in jedes Wochenende.",
+        "en": "Indoors in HafenCity, open 10:00 to 19:00, so it fits easily into any weekend plan.",
+        "zh": "位于 HafenCity 区的室内场所，10:00至19:00开放，周末带孩子去正合适。"
+      }
+    }
+  ]
+}
