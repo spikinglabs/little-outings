@@ -12,34 +12,34 @@
 # History (find a post by its code: grep -l "code: KX8N" posts/):
 # - 2026-12-23 L asked for posts on New Year fireworks: where to buy, where to fire, where to watch, rules; "要注意准确性".
 #   Shape: a timeline of the day, ending with a question to parents.
+# - 2026-12-23 L: "不要搞成这种很奇怪的 ai 语气". Hook titles, quiz and question cards dropped; titles, cards and caption rewritten as plain statements in a parent voice.
 code: KX8N
-label: 带娃跨年不熬夜 · 时间表
-title: 带娃跨年，不一定要熬夜
+label: 31 号白天带娃跨年 · 法兰 波恩 柏林
+title: 31号白天带娃的跨年活动
 until: 2026-12-31
 caption: |
-  跨年不一定非得熬到 12 点。娃小的话，下午先过一次年也挺好。
+  31 号白天有几场给小朋友的跨年活动，娃小熬不了夜的可以看看。
 
-  31 号下午有几场给小朋友的：法兰克福 Galli Theater Frankfurt 的 Kinder-Silvester-Party，12:00 和 15:00 两场，4 岁以上，大概 50 分钟。波恩 Brotfabrik 13:30 有 Kids Silvester，14:00 还有一场 kids edition，带 Pänz Dänz。基本都是德语，门票先搜主办方确认。
+  法兰克福 Galli Theater Frankfurt 的 Kinder-Silvester-Party，12:00 和 15:00 两场，4 岁以上，大人陪着，大概 50 分钟。大人 11 €，小孩 8 €。
 
-  在 Berlin 想去现场的，Brandenburger Tor 的 YEAH 27! 免费，但要提前拿票，票由 Kulturprojekte Berlin 发。人会非常多，带小娃和推车要想清楚。
+  波恩 Brotfabrik，13:30 有 Kids Silvester，14:00 还有一场 kids edition，带 Pänz Dänz。
 
-  不出门也行，Das Erste 会直播 Brandenburger Tor 的零点烟花。娃睡了，大人自己看。
+  这几场基本都是德语。门票先搜主办方确认。
 
-  你家娃今年能熬到 12 点吗？评论区聊聊～
+  柏林 Brandenburger Tor 零点有烟花，活动叫 YEAH 27!，免费但要提前拿票，票由 Kulturprojekte Berlin 发。人会很多，带小娃和推车要想清楚。
+
+  不出门的话，Das Erste 会直播 Brandenburger Tor 的零点烟花。
 tags: [德国跨年, Silvester, 带娃过年, 法兰克福, 波恩, 柏林, 德国带娃, 德国妈妈, 德国爸爸]
 cards:
   - tone: paper
     picture: kx8n-1.png
-    title: 带娃跨年不一定要熬夜
+    title: 31 号白天带娃的跨年活动
   - tone: paper
     picture: kx8n-2.png
-    title: 白天先过一次年
+    title: 法兰克福和波恩
   - tone: paper
     picture: kx8n-3.png
-    title: 想去现场看的话
+    title: 柏林零点烟花
   - tone: paper
     picture: kx8n-4.png
-    title: 零点的烟花电视上也有
-  - tone: paper
-    picture: kx8n-5.png
-    title: 你家娃能熬到 12 点吗
+    title: Das Erste 有直播

@@ -17,36 +17,37 @@
 # History (find a post by its code: grep -l "code: JZ4F" posts/):
 # - 2026-12-23 L asked for posts on New Year fireworks: where to buy, where to fire, where to watch, rules; "要注意准确性".
 #   Shape: a guess-first quiz with stamped answers.
+# - 2026-12-23 L: "不要搞成这种很奇怪的 ai 语气". Hook titles, quiz and question cards dropped; titles, cards and caption rewritten as plain statements in a parent voice.
 code: JZ4F
-label: 这 8 种情况能放烟花吗
-title: 这8种情况，能放烟花吗？
+label: 跨年不能放烟花的地方 · 科隆 杜塞
+title: 科隆杜塞跨年禁放的地方
 until: 2027-01-01
 caption: |
-  跨年夜哪儿能放烟花，规矩比想的多。挑了 8 种常见情况，先自己猜，答案在后面。
+  跨年放烟花，有些地方是不让放的，整理了一下。
 
-  全德国都一样的：火箭这类 F2 只有 12-31 和 01-01 能放，满 18 岁才行。教堂、医院、Kinderheim、养老院旁边，跨年那两天也不能放。
+  全德国都一样：火箭这些只能 31 号和 1 号放，满 18 岁才行。有的城市 1 号只让晚上放。教堂、医院、Kinderheim、养老院旁边，跨年那两天也不能放。
 
-  Köln 今年范围变大了。12-31 晚上 6 点到 01-01 早上 5 点，Kölner Dom 周边任何烟花都不能带，仙女棒也不行。Hohenzollernbrücke、Deutzer Brücke、Severinsbrücke，还有 Rheingarten、Kennedyufer、Bahnhofsvorplatz 和部分 Altstadt，F2 不能带也不能放。莱茵河左岸 Ringe 以内，这两天全天不能放只响的 Böller。
+  Köln 今年范围大了。31 号晚上 6 点到 1 号早上 5 点，Kölner Dom 周边啥烟花都不能带，仙女棒也不行。Hohenzollernbrücke、Deutzer Brücke、Severinsbrücke，还有 Rheingarten、Kennedyufer、Bahnhofsvorplatz 和部分 Altstadt，F2 不能带也不能放。莱茵河左岸 Ringe 以内，这两天全天不能放只响的 Böller。
 
-  Düsseldorf 是 12-31 晚上 8 点到 01-01 早上 6 点，Altstadt 里 F2 不能带不能放，仙女棒可以。
+  Düsseldorf 是 31 号晚上 8 点到 1 号早上 6 点，Altstadt 里 F2 不能带不能放，仙女棒可以。
 
-  Berlin、München、Hamburg、Frankfurt 往年市中心也都有禁放区，今年的范围看 Stadt 或 Polizei 发的 Allgemeinverfügung。违规最高能罚 5 万欧。
+  Berlin、München、Hamburg、Frankfurt 往年也有禁放区，今年的范围还没在官方页面看到，出门前查一下 Allgemeinverfügung。违规最高能罚 5 万欧。
 
-  8 个你猜对了几个？有疑问评论区 @点点
+  有疑问评论区 @点点
 tags: [德国跨年, Silvester, 德国烟花, 科隆, 杜塞尔多夫, 德国带娃, 德国生活, 德国妈妈, 德国爸爸]
 cards:
   - tone: paper
     picture: jz4f-1.png
-    title: 这 8 种情况能放烟花吗
+    title: 跨年这些地方不能放烟花
   - tone: paper
     picture: jz4f-2.png
-    title: 全德国都一样 1–4
+    title: 全德国：日子和年龄
   - tone: paper
     picture: jz4f-3.png
-    title: Köln 5–7
+    title: Köln 今年范围大了
   - tone: paper
     picture: jz4f-4.png
-    title: Düsseldorf 8
+    title: Düsseldorf Altstadt 里不能放
   - tone: paper
     picture: jz4f-5.png
-    title: 别的城市看官方公告
+    title: 别的城市出门前查一下

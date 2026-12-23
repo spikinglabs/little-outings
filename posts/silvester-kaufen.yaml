@@ -16,34 +16,35 @@
 # History (find a post by its code: grep -l "code: YH7B" posts/):
 # - 2026-12-23 L asked for posts on New Year fireworks: where to buy, where to fire, where to watch, rules; "要注意准确性".
 #   Complements SV9F (safety). Each of the 3 new posts has its own shape: here a sale-day calendar + package anatomy.
+# - 2026-12-23 L: "不要搞成这种很奇怪的 ai 语气". Hook titles, quiz and question cards dropped; titles, cards and caption rewritten as plain statements in a parent voice.
 code: YH7B
-label: 烟花哪天能买 · F1 和 F2
-title: 德国烟花一年只有这3天能买
+label: 烟花 12-29 开卖 · F1 和 F2
+title: 今年烟花12-29开卖，买前看这几样
 until: 2027-01-01
 caption: |
-  跨年烟花在德国可不是想啥时候买就能买的。
+  今年烟花 12-29 开卖，周二到周四，一共三天。
 
-  火箭、组合、鞭炮这类，包装上写着 F2，一年只有 12-29 到 12-31 这 3 天能在店里买，今年正好是周二到周四。放也只能在 12-31 和 01-01 两天。仙女棒、摔炮、桌面烟花这些是 F1，全年都能买，12 岁以上就行。
+  火箭、组合、鞭炮这些，包装上写着 F2，只在这三天卖，也只能在店里买。能放的是 31 号和 1 号。仙女棒、摔炮、桌面烟花是 F1，一年到头都能买，12 岁以上就行。
 
-  买的时候翻过来看一眼：CE 标志，加一串像 0589 – F2 – 1234 的编号，还有德语说明书。F2 上写的年龄得是 18 岁，有的国家 16 岁就能买，写着 16 岁的在德国不能卖。不满 18 岁的，F2 连保管都不行。
+  买的时候翻过来看一眼。要有 CE 标志和一串编号，比如 0589 – F2 – 1234，0589 是 BAM 测的。还要有德语说明。F2 上写的年龄得是 18 岁，写 16 岁的在德国不能卖。不满 18 岁的，F2 连保管都不行。
 
-  去邻国顺手带的也要小心。BAM 的建议是在德国放的就在德国买。没有 CE 的属于违禁烟花，拿着或者放都算犯罪 (Straftat)，最高能判 3 年。
+  在国外顺手买的，BAM 建议别这么干，在德国放的就在德国买。没有 CE 的算违禁烟花，拿着或者放都是 Straftat，最高能判 3 年。
 
-  你家今年买不买？评论区聊聊～
+  你们家今年买吗？
 tags: [德国跨年, Silvester, 德国烟花, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
 cards:
   - tone: paper
     picture: yh7b-1.png
-    title: 烟花一年只有这 3 天能买
+    title: 今年烟花 12-29 开卖
   - tone: paper
     picture: yh7b-2.png
-    title: 先分清是哪一类
+    title: 仙女棒全年能买，火箭不行
   - tone: paper
     picture: yh7b-3.png
-    title: 合规的包装长这样
+    title: 买的时候看看包装
   - tone: paper
     picture: yh7b-4.png
-    title: 国外带回来的要小心
+    title: 没有 CE 的别带回来
   - tone: paper
     picture: yh7b-5.png
-    title: 12-29 周二开卖
+    title: 今年的几个日子
