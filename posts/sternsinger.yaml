@@ -1,0 +1,74 @@
+# A Rednote (小红书) festival explainer + discussion: the Sternsinger (around 6 Jan), children dressed as the Three
+# Kings who go door to door, bless the house with a chalk line on the door and collect for children in need.
+# Festival explainers do well (St. Martin, NK6D). Ends on a public question (never about anyone's kids).
+# Sources (read 2026-12-23):
+# - sternsinger.de/sternsingen/faq/: "Rund um den 6. Januar ziehen in ganz Deutschland Kinder und Jugendliche ... von
+#   Tür zu Tür, segnen Häuser und Wohnungen und sammeln Spenden für Kinder in der ganzen Welt"; usually organised by
+#   the Catholic parishes; between 27 Dec and the third Friday in January; all children "unabhängig von Religion und
+#   Herkunft" are welcome; some parishes visit every household, others only those who signed up; "20 * C + M + B + 27";
+#   C, M, B first the initials of Caspar, Melchior, Balthasar, today read as "Christus Mansionem Benedicat".
+# - sternsinger.de/nachrichten/sternsingen-ist-immaterielles-kulturerbe/: in Germany's national list of intangible
+#   cultural heritage since 4 Dec 2015 (not claimed as UNESCO's international list).
+# - gesetze-bayern.de BayFTG Art. 1: "Heilige Drei Könige (Epiphanias)" is a holiday in all of Bavaria. Other states
+#   not confirmed, so the post names Bavaria only as an example.
+# History (find a post by its code: grep -l "code: SX6K" posts/):
+# - 2026-12-23 weekly topic post (Kunla AL-8): spoken voice, one ～ at most, no off-platform hints, @点点 for questions.
+#   Only one post again: L has not looked at CK8W, WZ4N, WG3S yet.
+code: SX6K
+label: 星星歌手来敲门 · 一起聊聊
+title: 1月有娃扮成三王来敲门？
+until: 2027-01-15
+caption: |
+  1 月初在德国，可能会有一群穿长袍、戴王冠的小朋友来敲门，前面的还举着一颗星星。别慌，这是 Sternsinger，星星歌手。
+
+  他们扮成东方三王，挨家挨户唱首歌，祝福这户人家，再为世界各地需要帮助的孩子募捐。一般是天主教堂区组织的，时间大概在 12-27 到 1 月第三个周五之间。
+
+  走之前，他们会在门框上用粉笔写一串字，比如 20*C+M+B+27。C、M、B 最早是三王的名字首字母，现在一般理解成拉丁文「基督保佑这个家」，前后两段数字就是年份。
+
+  有的堂区每家都去，有的只去提前报名的人家。不管什么宗教、从哪来的孩子都可以参加。2015 年起，这个习俗进了德国的非物质文化遗产名录。
+
+  巴伐利亚 1 月 6 日三王节还是公休日。
+
+  有疑问评论区 @点点。
+
+  你家门上写过这串粉笔字吗？星星歌手来过你家吗？评论区聊聊～
+tags: [Sternsinger, 三王节, 德国习俗, 德国节日, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: gold
+    tag: 1 月初 · 德国习俗
+    title: "有娃扮成三王\n来敲门？\n别慌"
+    big: true
+    lines:
+      - 这是 Sternsinger，星星歌手。
+    foot: 德国带娃 · 新年
+  - tone: paper
+    tag: Sternsinger
+    title: 他们来干嘛？
+    lines:
+      - 扮成东方三王，挨家挨户唱首歌。
+      - 祝福这户人家。
+      - 为世界各地需要帮助的孩子募捐。
+    note: 一般是天主教堂区组织，大概 12-27 到 1 月第三个周五。
+  - tone: sky
+    tag: 门上的粉笔字
+    title: 20*C+M+B+27
+    lines:
+      - C、M、B 最早是三王名字的首字母。
+      - 现在一般理解成「基督保佑这个家」。
+      - 前后两段数字就是年份。
+  - tone: green
+    tag: 还有几点
+    title: 谁都能参加
+    lines:
+      - 有的堂区每家都去，有的只去报了名的。
+      - 不管什么宗教、从哪来的孩子都能参加。
+      - 2015 年进了德国非物质文化遗产名录。
+  - tone: ink
+    title: 星星歌手来过你家吗？
+    lines:
+      - 门上写过这串字吗？评论区聊聊。
+    rows:
+      - { when: "A", name: 来过，门上有字 }
+      - { when: "B", name: 来过，没写字 }
+      - { when: "C", name: 还没见过 }
+      - { when: "D", name: 第一次听说 }
