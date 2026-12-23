@@ -14,61 +14,29 @@
 # History (find a post by its code: grep -l "code: SX6K" posts/):
 # - 2026-12-23 weekly topic post (Kunla AL-8): spoken voice, one ～ at most, no off-platform hints, @点点 for questions.
 #   Only one post again: L has not looked at CK8W, WZ4N, WG3S yet.
+# - 2026-12-23 redrawn as ready-made chalkboard cards (L 12-18: own structure and look per post; L 12-23: no odd AI
+#   tone): cover is a plain statement, the chalk line taken apart, a step sequence, a date strip; no vote card.
+#   Generator: project files rednote-sets/SX6K/cards-src/.
 code: SX6K
-label: 星星歌手来敲门 · 一起聊聊
-title: 1月有娃扮成三王来敲门？
+label: 星星歌手 · 门上的粉笔字
+title: 门上的粉笔字是星星歌手写的
 until: 2027-01-15
 caption: |
-  1 月初在德国，可能会有一群穿长袍、戴王冠的小朋友来敲门，前面的还举着一颗星星。别慌，这是 Sternsinger，星星歌手。
+  1 月初，德国不少人家的门框上会多一串粉笔字，比如 20*C+M+B+27。这是 Sternsinger，星星歌手留下的。
 
-  他们扮成东方三王，挨家挨户唱首歌，祝福这户人家，再为世界各地需要帮助的孩子募捐。一般是天主教堂区组织的，时间大概在 12-27 到 1 月第三个周五之间。
+  星星歌手是扮成东方三王的孩子，一般由天主教堂区组织，12-27 到 1 月第三个周五之间挨家挨户上门。唱首歌，祝福这户人家，再为世界各地需要帮助的孩子募捐，走之前在门上写下这串字。
 
-  走之前，他们会在门框上用粉笔写一串字，比如 20*C+M+B+27。C、M、B 最早是三王的名字首字母，现在一般理解成拉丁文「基督保佑这个家」，前后两段数字就是年份。
+  C、M、B 最早是三王名字的首字母，Caspar、Melchior、Balthasar。现在一般理解成拉丁文 Christus Mansionem Benedicat，意思是「基督保佑这个家」。前后的 20 和 27 合起来就是年份。
 
-  有的堂区每家都去，有的只去提前报名的人家。不管什么宗教、从哪来的孩子都可以参加。2015 年起，这个习俗进了德国的非物质文化遗产名录。
-
-  巴伐利亚 1 月 6 日三王节还是公休日。
+  有的堂区每家都去，有的只去提前报名的人家。孩子不管什么宗教、从哪里来都可以参加。2015 年起，这个习俗列入了德国的非物质文化遗产名录。巴伐利亚 1 月 6 日三王节是公休日。
 
   有疑问评论区 @点点。
 
-  你家门上写过这串粉笔字吗？星星歌手来过你家吗？评论区聊聊～
+  你家门上写过这串字吗？评论区聊聊～
 tags: [Sternsinger, 三王节, 德国习俗, 德国节日, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
 cards:
-  - tone: gold
-    tag: 1 月初 · 德国习俗
-    title: "有娃扮成三王\n来敲门？\n别慌"
-    big: true
-    lines:
-      - 这是 Sternsinger，星星歌手。
-    foot: 德国带娃 · 新年
-  - tone: paper
-    tag: Sternsinger
-    title: 他们来干嘛？
-    lines:
-      - 扮成东方三王，挨家挨户唱首歌。
-      - 祝福这户人家。
-      - 为世界各地需要帮助的孩子募捐。
-    note: 一般是天主教堂区组织，大概 12-27 到 1 月第三个周五。
-  - tone: sky
-    tag: 门上的粉笔字
-    title: 20*C+M+B+27
-    lines:
-      - C、M、B 最早是三王名字的首字母。
-      - 现在一般理解成「基督保佑这个家」。
-      - 前后两段数字就是年份。
-  - tone: green
-    tag: 还有几点
-    title: 谁都能参加
-    lines:
-      - 有的堂区每家都去，有的只去报了名的。
-      - 不管什么宗教、从哪来的孩子都能参加。
-      - 2015 年进了德国非物质文化遗产名录。
-  - tone: ink
-    title: 星星歌手来过你家吗？
-    lines:
-      - 门上写过这串字吗？评论区聊聊。
-    rows:
-      - { when: "A", name: 来过，门上有字 }
-      - { when: "B", name: 来过，没写字 }
-      - { when: "C", name: 还没见过 }
-      - { when: "D", name: 第一次听说 }
+  - { tone: ink, picture: sx6k-1.png, title: 门上的粉笔字是星星歌手写的 }
+  - { tone: ink, picture: sx6k-2.png, title: 每一段是什么意思 }
+  - { tone: ink, picture: sx6k-3.png, title: 到门口会做什么 }
+  - { tone: ink, picture: sx6k-4.png, title: 大概什么时候来 }
+  - { tone: ink, picture: sx6k-5.png, title: 不分宗教和来历 }
