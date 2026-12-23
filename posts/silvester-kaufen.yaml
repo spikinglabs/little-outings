@@ -1,0 +1,49 @@
+# A Rednote (小红书) explainer: when and what fireworks families can buy in Germany for New Year's Eve 2026/27.
+# Sources (read 2026-12-23):
+# - 1. SprengV § 22 Abs. 1 (via lxgesetze.de/1-sprengv/22, gesetze-im-internet.de gave 503): Kategorie 2 "nur in der
+#   Zeit vom 29. bis 31. Dezember überlassen"; if one of these days is a Sunday, from 28 Dec. 2026: 29 Dec is a Tuesday,
+#   so 29–31 Dec (Tue–Thu).
+# - 1. SprengV § 23 Abs. 2 (quoted in city notices, e.g. nuernberg.de AV 2025): F2 may be fired by people 18+ on
+#   31 Dec and 1 Jan.
+# - Gewerbeaufsicht Niedersachsen, Merkblatt Verkauf F1/F2 zum Jahreswechsel 2025/2026 (Stand 24.10.2025): F1 all
+#   year, F2 only 29–31 Dec; F1 from 12, F2 from 18; under 18 may not keep or use F2; F2 only sold inside
+#   Verkaufsräume, F1 also outside; CE + "0589-F2-XXXX" (0589 = BAM, other four digits = other EU notified body);
+#   German instructions required; F2 labelled "16 Jahre" may not be sold in Germany.
+# - bam.de/aktuelles/silvester: imports allowed with CE + registration number, but BAM advises buying in Germany;
+#   possessing or firing banned fireworks without CE is a criminal offence (fine or up to 3 years).
+# Cards are ready-made pictures (posts/pictures/yh7b-*.png), drawn from HTML in a night-sky style
+# (generator in project files rednote-sets/silvester-2026/cards-src/). No brand names, no shop names.
+# History (find a post by its code: grep -l "code: YH7B" posts/):
+# - 2026-12-23 L asked for posts on New Year fireworks: where to buy, where to fire, where to watch, rules; "要注意准确性".
+#   Complements SV9F (safety). Each of the 3 new posts has its own shape: here a sale-day calendar + package anatomy.
+code: YH7B
+label: 烟花哪天能买 · F1 和 F2
+title: 德国烟花一年只有这3天能买
+until: 2027-01-01
+caption: |
+  跨年烟花在德国可不是想啥时候买就能买的。
+
+  火箭、组合、鞭炮这类，包装上写着 F2，一年只有 12-29 到 12-31 这 3 天能在店里买，今年正好是周二到周四。放也只能在 12-31 和 01-01 两天。仙女棒、摔炮、桌面烟花这些是 F1，全年都能买，12 岁以上就行。
+
+  买的时候翻过来看一眼：CE 标志，加一串像 0589 – F2 – 1234 的编号，还有德语说明书。F2 上写的年龄得是 18 岁，有的国家 16 岁就能买，写着 16 岁的在德国不能卖。不满 18 岁的，F2 连保管都不行。
+
+  去邻国顺手带的也要小心。BAM 的建议是在德国放的就在德国买。没有 CE 的属于违禁烟花，拿着或者放都算犯罪 (Straftat)，最高能判 3 年。
+
+  你家今年买不买？评论区聊聊～
+tags: [德国跨年, Silvester, 德国烟花, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - tone: paper
+    picture: yh7b-1.png
+    title: 烟花一年只有这 3 天能买
+  - tone: paper
+    picture: yh7b-2.png
+    title: 先分清是哪一类
+  - tone: paper
+    picture: yh7b-3.png
+    title: 合规的包装长这样
+  - tone: paper
+    picture: yh7b-4.png
+    title: 国外带回来的要小心
+  - tone: paper
+    picture: yh7b-5.png
+    title: 12-29 周二开卖

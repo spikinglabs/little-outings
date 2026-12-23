@@ -1,0 +1,45 @@
+# A Rednote (小红书) post: New Year's Eve with small children without staying up, a timeline of 31 Dec 2026.
+# Sources (read 2026-12-23):
+# - galli-frankfurt.de/events/kinder-silvester-party-10/: Do 31.12.2026, 12:00 (Einlass 11:30) and 15:00, ab 4 Jahren,
+#   Kinder in Begleitung Erwachsener, ca. 50 Min., Erwachsene 11 €, Kinder 8 €; page all in German.
+# - bonn.de Veranstaltungskalender (via Allo Outings, source "Veranstaltungen der Bundesstadt Bonn"; bonn.de gave 503 on
+#   re-read): "Kids Silvester" 31.12.2026 13:30 Brotfabrik Theater, Kreuzstraße 16 (german_needed de); "Silvester -
+#   kids edition feat. Pänz Dänz" 31.12.2026 14:00 Brotfabrik Bühne Bonn.
+# - visitberlin.de/en/event/new-years-eve-brandenburg-gate-2026: 31.12.2026 at Brandenburger Tor, free tickets via
+#   Kulturprojekte Berlin (kulturprojekte.berlin/yeah-27-tickets), fireworks after the countdown, broadcast live on
+#   Das Erste, programme until 1 am. Entry time not on official page, so left out.
+# Event lines show the organiser and "门票先搜主办方确认" (PR 188 rule).
+# History (find a post by its code: grep -l "code: KX8N" posts/):
+# - 2026-12-23 L asked for posts on New Year fireworks: where to buy, where to fire, where to watch, rules; "要注意准确性".
+#   Shape: a timeline of the day, ending with a question to parents.
+code: KX8N
+label: 带娃跨年不熬夜 · 时间表
+title: 带娃跨年，不一定要熬夜
+until: 2026-12-31
+caption: |
+  跨年不一定非得熬到 12 点。娃小的话，下午先过一次年也挺好。
+
+  31 号下午有几场给小朋友的：法兰克福 Galli Theater Frankfurt 的 Kinder-Silvester-Party，12:00 和 15:00 两场，4 岁以上，大概 50 分钟。波恩 Brotfabrik 13:30 有 Kids Silvester，14:00 还有一场 kids edition，带 Pänz Dänz。基本都是德语，门票先搜主办方确认。
+
+  在 Berlin 想去现场的，Brandenburger Tor 的 YEAH 27! 免费，但要提前拿票，票由 Kulturprojekte Berlin 发。人会非常多，带小娃和推车要想清楚。
+
+  不出门也行，Das Erste 会直播 Brandenburger Tor 的零点烟花。娃睡了，大人自己看。
+
+  你家娃今年能熬到 12 点吗？评论区聊聊～
+tags: [德国跨年, Silvester, 带娃过年, 法兰克福, 波恩, 柏林, 德国带娃, 德国妈妈, 德国爸爸]
+cards:
+  - tone: paper
+    picture: kx8n-1.png
+    title: 带娃跨年不一定要熬夜
+  - tone: paper
+    picture: kx8n-2.png
+    title: 白天先过一次年
+  - tone: paper
+    picture: kx8n-3.png
+    title: 想去现场看的话
+  - tone: paper
+    picture: kx8n-4.png
+    title: 零点的烟花电视上也有
+  - tone: paper
+    picture: kx8n-5.png
+    title: 你家娃能熬到 12 点吗

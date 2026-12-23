@@ -1,0 +1,52 @@
+# A Rednote (小红书) quiz: 8 situations, can you fire fireworks there? Germany-wide rules plus the officially published
+# 2026/27 zones in Köln and Düsseldorf (the follower top cities). Other cities only "check the Allgemeinverfügung",
+# because Berlin/München/Hamburg/Frankfurt had not published 2026/27 orders on official pages when this was written.
+# Sources (read 2026-12-23):
+# - 1. SprengV § 23 (via city notices, gesetze-im-internet.de gave 503): Abs. 1 no fireworks in unmittelbarer Nähe von
+#   Kirchen, Krankenhäusern, Kinder- und Altersheimen, besonders brandempfindlichen Gebäuden (also on 31.12./1.1.,
+#   nuernberg.de AV 2025); Abs. 2 F2 by people 18+ on 31 Dec and 1 Jan.
+# - bam.de/aktuelles/silvester: some towns allow only 18:00–6:00; fines up to 50,000 €.
+# - stadt-koeln.de/artikel/65003: 31.12.2026 18 Uhr – 1.1.2027 5 Uhr: Domumfeld no pyrotechnics may be carried; new
+#   F2 zone (carry + fire): parts of Altstadt, Bahnhofsvorplatz, Rheingarten/Konrad-Adenauer-Ufer to the Bastei,
+#   Kennedyufer, Hohenzollern-, Deutzer, Severinsbrücke. Böllerverbot (F2 with only bang effect) 0–24 Uhr both days
+#   (left bank inside the Ringe). F1 allowed outside the Dom zone.
+# - duesseldorf.de news 21.12.2026 "Feuerwerksverbot an Silvester und Neujahr 2026/27 in der Altstadt": 31.12. 20 Uhr
+#   – 1.1. 6 Uhr, carry + ignite F2 banned; area Ratinger Straße, Heinrich-Heine-Allee, Flinger Straße,
+#   Apolloplatz/Rheinkniebrücke, Rhein; Wunderkerzen etc. allowed.
+# Cards are ready-made pictures (posts/pictures/jz4f-*.png), night-sky style; the Düsseldorf map is a sketch.
+# History (find a post by its code: grep -l "code: JZ4F" posts/):
+# - 2026-12-23 L asked for posts on New Year fireworks: where to buy, where to fire, where to watch, rules; "要注意准确性".
+#   Shape: a guess-first quiz with stamped answers.
+code: JZ4F
+label: 这 8 种情况能放烟花吗
+title: 这8种情况，能放烟花吗？
+until: 2027-01-01
+caption: |
+  跨年夜哪儿能放烟花，规矩比想的多。挑了 8 种常见情况，先自己猜，答案在后面。
+
+  全德国都一样的：火箭这类 F2 只有 12-31 和 01-01 能放，满 18 岁才行。教堂、医院、Kinderheim、养老院旁边，跨年那两天也不能放。
+
+  Köln 今年范围变大了。12-31 晚上 6 点到 01-01 早上 5 点，Kölner Dom 周边任何烟花都不能带，仙女棒也不行。Hohenzollernbrücke、Deutzer Brücke、Severinsbrücke，还有 Rheingarten、Kennedyufer、Bahnhofsvorplatz 和部分 Altstadt，F2 不能带也不能放。莱茵河左岸 Ringe 以内，这两天全天不能放只响的 Böller。
+
+  Düsseldorf 是 12-31 晚上 8 点到 01-01 早上 6 点，Altstadt 里 F2 不能带不能放，仙女棒可以。
+
+  Berlin、München、Hamburg、Frankfurt 往年市中心也都有禁放区，今年的范围看 Stadt 或 Polizei 发的 Allgemeinverfügung。违规最高能罚 5 万欧。
+
+  8 个你猜对了几个？有疑问评论区 @点点
+tags: [德国跨年, Silvester, 德国烟花, 科隆, 杜塞尔多夫, 德国带娃, 德国生活, 德国妈妈, 德国爸爸]
+cards:
+  - tone: paper
+    picture: jz4f-1.png
+    title: 这 8 种情况能放烟花吗
+  - tone: paper
+    picture: jz4f-2.png
+    title: 全德国都一样 1–4
+  - tone: paper
+    picture: jz4f-3.png
+    title: Köln 5–7
+  - tone: paper
+    picture: jz4f-4.png
+    title: Düsseldorf 8
+  - tone: paper
+    picture: jz4f-5.png
+    title: 别的城市看官方公告
