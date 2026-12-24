@@ -450,10 +450,6 @@
   "venue": "Stadtmuseum",
   "street": "Arnoldsweilerstraße 38"
  },
- "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/duerener-weihnachtsmarkt": {
-  "venue": "Marktplatz",
-  "street": "Markt"
- },
  "https://www.dueren.de/kultur-tourismus/veranstaltungen/veranstaltungskalender/veranstaltung/duerens-geschichte-in-30-minuten-02-05-2027": {
   "venue": "Stadtmuseum Düren, Veranstaltungsraum EG",
   "street": "Arnoldsweilerstraße 38"
@@ -734,14 +730,6 @@
  "https://www.koeln.de/event/silvester-kinder-disco/": {
   "venue": "SPRUNG.RAUM",
   "street": "Junkersring 28"
- },
- "https://www.mfk-frankfurt.de/mc-events/offene-kinderwerkstatt-15/?mc_id=4155": {
-  "venue": null,
-  "guess": {
-   "venue": "Museum für Kommunikation Frankfurt am Main Schaumainkai 53 Frankfurt am Main 60596",
-   "why": "The organiser is the Museum für Kommunikation Frankfurt, and the list includes its Schaumainkai 53 address, so the workshop is likely held there."
-  },
-  "read": 3
  },
  "https://www.mfk-frankfurt.de/mc-events/vorfuehrung-der-historischen-briefsortieranlage/?mc_id=4328": {
   "venue": "Museum für Kommunikation Frankfurt"
