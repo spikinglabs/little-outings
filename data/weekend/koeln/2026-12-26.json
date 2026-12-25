@@ -5,24 +5,6 @@
   "week": 52,
   "published_at": "2026-12-21T08:01:56.727Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-26",
-      "code": 51,
-      "max": 11.7,
-      "rain": 56
-    },
-    {
-      "day": "2026-12-27",
-      "code": 3,
-      "max": 9.1,
-      "rain": 67
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-f2534d858d4f31b26b2c",
@@ -152,5 +134,24 @@
         "zh": "在室内欣赏东亚艺术中的马，无需德语，周日前往合适。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2026-12-25T08:10:14.800Z",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 3,
+      "max": 13.7,
+      "rain": 37
+    },
+    {
+      "day": "2026-12-27",
+      "code": 51,
+      "max": 10.6,
+      "rain": 60
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

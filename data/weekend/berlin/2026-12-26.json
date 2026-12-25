@@ -5,24 +5,6 @@
   "week": 52,
   "published_at": "2026-12-21T08:01:56.790Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-26",
-      "code": 3,
-      "max": 7,
-      "rain": 22
-    },
-    {
-      "day": "2026-12-27",
-      "code": 61,
-      "max": 8.9,
-      "rain": 30
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-ce262d3019534976d241",
@@ -175,5 +157,24 @@
         "zh": "免费参观Rosenthal的Heilkräuterweg，沿草药小径散步，认识各种草药。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2026-12-25T08:10:14.977Z",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 80,
+      "max": 11.1,
+      "rain": 15
+    },
+    {
+      "day": "2026-12-27",
+      "code": 3,
+      "max": 9.5,
+      "rain": 23
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

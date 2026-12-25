@@ -5,24 +5,6 @@
   "week": 52,
   "published_at": "2026-12-21T08:01:56.871Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-26",
-      "code": 53,
-      "max": 11,
-      "rain": 59
-    },
-    {
-      "day": "2026-12-27",
-      "code": 3,
-      "max": 8.3,
-      "rain": 73
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-160376e6d6be65b0186b",
@@ -136,5 +118,24 @@
         "zh": "免费的游乐场，位于 Steele 区 Krahwinkelstraße，孩子们可以尽情玩耍。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2026-12-25T08:10:15.194Z",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 51,
+      "max": 12.5,
+      "rain": 18
+    },
+    {
+      "day": "2026-12-27",
+      "code": 53,
+      "max": 9.7,
+      "rain": 73
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

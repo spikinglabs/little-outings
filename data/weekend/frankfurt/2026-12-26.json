@@ -5,24 +5,6 @@
   "week": 52,
   "published_at": "2026-12-21T08:01:56.831Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-26",
-      "code": 3,
-      "max": 8,
-      "rain": 31
-    },
-    {
-      "day": "2026-12-27",
-      "code": 45,
-      "max": 9,
-      "rain": 34
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-b58ea75c998bdc862ad4",
@@ -170,5 +152,24 @@
         "zh": "Westend Süd的一座绿地公园，适合周末全家轻松散步游玩。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2026-12-25T08:10:15.089Z",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 51,
+      "max": 11.3,
+      "rain": 0
+    },
+    {
+      "day": "2026-12-27",
+      "code": 61,
+      "max": 10,
+      "rain": 70
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

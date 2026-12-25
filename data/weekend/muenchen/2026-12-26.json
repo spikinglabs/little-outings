@@ -5,24 +5,6 @@
   "week": 52,
   "published_at": "2026-12-21T08:01:56.811Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2026-12-26",
-      "code": 45,
-      "max": 6.2,
-      "rain": 28
-    },
-    {
-      "day": "2026-12-27",
-      "code": 61,
-      "max": 4.3,
-      "rain": 43
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-43ea73f7da442c6e9195",
@@ -178,5 +160,24 @@
         "zh": "周六、周日10–19点，位于Ria-Burkei-Straße的Freiham；周一闭馆。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2026-12-25T08:10:15.033Z",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 80,
+      "max": 10.2,
+      "rain": 50
+    },
+    {
+      "day": "2026-12-27",
+      "code": 61,
+      "max": 6.2,
+      "rain": 55
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

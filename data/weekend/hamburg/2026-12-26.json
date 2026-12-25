@@ -5,24 +5,6 @@
   "week": 52,
   "published_at": "2026-12-21T08:01:56.851Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2026-12-26",
-      "code": 61,
-      "max": 11.1,
-      "rain": 44
-    },
-    {
-      "day": "2026-12-27",
-      "code": 61,
-      "max": 9.9,
-      "rain": 49
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-1a90b0d83e81b7ba613e",
@@ -163,5 +145,24 @@
         "zh": "位于 HafenCity 区的室内场所，10:00至19:00开放，周末带孩子去正合适。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2026-12-25T08:10:15.141Z",
+  "weather": [
+    {
+      "day": "2026-12-26",
+      "code": 61,
+      "max": 11.9,
+      "rain": 3
+    },
+    {
+      "day": "2026-12-27",
+      "code": 80,
+      "max": 10.8,
+      "rain": 71
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }
