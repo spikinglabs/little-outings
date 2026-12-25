@@ -18,6 +18,7 @@
 #   Complements SV9F (safety). Each of the 3 new posts has its own shape: here a sale-day calendar + package anatomy.
 # - 2026-12-23 L: "不要搞成这种很奇怪的 ai 语气". Hook titles, quiz and question cards dropped; titles, cards and caption rewritten as plain statements in a parent voice.
 # - 2026-12-23: "编号" changed to "数字/检测号" in caption and cards (posts check: Rednote throttles code hints).
+# - 2026-12-25 L (after a comment "不会德语就别硬翻译了"): "有些专有名词不用翻译". Proper nouns stay German, unexplained; dropped the made-up German card labels (SILVESTER · WO?, KAUFEN, MIT KIDS, Quelle, Verkauf …) for Chinese, town names in Chinese (科隆, 杜塞尔多夫, 柏林 …), no web domains on cards, ordinary words like Straftat/Verkaufsräume in Chinese, German words set in the body font instead of mono.
 code: YH7B
 label: 烟花 12-29 开卖 · F1 和 F2
 title: 今年烟花12-29开卖
@@ -29,7 +30,7 @@ caption: |
 
   买的时候翻过来看一眼。要有 CE 标志和一串数字，比如 0589 – F2 – 1234，0589 是 BAM 测的。还要有德语说明。F2 上写的年龄得是 18 岁，写 16 岁的在德国不能卖。不满 18 岁的，F2 连保管都不行。
 
-  在国外顺手买的，BAM 建议别这么干，在德国放的就在德国买。没有 CE 的算违禁烟花，拿着或者放都是 Straftat，最高能判 3 年。
+  在国外顺手买的，BAM 建议别这么干，在德国放的就在德国买。没有 CE 的算违禁烟花，拿着或者放都算刑事犯罪，最高能判 3 年。
 
   你们家今年买吗？
 tags: [德国跨年, Silvester, 德国烟花, 德国带娃, 德国生活, 德国妈妈, 德国爸爸, 留德]
