@@ -1,0 +1,150 @@
+{
+  "town": "Köln",
+  "slug": "koeln",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.322Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 85,
+      "max": 4,
+      "rain": 53
+    },
+    {
+      "day": "2027-01-03",
+      "code": 51,
+      "max": 4.3,
+      "rain": 37
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-b088fe658fdb3b1de959",
+      "type": "event",
+      "title": "Cologne's Historic City Hall: On the Trail of Power, History and Architecture",
+      "venue": "Historisches Rathaus Köln",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "10:30",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Rundgang im Historischen Rathaus",
+        "en": "Walk through the Historic City Hall",
+        "zh": "Historisches Rathaus Köln 市政厅导览"
+      },
+      "why": {
+        "de": "Samstagvormittag drinnen: Geschichte zum Anschauen, auch für neugierige größere Kinder.",
+        "en": "Saturday morning indoors: history to see, also good for curious older kids.",
+        "zh": "周六上午在室内参观历史建筑，年纪稍大的孩子也会感兴趣。"
+      }
+    },
+    {
+      "id": "ck-evt-182bd987ccf4d0da52a3",
+      "type": "event",
+      "title": "Vorlesezeit",
+      "venue": "Stadtteilbibliothek Chorweiler, Pariser Platz 1",
+      "district": "Chorweiler",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "11 bis 11:30 Uhr",
+      "free": true,
+      "price": "Die Teilnahme ist kostenlos.",
+      "indoor": true,
+      "tags": [
+        "reading"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Vorlesezeit in Chorweiler",
+        "en": "Story time in Chorweiler",
+        "zh": "Chorweiler 图书馆故事时间"
+      },
+      "why": {
+        "de": "Kostenlos und drinnen, ein kleiner Start für die Jüngsten an einem regnerischen Samstag.",
+        "en": "Free and indoors, a gentle start for little ones on a rainy Saturday.",
+        "zh": "免费且在室内，适合小朋友，雨天的周六也很合适。"
+      }
+    },
+    {
+      "id": "ck-evt-d48bc8a4c57b2e13da76",
+      "type": "event",
+      "title": "Geschnitzte Glanzstücke: Lackkunst aus China",
+      "venue": "Museum für Ostasiatische Kunst",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "12:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Lackkunst aus China im Museum",
+        "en": "Chinese lacquer art at the museum",
+        "zh": "Museum für Ostasiatische Kunst：中国漆艺"
+      },
+      "why": {
+        "de": "Sonntagmittag drinnen: geschnitzte Lackarbeiten aus China, ein schöner Bezug für Familien.",
+        "en": "Sunday noon indoors: carved lacquer from China, a nice link for Chinese-speaking families.",
+        "zh": "周日中午在室内欣赏中国雕漆作品，适合中文家庭。"
+      }
+    },
+    {
+      "id": "ck-evt-d4e4611ea69bbdc824a7",
+      "type": "event",
+      "title": "Wege durch die Sammlung: Jahresausklang: Das Christkind",
+      "venue": "Museum Schnütgen",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "14:30",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Das Christkind im Museum Schnütgen",
+        "en": "Christ Child at Museum Schnütgen",
+        "zh": "Museum Schnütgen 博物馆：Das Christkind"
+      },
+      "why": {
+        "de": "Weihnachtlicher Rundgang durch die Sammlung, passend zu den Ferien und drinnen.",
+        "en": "A festive walk through the collection, fitting the holidays and indoors.",
+        "zh": "在馆内参观展品，主题应景，适合寒假期间。"
+      }
+    },
+    {
+      "id": "ck-evt-aebfc2d0268218a19b9e",
+      "type": "event",
+      "title": "Ben und die Energie",
+      "venue": "Interim Zentralbibliothek, Hohe Straße 68-82",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "15 bis 16 Uhr",
+      "free": true,
+      "price": "Die Veranstaltung ist kostenlos.",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Ben und die Energie",
+        "en": "Ben and the Energy",
+        "zh": "Zentralbibliothek 图书馆：Ben und die Energie"
+      },
+      "why": {
+        "de": "Kostenlos, drinnen und eine Stunde lang: ein gemütlicher Sonntagnachmittag.",
+        "en": "Free, indoors and one hour long: a cosy Sunday afternoon.",
+        "zh": "免费、在室内、时长一小时，适合舒适的周日下午。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "town": "München",
+  "slug": "muenchen",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.449Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 80,
+      "max": 4.2,
+      "rain": 64
+    },
+    {
+      "day": "2027-01-03",
+      "code": 80,
+      "max": 6.4,
+      "rain": 65
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-24d3053cf337a029d657",
+      "type": "event",
+      "title": "Weihnachtsrallye im Museum",
+      "venue": "Deutsches Museum, Museumsinsel 1",
+      "district": "Ludwigsvorstadt-Isarvorstadt",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "09:00–17:00",
+      "indoor": true,
+      "tags": [
+        "tour",
+        "season"
+      ],
+      "label": {
+        "de": "Weihnachtsrallye im Deutschen Museum",
+        "en": "Christmas museum treasure hunt",
+        "zh": "Deutsches Museum 圣诞寻宝赛"
+      },
+      "why": {
+        "de": "Rallye durch das Museum mit Aufgaben, passend zu den Weihnachtsferien.",
+        "en": "A rally through the museum with tasks, fitting for the Christmas holidays.",
+        "zh": "在博物馆里完成任务的寻宝游戏，很适合圣诞假期。"
+      }
+    },
+    {
+      "id": "ck-evt-eac586e92f0f47cacb52",
+      "type": "event",
+      "title": "Modellbahnanlage Spur 1",
+      "venue": "Deutsches Museum Verkehrszentrum, Am Bavariapark 5",
+      "district": "Schwanthalerhöhe",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "09:30–16:30",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Modellbahnanlage Spur 1",
+        "en": "Spur 1 model railway",
+        "zh": "Spur 1 模型火车展"
+      },
+      "why": {
+        "de": "Große Modelleisenbahn zum Staunen, drinnen und bei jedem Wetter geeignet.",
+        "en": "Big model trains to watch indoors, a good choice whatever the weather.",
+        "zh": "大型模型火车可以慢慢观看，在室内进行，不受天气影响。"
+      }
+    },
+    {
+      "id": "ck-evt-e3808a7a886340a73ec5",
+      "type": "event",
+      "title": "Hochstapeln - Baut Euer eigenes Stonehenge!",
+      "venue": "Archäologische Staatssammlung, Lerchenfeldstraße 2",
+      "district": "Altstadt-Lehel",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "10:00",
+      "tags": [],
+      "label": {
+        "de": "Eigenes Stonehenge bauen",
+        "en": "Build your own Stonehenge",
+        "zh": "搭建自己的 Stonehenge 巨石阵"
+      },
+      "why": {
+        "de": "Samstagvormittag zum Selberbauen, mit wenig Worten und viel Handarbeit.",
+        "en": "A hands-on building session on Saturday morning with few words needed.",
+        "zh": "周六上午动手搭建，几乎不需要德语，孩子可以亲手完成。"
+      }
+    },
+    {
+      "id": "ck-evt-9e533ff4e0b4847efe68",
+      "type": "event",
+      "title": "Frau Holle",
+      "venue": "Münchner Theater für Kinder",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "10:00–12:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Frau Holle im Kindertheater",
+        "en": "Mother Holle at children's theatre",
+        "zh": "Münchner Theater für Kinder 的《Frau Holle》"
+      },
+      "why": {
+        "de": "Winterliches Märchen am Sonntagvormittag im Kindertheater, passend zur Jahreszeit.",
+        "en": "A wintry fairy tale on Sunday morning at the children's theatre; mostly German.",
+        "zh": "周日上午的冬季童话剧场，主题应景；以德语为主。"
+      }
+    },
+    {
+      "id": "ck-evt-f3704aa2fc13cce2376c",
+      "type": "event",
+      "title": "Frau Holle *Mitspieltheater",
+      "venue": "Galli Theater München, Türkenstraße 86",
+      "district": "Maxvorstadt",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Frau Holle zum Mitspielen",
+        "en": "Frau Holle to join in",
+        "zh": "Galli Theater 剧院的互动版《Frau Holle》"
+      },
+      "why": {
+        "de": "Mitmachtheater am Sonntagnachmittag, bei dem Kinder selbst mitspielen dürfen.",
+        "en": "Interactive theatre on Sunday afternoon where kids can join in; mostly German.",
+        "zh": "周日下午的互动剧场，孩子可以亲自参与表演；以德语为主。"
+      }
+    },
+    {
+      "id": "osm-node-10315621109",
+      "type": "place",
+      "title": "Laimer Anger",
+      "kind": "park",
+      "district": "Laim",
+      "venue": "Agnes-Bernauer-Straße",
+      "days": [],
+      "label": {
+        "de": "Laimer Anger (Park)",
+        "en": "Laimer Anger (park)",
+        "zh": "Laimer Anger 公园"
+      },
+      "why": {
+        "de": "Ein Park in Laim, Agnes-Bernauer-Straße: perfekt für einen entspannten Familienausflug.",
+        "en": "A park in Laim on Agnes-Bernauer-Straße, a relaxed pick for a family outing this weekend.",
+        "zh": "Laim 区的公园，位于 Agnes-Bernauer-Straße，适合全家周末轻松出游。"
+      }
+    }
+  ]
+}

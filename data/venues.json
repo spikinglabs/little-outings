@@ -2,9 +2,6 @@
  "https://aachenerkinder.de/veranstaltung/omas-vorratsschrank-kueche-und-haushalt-im-18-und-19-jahrhundert/": {
   "venue": "Couven Museum"
  },
- "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2026-12-27/": {
-  "venue": "Centre Charlemagne"
- },
  "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-01-03/": {
   "venue": "Neues Stadtmuseum Aachen"
  },
@@ -27,9 +24,6 @@
   "venue": "Centre Charlemagne"
  },
  "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-4/": {
-  "venue": "Centre Charlemagne"
- },
- "https://centre-charlemagne.eu/termin/aachens-vergangenheit-gegenwart-zukunft-3/": {
   "venue": "Centre Charlemagne"
  },
  "https://centre-charlemagne.eu/termin/familienangebot-mit-baby-ins-museum-8/": {
@@ -335,6 +329,10 @@
   "venue": "Ludwig Forum Aachen",
   "street": "Jülicher Straße 97–109"
  },
+ "https://museen-tempelhof-schoeneberg.de/events/finissage-die-kette-schoeneberger-gesichter-und-geschichten/": {
+  "venue": "Schöneberg Museum",
+  "street": "Hauptstraße 40/42"
+ },
  "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst/2027-01-14/": {
   "venue": "SLM"
  },
@@ -376,6 +374,14 @@
   "street": "Albertus-Magnus-Platz"
  },
  "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-echoes-of-nature": {
+  "venue": "Aula, Hauptgebäude",
+  "street": "Albertus-Magnus-Platz"
+ },
+ "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-ins-weite-sinfoniekonzert": {
+  "venue": "Aula, Hauptgebäude",
+  "street": "Albertus-Magnus-Platz"
+ },
+ "https://uni-koeln.de/universitaet/aktuell/veranstaltungen/detail/universitaetskonzerte-love-is-in-the-picture": {
   "venue": "Aula, Hauptgebäude",
   "street": "Albertus-Magnus-Platz"
  },

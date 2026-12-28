@@ -1,0 +1,171 @@
+{
+  "town": "Essen",
+  "slug": "essen",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.543Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 85,
+      "max": 3.8,
+      "rain": 53
+    },
+    {
+      "day": "2027-01-03",
+      "code": 85,
+      "max": 4.2,
+      "rain": 39
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-d91a9645ebdbf6cc0c3f",
+      "type": "event",
+      "title": "Rätsel-Reise Ruhr Museum",
+      "venue": "Ruhr Museum, Gelsenkirchener Straße 181",
+      "district": "Stoppenberg",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Rätsel-Reise im Ruhr Museum",
+        "en": "Puzzle trip at the Ruhr Museum",
+        "zh": "Ruhr Museum 寻宝解谜之旅"
+      },
+      "why": {
+        "de": "Spannender Rätsel-Rundgang durch das Museum, Samstag und Sonntag, drinnen.",
+        "en": "An exciting puzzle tour through the museum on both days, indoors.",
+        "zh": "室内解谜探索，周六周日都有，边走边玩很有趣。"
+      }
+    },
+    {
+      "id": "ck-evt-5254ae24056ea53b4a72",
+      "type": "event",
+      "title": "50. Steeler Weihnachtsmarkt",
+      "venue": "Kaiser-Otto-Platz & Grendplatz in Essen-Steele, Kaiser-Otto-Platz",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "11:00–21:00",
+      "indoor": false,
+      "tags": [
+        "market",
+        "season"
+      ],
+      "language": "none",
+      "label": {
+        "de": "50. Steeler Weihnachtsmarkt",
+        "en": "50th Steele Christmas market",
+        "zh": "第50届 Steeler 圣诞市场"
+      },
+      "why": {
+        "de": "Weihnachtsmarkt im Freien mit Lichtern und Buden, am Sonntag mit geringerer Regenchance.",
+        "en": "Outdoor Christmas market with lights and stalls. Sunday has the lower rain chance.",
+        "zh": "户外圣诞市集，灯光和摊位热闹，周日降雨概率较低。"
+      }
+    },
+    {
+      "id": "ck-evt-0d081d54f051c1fb45ca",
+      "type": "event",
+      "title": "Coal and Miners",
+      "venue": "Welterbe Forum, UNESCO-Welterbe Zollverein",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "12:30–14:00",
+      "tags": [],
+      "label": {
+        "de": "Coal and Miners im Welterbe Forum",
+        "en": "Coal and Miners at the Welterbe Forum",
+        "zh": "Welterbe Forum 煤矿与矿工"
+      },
+      "why": {
+        "de": "Kurzes Programm rund um den Bergbau auf dem Zollverein-Gelände, an beiden Tagen.",
+        "en": "A short programme on mining history at Zollverein, on both days.",
+        "zh": "周六周日都有的煤矿主题活动，位于 UNESCO-Welterbe Zollverein 园区。"
+      }
+    },
+    {
+      "id": "ck-evt-203f446744dafb6c13d3",
+      "type": "event",
+      "title": "Familienschicht in der Mitmachzeche (ab 2027)",
+      "venue": "Denkmalpfad Zollverein, Gelsenkirchener Straße 181",
+      "district": "Stoppenberg",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "13:00",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Familienschicht in der Mitmachzeche",
+        "en": "Family shift at the Mitmachzeche",
+        "zh": "Mitmachzeche 家庭动手体验"
+      },
+      "why": {
+        "de": "Drinnen mitmachen und ausprobieren, ganz ohne Deutschkenntnisse. Ideal, falls es regnet.",
+        "en": "Hands-on fun indoors, no German needed. Perfect if the rain comes.",
+        "zh": "室内动手体验，无需德语，下雨也能尽情玩。"
+      }
+    },
+    {
+      "id": "ck-evt-cc3dd8e6976b453c9d07",
+      "type": "event",
+      "title": "FAMILIENTAG IM DOMSCHATZ",
+      "venue": "Domschatz Essen, Burgplatz 2",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "11:00–17:00",
+      "tags": [],
+      "label": {
+        "de": "Familientag im Domschatz",
+        "en": "Family day at the Domschatz",
+        "zh": "Domschatz 宝库家庭日"
+      },
+      "why": {
+        "de": "Familientag am Sonntag im Domschatz, drinnen und mitten in der Innenstadt.",
+        "en": "Family day on Sunday at the Domschatz, indoors in the city centre.",
+        "zh": "周日在 Domschatz 举办家庭日，室内位于市中心。"
+      }
+    },
+    {
+      "id": "osm-relation-4760873",
+      "type": "place",
+      "title": "Grugapark",
+      "kind": "park",
+      "free": false,
+      "district": "Rüttenscheid",
+      "venue": "Lührmannstraße",
+      "days": [],
+      "label": {
+        "de": "Grugapark",
+        "en": "Grugapark",
+        "zh": "Grugapark 公园"
+      },
+      "why": {
+        "de": "Ein Park zum Entdecken mit den Kleinen, an der Lührmannstraße in Rüttenscheid.",
+        "en": "A park to explore with the kids this weekend, on Lührmannstraße in Rüttenscheid.",
+        "zh": "周末可以带孩子去逛逛，位于 Rüttenscheid 的 Lührmannstraße 上。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "town": "Bonn",
+  "slug": "bonn",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.354Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 85,
+      "max": 4.6,
+      "rain": 55
+    },
+    {
+      "day": "2027-01-03",
+      "code": 85,
+      "max": 4.4,
+      "rain": 37
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-94af67685d82a5be6bb1",
+      "type": "event",
+      "title": "Selbstverteidigung & Kampfsport für Kinder und Jugendliche in Bonn – Kostenloses Probetraining",
+      "venue": "KopfKörperSchule Bonn, Erich-Hoffmann-Straße 6",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "10:00",
+      "indoor": true,
+      "tags": [
+        "sport"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kinder-Kampfsport: Probetraining",
+        "en": "Kids' martial arts: free trial class",
+        "zh": "儿童武术：免费体验课"
+      },
+      "why": {
+        "de": "Kostenloses Probetraining am Samstagmorgen um 10 Uhr, drinnen und ohne Deutschkenntnisse nötig.",
+        "en": "Free trial class on Saturday at 10:00, indoors, and no German needed.",
+        "zh": "周六10:00的免费体验课，室内进行，无需德语基础。"
+      }
+    },
+    {
+      "id": "ck-evt-508297095bc4f12f04c7",
+      "type": "event",
+      "title": "Freiräume",
+      "venue": "Kunstmuseum Bonn, Helmut-Kohl-Allee 2",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Freiräume",
+        "en": "Freiräume exhibition",
+        "zh": "“Freiräume”展览"
+      },
+      "why": {
+        "de": "Ausstellung im Kunstmuseum Bonn an beiden Tagen ab 11 Uhr, ideal als Programm bei Regen.",
+        "en": "Exhibition at Kunstmuseum Bonn on both days from 11:00, a good rainy-day option.",
+        "zh": "Kunstmuseum Bonn 美术馆两天11:00起的展览，雨天参观的好选择。"
+      }
+    },
+    {
+      "id": "ck-evt-b8094ea35931b720072e",
+      "type": "event",
+      "title": "Ausstellung \"Format Kasten\"",
+      "venue": "Kunstverein Bad Godesberg e.V., Burgstraße 85",
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "15:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Ausstellung \"Format Kasten\"",
+        "en": "Exhibition \"Format Kasten\"",
+        "zh": "展览“Format Kasten”"
+      },
+      "why": {
+        "de": "Indoor-Ausstellung an beiden Wochenendtagen ab 15 Uhr, ein Nachmittagsprogramm bei jedem Wetter.",
+        "en": "Indoor exhibition on both weekend days from 15:00, an afternoon option whatever the weather.",
+        "zh": "两天下午15:00起的室内展览，无论天气如何都适合下午参观。"
+      }
+    },
+    {
+      "id": "ck-evt-24268c770eef894a534b",
+      "type": "event",
+      "title": "Kreativwerkstatt: Farbenfrohe Flieger – Schmetterlinge",
+      "venue": "Bundeskunsthalle, Helmut-Kohl-Allee 4",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Kreativwerkstatt: Schmetterlinge",
+        "en": "Creative workshop: butterflies",
+        "zh": "创意工坊：蝴蝶"
+      },
+      "why": {
+        "de": "Basteln am Sonntag um 11 Uhr in der Bundeskunsthalle, praktisch und ohne Deutsch verständlich.",
+        "en": "Hands-on craft on Sunday at 11:00 at the Bundeskunsthalle, easy to follow without German.",
+        "zh": "周日11:00在 Bundeskunsthalle 艺术馆的动手手工活动，无需德语也能参与。"
+      }
+    },
+    {
+      "id": "ck-evt-e8a966ae7f63722e0893",
+      "type": "event",
+      "title": "Kindertheater Papperlapupp: Die Weihnachtsgans Auguste",
+      "venue": "Kulturzentrum Altes Rathaus Oberkassel, Königswinterer Str. 720",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [
+        "stage",
+        "season"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Kindertheater: Die Weihnachtsgans Auguste",
+        "en": "Puppet theatre: Auguste the Christmas goose",
+        "zh": "儿童剧场：圣诞鹅奥古斯特"
+      },
+      "why": {
+        "de": "Kindertheater am Sonntagnachmittag um 16 Uhr, drinnen im Kulturzentrum Altes Rathaus Oberkassel.",
+        "en": "Children's theatre on Sunday at 16:00, indoors at the Altes Rathaus Oberkassel cultural centre.",
+        "zh": "周日16:00在 Altes Rathaus Oberkassel 文化中心室内举行的儿童剧场演出。"
+      }
+    },
+    {
+      "id": "osm-way-574420508",
+      "type": "place",
+      "title": "Nutzpflanzengarten",
+      "kind": "park",
+      "district": "Stadtbezirk Bonn",
+      "venue": "Karlrobert-Kreiten-Straße",
+      "days": [],
+      "label": {
+        "de": "Nutzpflanzengarten",
+        "en": "Nutzpflanzengarten park",
+        "zh": "Nutzpflanzengarten 公园"
+      },
+      "why": {
+        "de": "Ein Park in Bonn, ideal für einen entspannten Familienausflug am Wochenende.",
+        "en": "A park in Bonn, perfect for a relaxed family outing this weekend.",
+        "zh": "波恩的一座公园，适合全家周末轻松出游。"
+      }
+    }
+  ]
+}

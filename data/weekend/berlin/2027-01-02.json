@@ -1,0 +1,166 @@
+{
+  "town": "Berlin",
+  "slug": "berlin",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.417Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 61,
+      "max": 3.2,
+      "rain": 75
+    },
+    {
+      "day": "2027-01-03",
+      "code": 61,
+      "max": 7.6,
+      "rain": 52
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": true
+  },
+  "picks": [
+    {
+      "id": "ck-evt-7231a806180cf4576758",
+      "type": "event",
+      "title": "Das NEINhorn",
+      "venue": "Zeiss-Großplanetarium",
+      "days": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "15:15",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Das NEINhorn im Zeiss-Großplanetarium",
+        "en": "Das NEINhorn at Zeiss-Großplanetarium",
+        "zh": "Das NEINhorn（Zeiss-Großplanetarium 天象馆）"
+      },
+      "why": {
+        "de": "Fr, Sa und So um 15:15 Uhr – ein Programm drinnen für einen gemütlichen Nachmittag.",
+        "en": "Fri, Sat and Sun at 15:15, an indoor programme for a cosy afternoon out.",
+        "zh": "周五、周六和周日15:15，室内活动，适合舒适的下午出游。"
+      }
+    },
+    {
+      "id": "ck-evt-b2c29977d92cb9accdf0",
+      "type": "event",
+      "title": "Einblick in historische S-Bahnen",
+      "venue": "Deutsches Technikmuseum, Trebbiner Straße 9",
+      "district": "Friedrichshain-Kreuzberg",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "10:00–16:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Einblick in historische S-Bahnen",
+        "en": "Look inside historic S-Bahn trains",
+        "zh": "历史S-Bahn列车参观（Deutsches Technikmuseum 技术博物馆）"
+      },
+      "why": {
+        "de": "Sonntag von 10 bis 16 Uhr können Sie historische S-Bahnen im Technikmuseum entdecken.",
+        "en": "On Sunday from 10:00 to 16:00 you can explore historic S-Bahn trains at the museum.",
+        "zh": "周日10:00至16:00，可在Deutsches Technikmuseum参观历史S-Bahn列车。"
+      }
+    },
+    {
+      "id": "ck-evt-5b76fa41ba3c2a62cf26",
+      "type": "event",
+      "title": "Öffentliche Führung",
+      "district": "Tempelhof-Schöneberg",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "13:00–13:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Öffentliche Führung in Tempelhof-Schöneberg",
+        "en": "Public guided tour in Tempelhof-Schöneberg",
+        "zh": "公开导览（Tempelhof-Schöneberg 区）"
+      },
+      "why": {
+        "de": "Sonntag um 13 Uhr, drinnen. Die Führung ist überwiegend auf Deutsch.",
+        "en": "Sunday at 13:00, indoors. The tour is mostly in German.",
+        "zh": "周日13:00，室内进行，导览主要使用德语。"
+      }
+    },
+    {
+      "id": "osm-node-3404933975",
+      "type": "place",
+      "title": "DockX",
+      "kind": "indoor",
+      "hours": "Mo-Th 14:00-22:00; Fr 14:00-24:00; Sa 10:00-24:00; Su 10:00-20:15",
+      "indoor": true,
+      "district": "Tempelhof",
+      "venue": "Ordensmeisterstraße 1-3",
+      "days": [],
+      "label": {
+        "de": "DockX in Tempelhof",
+        "en": "DockX in Tempelhof",
+        "zh": "DockX 室内场所（Tempelhof 区）"
+      },
+      "why": {
+        "de": "Am Wochenende geöffnet: Sa 10–24 Uhr, So 10–20:15 Uhr, drinnen.",
+        "en": "Open at the weekend: Sat 10:00–24:00, Sun 10:00–20:15, indoors.",
+        "zh": "周末开放：周六10:00至24:00，周日10:00至20:15，室内场所。"
+      }
+    },
+    {
+      "id": "osm-node-577577509",
+      "type": "place",
+      "title": "Jugend[widerstands]museum",
+      "kind": "museum",
+      "hours": "Mo-Fr 09:00-19:00; Sa 12:00-16:00",
+      "free": true,
+      "indoor": true,
+      "district": "Friedrichshain",
+      "venue": "Rigaer Straße 9/10",
+      "days": [],
+      "label": {
+        "de": "Jugend[widerstands]museum in Friedrichshain",
+        "en": "Jugend[widerstands]museum in Friedrichshain",
+        "zh": "Jugend[widerstands]museum（Friedrichshain 博物馆）"
+      },
+      "why": {
+        "de": "Eintritt frei, Samstag von 12 bis 16 Uhr geöffnet.",
+        "en": "Free entry, open on Saturday from 12:00 to 16:00.",
+        "zh": "免费入场，周六12:00至16:00开放。"
+      }
+    },
+    {
+      "id": "osm-node-10809220987",
+      "type": "place",
+      "title": "1. Berliner Kinder-Schwimmschule",
+      "kind": "pool",
+      "hours": "Mo-Su 09:00-19:00",
+      "indoor": true,
+      "district": "Steglitz",
+      "venue": "Plantagenstraße 2",
+      "days": [],
+      "label": {
+        "de": "1. Berliner Kinder-Schwimmschule",
+        "en": "1. Berliner Kinder-Schwimmschule",
+        "zh": "1. Berliner Kinder-Schwimmschule（儿童游泳学校）"
+      },
+      "why": {
+        "de": "Täglich 9–19 Uhr geöffnet – drinnen planschen und schwimmen lernen.",
+        "en": "Open daily 9:00–19:00. Splash around indoors and learn to swim.",
+        "zh": "每天9:00至19:00开放，室内戏水，还能学习游泳。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "town": "Frankfurt am Main",
+  "slug": "frankfurt",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.480Z",
+  "by": "score",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 80,
+      "max": 8.1,
+      "rain": 81
+    },
+    {
+      "day": "2027-01-03",
+      "code": 80,
+      "max": 8,
+      "rain": 49
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-3f2067737f8fe1488df4",
+      "type": "event",
+      "title": "Und was sehen Sie?",
+      "venue": "Städel Museum",
+      "days": [
+        "2027-01-01"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Und was sehen Sie? im Städel Museum",
+        "en": "\"Und was sehen Sie?\" at Städel Museum",
+        "zh": "Städel Museum：Und was sehen Sie?"
+      },
+      "why": {
+        "de": "Freitag um 16 Uhr im Städel Museum: Gemeinsam schauen, was man auf den Bildern entdeckt.",
+        "en": "Friday at 4 pm at Städel Museum: look together at what you can spot in the pictures.",
+        "zh": "周五16点在 Städel Museum，全家一起观察画作，看看能发现什么。"
+      }
+    },
+    {
+      "id": "ck-evt-59a684f2082830c42afa",
+      "type": "event",
+      "title": "Öffentliche Vorführung der historischen Briefsortieranlage",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "15:00–15:30",
+      "indoor": true,
+      "tags": [
+        "animals",
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Vorführung der Briefsortieranlage",
+        "en": "Demo of historic letter sorting machine",
+        "zh": "历史信件分拣设备公开演示"
+      },
+      "why": {
+        "de": "Samstag 15–15:30 Uhr: Die historische Briefsortieranlage live erleben, drinnen und überwiegend auf Deutsch.",
+        "en": "Saturday 3–3:30 pm: see the historic letter sorting machine live, indoors, mostly in German.",
+        "zh": "周六15–15:30，现场观看历史信件分拣设备，室内进行，主要使用德语。"
+      }
+    },
+    {
+      "id": "ck-evt-0f3243f7aa8cc6568f9b",
+      "type": "event",
+      "title": "Märchenkarussell",
+      "venue": "Galli Theater Frankfurt",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "11:00",
+      "indoor": true,
+      "tags": [
+        "reading",
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Märchenkarussell im Galli Theater",
+        "en": "Märchenkarussell at Galli Theater",
+        "zh": "Galli Theater 剧场：Märchenkarussell 童话演出"
+      },
+      "why": {
+        "de": "Sonntag um 11 Uhr im Galli Theater Frankfurt: ein Märchenspaß im Innenraum, überwiegend auf Deutsch.",
+        "en": "Sunday at 11 am at Galli Theater Frankfurt: a fairy-tale show indoors, mostly in German.",
+        "zh": "周日11点在 Galli Theater Frankfurt 观看童话演出，室内进行，主要为德语。"
+      }
+    },
+    {
+      "id": "ck-evt-ac786e6a098232000a48",
+      "type": "event",
+      "title": "Offene Werkstatt Sonntag Textil",
+      "venue": "Junges Museum Frankfurt",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "14:00–17:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Offene Werkstatt Sonntag Textil",
+        "en": "Open Textile Workshop Sunday",
+        "zh": "Junges Museum Frankfurt：Offene Werkstatt Textil"
+      },
+      "why": {
+        "de": "Sonntag 14–17 Uhr im Junges Museum Frankfurt: offene Textilwerkstatt, kein Deutsch nötig.",
+        "en": "Sunday 2–5 pm at Junges Museum Frankfurt: open textile workshop, no German needed.",
+        "zh": "周日14–17点在 Junges Museum Frankfurt 参加开放纺织工作坊，无需德语。"
+      }
+    },
+    {
+      "id": "ck-evt-1a5c2f2f41769000182f",
+      "type": "event",
+      "title": "Öffentliche Führung: Familienbande",
+      "venue": "Museum für Kommunikation Frankfurt am Main Schaumainkai 53 Frankfurt am Main 60596",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "16:00–17:00",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Führung: Familienbande",
+        "en": "Guided tour: Familienbande",
+        "zh": "Museum für Kommunikation Frankfurt am Main：Familienbande 导览"
+      },
+      "why": {
+        "de": "Sonntag 16–17 Uhr, Schaumainkai 53: öffentliche Führung „Familienbande“, überwiegend auf Deutsch.",
+        "en": "Sunday 4–5 pm, Schaumainkai 53: public tour \"Familienbande\", mostly in German.",
+        "zh": "周日16–17点，Schaumainkai 53，公开导览「Familienbande」，主要使用德语。"
+      }
+    },
+    {
+      "id": "osm-way-24536159",
+      "type": "place",
+      "title": "Wiesenbad (Hallenbad)",
+      "kind": "pool",
+      "hours": "Tu-Th 07:00-22:00; Fr 07:00-20:00; Sa,Su 08:00-18:00",
+      "indoor": true,
+      "venue": "Hauptstraße 258 - 260",
+      "days": [],
+      "label": {
+        "de": "Wiesenbad Hallenbad",
+        "en": "Wiesenbad indoor pool",
+        "zh": "Wiesenbad 室内游泳池"
+      },
+      "why": {
+        "de": "Sa und So 8–18 Uhr im Hallenbad Wiesenbad, Hauptstraße 258–260: Schwimmen für die ganze Familie.",
+        "en": "Sat and Sun 8 am–6 pm at Wiesenbad indoor pool, Hauptstraße 258–260: swimming for the whole family.",
+        "zh": "周六、周日8–18点，Hauptstraße 258–260 的 Wiesenbad 室内游泳池，适合全家游泳。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "town": "Hamburg",
+  "slug": "hamburg",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.511Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 61,
+      "max": 2.9,
+      "rain": 69
+    },
+    {
+      "day": "2027-01-03",
+      "code": 61,
+      "max": 6,
+      "rain": 37
+    }
+  ],
+  "picks": [
+    {
+      "id": "ck-evt-0671b6197c61cb550043",
+      "type": "event",
+      "title": "Pokémon-Tauschbörse",
+      "venue": "Bücherhalle Holstenstraße",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "10:00–12:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Pokémon-Tauschbörse",
+        "en": "Pokémon card swap",
+        "zh": "宝可梦卡牌交换会"
+      },
+      "why": {
+        "de": "Karten tauschen am Samstagvormittag bis 12 Uhr, ideal für Pokémon-Fans, die gern mitmachen.",
+        "en": "Swap cards on Saturday morning until 12:00, great for Pokémon fans who like to join in.",
+        "zh": "周六上午到12点前交换卡牌，适合喜欢宝可梦、爱参与的孩子。"
+      }
+    },
+    {
+      "id": "ck-evt-13105f90ea7256161324",
+      "type": "event",
+      "title": "Brettspielzimmer",
+      "venue": "Bücherhalle Osdorfer Born",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "10:00–14:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Brettspielzimmer",
+        "en": "Board game room",
+        "zh": "桌游室"
+      },
+      "why": {
+        "de": "Samstag von 10 bis 14 Uhr viele Brettspiele zum Ausprobieren, ganz ohne Vorkenntnisse.",
+        "en": "Saturday 10:00–14:00 with lots of board games to try, no experience needed.",
+        "zh": "周六10点至14点，有很多桌游可以随便玩，不需要任何基础。"
+      }
+    },
+    {
+      "id": "ck-evt-4138a8facd89a41c3e67",
+      "type": "event",
+      "title": "Sternenhimmel über Hamburg live",
+      "venue": "Planetarium Hamburg, Linnering 1",
+      "district": "Winterhude",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "13:00",
+      "indoor": true,
+      "tags": [
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Sternenhimmel über Hamburg live",
+        "en": "Live starry sky over Hamburg",
+        "zh": "汉堡星空实况演示（天文馆）"
+      },
+      "why": {
+        "de": "Live-Sternenhimmel im Planetarium am Sonntag um 13 Uhr, kein Deutsch nötig.",
+        "en": "A live starry sky in the planetarium on Sunday at 13:00, no German needed.",
+        "zh": "周日13点在天文馆观看实时星空，不需要懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-5b61d2ffe094a7a02921",
+      "type": "event",
+      "title": "Wildes Basteln",
+      "venue": "Zentralbibliothek",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "14:00–17:00",
+      "indoor": true,
+      "tags": [
+        "diy"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Wildes Basteln",
+        "en": "Wild crafting",
+        "zh": "野趣手工（中央图书馆）"
+      },
+      "why": {
+        "de": "Basteln von 14 bis 17 Uhr in der Zentralbibliothek, alles zum Anfassen, kein Deutsch nötig.",
+        "en": "Crafting from 14:00 to 17:00 at the Zentralbibliothek, everything hands-on, no German needed.",
+        "zh": "周日14点至17点在中央图书馆手工制作，全程动手，不需要懂德语。"
+      }
+    },
+    {
+      "id": "ck-evt-d1417b0d7747dc9a5127",
+      "type": "event",
+      "title": "Bilderbuchkino - \"Der Schneedieb\"",
+      "venue": "Bücherhalle Jenfelder Au",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "16:30",
+      "indoor": true,
+      "tags": [
+        "reading",
+        "stage"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Bilderbuchkino „Der Schneedieb“",
+        "en": "Picture book cinema: Der Schneedieb",
+        "zh": "绘本电影《Der Schneedieb》（图书馆）"
+      },
+      "why": {
+        "de": "Bilderbuch auf großer Leinwand am Sonntag um 16:30 Uhr, die Bilder erzählen mit.",
+        "en": "A picture book on a big screen on Sunday at 16:30, the pictures help you follow along.",
+        "zh": "周日16:30在大屏幕上播放绘本，看图就能跟上故事。"
+      }
+    },
+    {
+      "id": "osm-way-936429666",
+      "type": "place",
+      "title": "Stader Straße",
+      "kind": "playground",
+      "free": true,
+      "district": "Heimfeld",
+      "venue": "Stader Straße",
+      "days": [],
+      "label": {
+        "de": "Spielplatz Stader Straße",
+        "en": "Stader Straße playground",
+        "zh": "Stader Straße 游乐场"
+      },
+      "why": {
+        "de": "Kostenloser Spielplatz in Heimfeld, perfekt für einen entspannten Familienausflug.",
+        "en": "A free playground in Heimfeld, perfect for a relaxed family outing this weekend.",
+        "zh": "Heimfeld 的免费游乐场，适合周末带孩子轻松玩耍。"
+      }
+    }
+  ]
+}

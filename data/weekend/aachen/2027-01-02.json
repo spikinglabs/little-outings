@@ -1,0 +1,176 @@
+{
+  "town": "Aachen",
+  "slug": "aachen",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.574Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 85,
+      "max": 3.5,
+      "rain": 55
+    },
+    {
+      "day": "2027-01-03",
+      "code": 85,
+      "max": 2.2,
+      "rain": 49
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-45440c02f0b2552c0139",
+      "type": "event",
+      "title": "Wochenmarkt Frankenberger Viertel",
+      "venue": "Neumarkt Frankenberger Viertel",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "07:00–13:00",
+      "indoor": false,
+      "tags": [
+        "market"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Wochenmarkt Frankenberger Viertel",
+        "en": "Weekly market in Frankenberger Viertel",
+        "zh": "Frankenberger Viertel 街区周市集"
+      },
+      "why": {
+        "de": "Ein lebendiger Markt im Viertel am Neumarkt, gut für einen Vormittagsspaziergang.",
+        "en": "A lively neighbourhood market at Neumarkt, good for a morning stroll.",
+        "zh": "Neumarkt 旁的社区市集热闹有趣，适合上午散步逛逛。"
+      }
+    },
+    {
+      "id": "ck-evt-094c0e41a59db0ac2b55",
+      "type": "event",
+      "title": "Bio- und Regionalmarkt",
+      "venue": "Münsterplatz",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "09:00–14:00",
+      "indoor": false,
+      "tags": [
+        "market"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Bio- und Regionalmarkt am Münsterplatz",
+        "en": "Organic and regional market at Münsterplatz",
+        "zh": "Münsterplatz 广场有机与本地农产品市集"
+      },
+      "why": {
+        "de": "Großer Markt unter freiem Himmel, viel zu sehen und zu probieren, bis 14 Uhr.",
+        "en": "A big open-air market to explore and taste things, open until 2 pm.",
+        "zh": "露天大型市集，可以逛逛、品尝，营业至下午2点。"
+      }
+    },
+    {
+      "id": "ck-evt-f21f9f5a4c13fe5278d1",
+      "type": "event",
+      "title": "Farbenklecks und Blütenpracht",
+      "venue": "Suermondt-Ludwig-Museum, Wilhelmstraße 18, 52070 Aachen",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "14:00",
+      "indoor": true,
+      "tags": [
+        "diy",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Farbenklecks und Blütenpracht",
+        "en": "Colourful splashes and flower splendour (museum, Sat 14:00)",
+        "zh": "色彩斑斓与花卉盛景（博物馆，周六14:00）"
+      },
+      "why": {
+        "de": "Ein Indoor-Ausflug ohne Sprachhürden, ideal, falls es am Samstag regnet.",
+        "en": "A indoor outing with no German needed, ideal if Saturday turns out rainy.",
+        "zh": "室内活动，无需德语，周六如遇下雨也很合适。"
+      }
+    },
+    {
+      "id": "ck-evt-ebe90d5c58c0db96e08f",
+      "type": "event",
+      "title": "Omas Vorratsschrank: Küche und Haushalt im 18. und 19. Jahrhundert",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "11:00",
+      "tags": [],
+      "label": {
+        "de": "Omas Vorratsschrank – Küchenhistorie",
+        "en": "Grandma's pantry – kitchen history",
+        "zh": "奶奶的储物柜——厨房历史"
+      },
+      "why": {
+        "de": "Sonntagvormittag um 11 Uhr: ein Blick in alte Küchen und den Haushalt früherer Zeiten.",
+        "en": "Sunday morning at 11 am: a look at old kitchens and household life long ago.",
+        "zh": "周日上午11点，看看旧时厨房与家务生活是什么样子。"
+      }
+    },
+    {
+      "id": "ck-evt-8236953b05671ef3a969",
+      "type": "event",
+      "title": "Regelmäßige Vorlesestunde",
+      "venue": "Stadtbibliothek – Kinderbibliothek",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "15:00–15:30",
+      "indoor": true,
+      "tags": [
+        "reading"
+      ],
+      "language": "de",
+      "label": {
+        "de": "Vorlesestunde in der Kinderbibliothek",
+        "en": "Reading session in the children's library",
+        "zh": "儿童图书馆故事时光"
+      },
+      "why": {
+        "de": "Ruhige Indoor-Alternative am Sonntag; die Vorlesestunde ist überwiegend auf Deutsch.",
+        "en": "A calm indoor option on Sunday; the reading is mostly in German.",
+        "zh": "周日安静的室内选择；朗读主要使用德语。"
+      }
+    },
+    {
+      "id": "osm-way-25991349",
+      "type": "place",
+      "title": "Kennedypark",
+      "kind": "park",
+      "district": "Forst",
+      "venue": "Elsassstraße",
+      "days": [],
+      "label": {
+        "de": "Kennedypark",
+        "en": "Kennedypark",
+        "zh": "Kennedypark 公园"
+      },
+      "why": {
+        "de": "Ein Park in der Elsassstraße in Forst, ideal für einen entspannten Familienausflug am Wochenende.",
+        "en": "A park on Elsassstraße in Forst, a relaxed spot for a family outing this weekend.",
+        "zh": "位于 Forst 的 Elsassstraße 上的公园，适合全家周末轻松出游。"
+      }
+    }
+  ],
+  "still": [
+    {
+      "id": "ck-evt-a1a5e0492dcc301c2869",
+      "title": "Aachen im Winterzauber – Deine Weihnachtsschatzsuche",
+      "venue": "Friedrich-Wilhelm-Platz Aachen, Friedrich-Wilhelm-Platz",
+      "end": "2027-01-12"
+    }
+  ]
+}

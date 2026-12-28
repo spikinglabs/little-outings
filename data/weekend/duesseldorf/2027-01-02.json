@@ -1,0 +1,176 @@
+{
+  "town": "Düsseldorf",
+  "slug": "duesseldorf",
+  "weekend": "2027-01-02",
+  "week": 53,
+  "published_at": "2026-12-28T09:00:57.385Z",
+  "by": "ai",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 85,
+      "max": 4.4,
+      "rain": 55
+    },
+    {
+      "day": "2027-01-03",
+      "code": 51,
+      "max": 4.6,
+      "rain": 42
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
+  "picks": [
+    {
+      "id": "ck-evt-3af9eb37bbc7fbf0319b",
+      "type": "event",
+      "title": "Neujahrskonzert mit dem IDO-Festival-Ensemble",
+      "venue": "Petruskirche (ev.)",
+      "days": [
+        "2027-01-02"
+      ],
+      "time": "18:00:00",
+      "indoor": true,
+      "tags": [
+        "music",
+        "fest"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Neujahrskonzert in der Petruskirche",
+        "en": "New Year's concert in Petruskirche",
+        "zh": "Petruskirche 新年音乐会"
+      },
+      "why": {
+        "de": "Ohne Deutschkenntnisse gut verständlich, drinnen und ein schöner Start ins neue Jahr.",
+        "en": "Needs no German and stays warm indoors, a lovely start to the new year.",
+        "zh": "无需德语，在室内进行，是开启新年的好选择。"
+      }
+    },
+    {
+      "id": "ck-evt-de3fd43aa3191ce94208",
+      "type": "event",
+      "title": "Das Tier in Dir!",
+      "venue": "Aquazoo Löbbecke Museum, Kaiserswerther Straße 380",
+      "district": "Stockum",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "15 Uhr",
+      "indoor": true,
+      "tags": [
+        "animals",
+        "tour"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Das Tier in Dir! im Aquazoo",
+        "en": "\"Das Tier in Dir!\" at the Aquazoo",
+        "zh": "Aquazoo Löbbecke Museum 的「Das Tier in Dir!」"
+      },
+      "why": {
+        "de": "Tiere zum Anschauen, drinnen und ganz ohne Deutsch. Perfekt bei Regen.",
+        "en": "Animals to see indoors, no German needed. Perfect for rainy weather.",
+        "zh": "室内观赏动物，无需德语，雨天也很合适。"
+      }
+    },
+    {
+      "id": "ck-evt-f2ea1ec944a0bd880469",
+      "type": "event",
+      "title": "Den Rhein erleben",
+      "venue": "SchifffahrtMuseum im Schlossturm, Burgplatz 30",
+      "district": "Altstadt",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "15:00 Uhr",
+      "indoor": true,
+      "tags": [
+        "tour"
+      ],
+      "label": {
+        "de": "Den Rhein erleben im Schlossturm",
+        "en": "Experience the Rhine at Schlossturm",
+        "zh": "Schlossturm 航运博物馆：体验莱茵河"
+      },
+      "why": {
+        "de": "Ein Ausflug zum Rhein im Museum, drinnen am Sonntagnachmittag.",
+        "en": "A trip along the Rhine indoors on Sunday afternoon.",
+        "zh": "周日下午在室内探索莱茵河。"
+      }
+    },
+    {
+      "id": "ck-evt-c7824d722b71b8c171df",
+      "type": "event",
+      "title": "Bin gleich fertig!",
+      "venue": "Central (Düsseldorfer Schauspielhaus), Worringer Straße 140",
+      "district": "Stadtmitte",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "16:00",
+      "indoor": true,
+      "tags": [],
+      "label": {
+        "de": "Bin gleich fertig! im Central",
+        "en": "\"Bin gleich fertig!\" at Central",
+        "zh": "Central 剧院：「Bin gleich fertig!」"
+      },
+      "why": {
+        "de": "Ein Theaterbesuch am Sonntagnachmittag, drinnen bei nassem Wetter.",
+        "en": "A Sunday theatre visit indoors, good for a rainy afternoon.",
+        "zh": "周日下午的剧院演出，在室内观看，适合雨天。"
+      }
+    },
+    {
+      "id": "ck-evt-aee7b05ef57fdad2bca8",
+      "type": "event",
+      "title": "Der König der Löwen - Live in Concert",
+      "venue": "Tonhalle Düsseldorf",
+      "days": [
+        "2027-01-03"
+      ],
+      "time": "20:00:00",
+      "indoor": true,
+      "tags": [
+        "music"
+      ],
+      "language": "none",
+      "label": {
+        "de": "Der König der Löwen – Live in Concert",
+        "en": "The Lion King – live in concert",
+        "zh": "Tonhalle 音乐厅：狮子王现场音乐会"
+      },
+      "why": {
+        "de": "Bekannte Melodien live, ohne Worte nötig. Ein Highlight für Familien.",
+        "en": "Familiar melodies live, no words needed. A family highlight.",
+        "zh": "熟悉的旋律现场演奏，无需语言，是家庭的亮点。"
+      }
+    },
+    {
+      "id": "osm-way-105500511",
+      "type": "place",
+      "title": "Strandbad Süd",
+      "kind": "pool",
+      "hours": "Mo-Su 10:00-19:00",
+      "free": false,
+      "indoor": true,
+      "district": "Unterbach",
+      "venue": "Am Kleinforst",
+      "days": [],
+      "label": {
+        "de": "Strandbad Süd",
+        "en": "Strandbad Süd (indoor pool)",
+        "zh": "Strandbad Süd 游泳池"
+      },
+      "why": {
+        "de": "Indoor-Schwimmbad, täglich von 10 bis 19 Uhr geöffnet, ideal für einen Badetag mit den Kleinen.",
+        "en": "An indoor pool open daily from 10:00 to 19:00, perfect for a splash with the kids.",
+        "zh": "室内泳池，每天10:00至19:00开放，适合带孩子一起去戏水。"
+      }
+    }
+  ]
+}
