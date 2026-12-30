@@ -1,0 +1,44 @@
+# A Rednote (小红书) info post: two public ice rinks in Düsseldorf (top follower city) for the Christmas holidays and
+# after, with prices, payment, holiday sessions, regular sessions and rink rules. Ends on a public question.
+# Sources (read 2026-12-30):
+# - duesseldorf.de/sportamt/sportstaetten/eisstadion-brehmstrasse: season from 02.10.2026; holiday sessions 23.12.2026–
+#   06.01.2027 (24/25/31 Dec and 1 Jan closed); regular public sessions Tue 17-19, Fri 19-22, Sat 14-17, Sun 12-15 and
+#   17-19; inclusive session Fri 20.30-22 in the Trainingshalle (blue gate, barrier-free, free for people with
+#   disabilities); Tageskasse cash only ("keine Kartenzahlung"), online tickets possible; Kinder/Jugendliche 1,30 €,
+#   Erwachsene 2,80 €; skate hire 5,00 € per pair and session; DEG trains there ("im Zooviertel").
+# - eissporthalle-duesseldorf.de/oeffnungszeiten-preise/: Benrath sessions 28.12.2026–06.01.2027; adults 6 € online,
+#   +2 € per ticket bought on site; ticket per session; no Eislaufhilfen lent during the disco session. Child price not
+#   readable on the page, so not stated.
+# - eissporthalle-duesseldorf.de/hallen-und-eislaufordnung-benrath/ (Sept 2026): no skating against the direction, no
+#   chains/pulling, no sitting on the boards, no food on the ice, no walking on the ice without skates, no snowballs or
+#   sticks, own risk, no safekeeping of valuables.
+# Left out: Köln Lentpark (KölnBäder page not readable, third-party prices disagree).
+# History (find a post by its code: grep -l "code: EB7S" posts/):
+# - 2026-12-30 weekly topic post (Kunla AL-8): ice rinks/sledging from the idea list. Ice-blue rink card style (own look,
+#   L 12-18), plain statement titles (L 12-23), Chinese labels with German only for proper names (L 12-25).
+#   Generator: project files rednote-sets/EB7S/cards-src/.
+code: EB7S
+label: 杜塞溜冰 · 两个冰场
+title: 杜塞带娃溜冰的两个地方
+until: 2027-02-28
+caption: |
+  杜塞市里有两个公共冰场，寒假和周末都能带娃去滑：Eisstadion Brehmstraße 和 Benrath 的 Eissporthalle。
+
+  Brehmstraße 是市里的冰场，便宜，孩子 1,30 €，大人 2,80 €，租冰鞋 5 € 一场。要注意现场售票只收现金，不想带现金可以提前网上买票。
+
+  Benrath 大人网上买票 6 €，在现场买每张多 2 €。平时可以借辅助小朋友滑行的器具，迪斯科场不借。
+
+  寒假这几天两边都加了场次，31 号和 1 号基本关门，具体看第 3 张图。1 月 6 日以后 Brehmstraße 恢复平时的场次：周二、周五晚上，周六下午，周日两场。
+
+  场馆规定里写了几条，上冰前可以跟娃说一下：跟着大家一个方向滑，不能拉成一串，不能坐在围栏上。
+
+  有疑问评论区 @点点。
+
+  你们平时去哪个冰场？评论区聊聊～
+tags: [杜塞尔多夫, 杜塞带娃, 德国溜冰, 德国带娃, 德国寒假, 德国生活, 德国妈妈, 德国爸爸, 留德]
+cards:
+  - { tone: sky, picture: eb7s-1.png, title: 杜塞带娃溜冰的两个地方 }
+  - { tone: sky, picture: eb7s-2.png, title: 两个场子不太一样 }
+  - { tone: sky, picture: eb7s-3.png, title: 寒假场次一览 }
+  - { tone: sky, picture: eb7s-4.png, title: Brehmstraße 平时的场次 }
+  - { tone: sky, picture: eb7s-5.png, title: 上冰前跟娃说好 }

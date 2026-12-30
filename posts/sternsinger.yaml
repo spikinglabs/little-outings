@@ -17,6 +17,8 @@
 # - 2026-12-23 redrawn as ready-made chalkboard cards (L 12-18: own structure and look per post; L 12-23: no odd AI
 #   tone): cover is a plain statement, the chalk line taken apart, a step sequence, a date strip; no vote card.
 #   Generator: project files rednote-sets/SX6K/cards-src/.
+# - 2026-12-30 card labels in Chinese, no German decoration or web domain on cards (L 12-25 "有些专有名词不用翻译"
+#   and the "硬翻译" comment): kept Caspar/Melchior/Balthasar, Christus Mansionem Benedicat, Heilige Drei Könige.
 code: SX6K
 label: 星星歌手 · 门上的粉笔字
 title: 门上的粉笔字是星星歌手写的
