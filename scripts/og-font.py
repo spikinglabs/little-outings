@@ -6,7 +6,7 @@
 # Rerun after adding Chinese text to i18n/zh.yaml, content/seasons.yaml or content/regions/ (posts/*.yaml is
 # only there in the Posts job, which copies in the rednote-posts branch and cuts its own font):
 #   pip install fonttools brotli
-#   npm pack @fontsource/noto-sans-sc && tar xzf fontsource-noto-sans-sc-*.tgz
+#   npm pack @fontsource/noto-sans-sc@5 && tar xzf fontsource-noto-sans-sc-*.tgz
 #   python3 scripts/og-font.py package/files
 # The build fails (tests/og.test.mjs) when a picture needs a character the font lacks.
 import glob, os, re, sys
