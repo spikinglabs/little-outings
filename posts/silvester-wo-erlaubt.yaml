@@ -19,6 +19,7 @@
 #   Shape: a guess-first quiz with stamped answers.
 # - 2026-12-23 L: "不要搞成这种很奇怪的 ai 语气". Hook titles, quiz and question cards dropped; titles, cards and caption rewritten as plain statements in a parent voice.
 # - 2026-12-25 L (after a comment "不会德语就别硬翻译了"): "有些专有名词不用翻译". Proper nouns stay German, unexplained; dropped the made-up German card labels (SILVESTER · WO?, KAUFEN, MIT KIDS, Quelle, Verkauf …) for Chinese, town names in Chinese (科隆, 杜塞尔多夫, 柏林 …), no web domains on cards, ordinary words like Straftat/Verkaufsräume in Chinese, German words set in the body font instead of mono.
+# - 2026-12-30 L: "这是啥，日子，年龄？" Cover lines rewritten as plain sentences (31 号和 1 号放, 满 18 岁, 教堂医院旁边; Köln and Düsseldorf in full sentences).
 code: JZ4F
 label: 跨年不能放烟花的地方 · 科隆 杜塞
 title: 科隆杜塞跨年禁放的地方
