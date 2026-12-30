@@ -82,7 +82,7 @@ jobs:
         run: |
           pip install --quiet fonttools brotli
           mkdir -p .cache/font
-          (cd .cache/font && npm pack --silent @fontsource/noto-sans-sc && tar xzf fontsource-noto-sans-sc-*.tgz)
+          (cd .cache/font && npm pack --silent @fontsource/noto-sans-sc@5 && tar xzf fontsource-noto-sans-sc-*.tgz)
           python3 scripts/og-font.py .cache/font/package/files
       - name: Install what the videos need
         if: steps.which.outputs.files != ''
