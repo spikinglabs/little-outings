@@ -5,24 +5,6 @@
   "week": 53,
   "published_at": "2026-12-28T09:00:57.417Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2027-01-02",
-      "code": 61,
-      "max": 3.2,
-      "rain": 75
-    },
-    {
-      "day": "2027-01-03",
-      "code": 61,
-      "max": 7.6,
-      "rain": 52
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": true
-  },
   "picks": [
     {
       "id": "ck-evt-7231a806180cf4576758",
@@ -162,5 +144,24 @@
         "zh": "每天9:00至19:00开放，室内戏水，还能学习游泳。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2027-01-01T08:57:21.955Z",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 80,
+      "max": 4.2,
+      "rain": 100
+    },
+    {
+      "day": "2027-01-03",
+      "code": 80,
+      "max": 4.3,
+      "rain": 10
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": true
+  }
 }

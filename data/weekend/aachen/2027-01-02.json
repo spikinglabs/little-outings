@@ -5,24 +5,6 @@
   "week": 53,
   "published_at": "2026-12-28T09:00:57.574Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2027-01-02",
-      "code": 85,
-      "max": 3.5,
-      "rain": 55
-    },
-    {
-      "day": "2027-01-03",
-      "code": 85,
-      "max": 2.2,
-      "rain": 49
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-45440c02f0b2552c0139",
@@ -165,6 +147,25 @@
       }
     }
   ],
+  "refreshed_at": "2027-01-01T08:57:22.029Z",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 73,
+      "max": 3.2,
+      "rain": 100
+    },
+    {
+      "day": "2027-01-03",
+      "code": 85,
+      "max": 4.3,
+      "rain": 67
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  },
   "still": [
     {
       "id": "ck-evt-a1a5e0492dcc301c2869",

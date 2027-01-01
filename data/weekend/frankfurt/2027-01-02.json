@@ -5,24 +5,6 @@
   "week": 53,
   "published_at": "2026-12-28T09:00:57.480Z",
   "by": "score",
-  "weather": [
-    {
-      "day": "2027-01-02",
-      "code": 80,
-      "max": 8.1,
-      "rain": 81
-    },
-    {
-      "day": "2027-01-03",
-      "code": 80,
-      "max": 8,
-      "rain": 49
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-3f2067737f8fe1488df4",
@@ -170,5 +152,24 @@
         "zh": "周六、周日8–18点，Hauptstraße 258–260 的 Wiesenbad 室内游泳池，适合全家游泳。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2027-01-01T08:57:21.986Z",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 80,
+      "max": 5.8,
+      "rain": 90
+    },
+    {
+      "day": "2027-01-03",
+      "code": 3,
+      "max": 5,
+      "rain": 13
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

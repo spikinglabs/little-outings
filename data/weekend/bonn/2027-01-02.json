@@ -5,24 +5,6 @@
   "week": 53,
   "published_at": "2026-12-28T09:00:57.354Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2027-01-02",
-      "code": 85,
-      "max": 4.6,
-      "rain": 55
-    },
-    {
-      "day": "2027-01-03",
-      "code": 85,
-      "max": 4.4,
-      "rain": 37
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-94af67685d82a5be6bb1",
@@ -169,5 +151,24 @@
         "zh": "波恩的一座公园，适合全家周末轻松出游。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2027-01-01T08:57:21.914Z",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 53,
+      "max": 5.1,
+      "rain": 100
+    },
+    {
+      "day": "2027-01-03",
+      "code": 51,
+      "max": 5.9,
+      "rain": 54
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

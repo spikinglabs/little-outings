@@ -5,24 +5,6 @@
   "week": 53,
   "published_at": "2026-12-28T09:00:57.385Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2027-01-02",
-      "code": 85,
-      "max": 4.4,
-      "rain": 55
-    },
-    {
-      "day": "2027-01-03",
-      "code": 51,
-      "max": 4.6,
-      "rain": 42
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-3af9eb37bbc7fbf0319b",
@@ -172,5 +154,24 @@
         "zh": "室内泳池，每天10:00至19:00开放，适合带孩子一起去戏水。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2027-01-01T08:57:21.939Z",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 53,
+      "max": 4.7,
+      "rain": 100
+    },
+    {
+      "day": "2027-01-03",
+      "code": 3,
+      "max": 5.5,
+      "rain": 25
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }

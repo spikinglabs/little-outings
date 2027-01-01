@@ -5,24 +5,6 @@
   "week": 53,
   "published_at": "2026-12-28T09:00:57.449Z",
   "by": "ai",
-  "weather": [
-    {
-      "day": "2027-01-02",
-      "code": 80,
-      "max": 4.2,
-      "rain": 64
-    },
-    {
-      "day": "2027-01-03",
-      "code": 80,
-      "max": 6.4,
-      "rain": 65
-    }
-  ],
-  "holiday": {
-    "name": "Weihnachtsferien",
-    "last": false
-  },
   "picks": [
     {
       "id": "ck-evt-24d3053cf337a029d657",
@@ -169,5 +151,24 @@
         "zh": "Laim 区的公园，位于 Agnes-Bernauer-Straße，适合全家周末轻松出游。"
       }
     }
-  ]
+  ],
+  "refreshed_at": "2027-01-01T08:57:21.972Z",
+  "weather": [
+    {
+      "day": "2027-01-02",
+      "code": 80,
+      "max": 5.7,
+      "rain": 43
+    },
+    {
+      "day": "2027-01-03",
+      "code": 85,
+      "max": 0.6,
+      "rain": 61
+    }
+  ],
+  "holiday": {
+    "name": "Weihnachtsferien",
+    "last": false
+  }
 }
